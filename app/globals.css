@@ -10551,7 +10551,9 @@ p {
     position: relative;
     inset: auto;
     width: auto;
-    min-height: 8rem;
+    min-height: auto;
+    align-content: start;
+    gap: 0.45rem;
     transform: none;
   }
 }
@@ -13646,3 +13648,781 @@ body:has(.inner-page) .offers-hero-board :is(img, picture) {
     transform: none !important;
   }
 }
+
+/* Phase 4/5 flat Verdantia system: spec-table rows, document-wall surfaces, and boxed inner routes. */
+.home-page .capability-system-section[aria-labelledby="offers-heading"] {
+  border-block: 1px solid var(--vd-line);
+  background:
+    linear-gradient(90deg, rgba(18, 73, 54, 0.045) 1px, transparent 1px),
+    linear-gradient(180deg, rgba(18, 73, 54, 0.04) 1px, transparent 1px),
+    rgba(255, 250, 241, 0.68);
+  background-size: 64px 64px, 64px 64px, auto;
+}
+
+.premium-offer-ladder-home .ladder-grid {
+  display: grid !important;
+  grid-template-columns: 1fr !important;
+  gap: 0 !important;
+  border: 1px solid var(--vd-line-strong) !important;
+  background: var(--vd-line-strong) !important;
+}
+
+.premium-offer-ladder-home .ladder-offer {
+  display: grid !important;
+  grid-template-columns: minmax(18rem, 0.78fr) minmax(15rem, 0.5fr) minmax(18rem, 0.72fr) minmax(12rem, 0.34fr) !important;
+  gap: 0 !important;
+  align-items: stretch !important;
+  border: 0 !important;
+  border-top: 1px solid var(--vd-line-strong) !important;
+  border-radius: 0 !important;
+  background: var(--vd-panel-light) !important;
+  padding: 0 !important;
+}
+
+.premium-offer-ladder-home .ladder-offer:first-child {
+  border-top: 0 !important;
+}
+
+.premium-offer-ladder-home .ladder-offer:nth-child(2) {
+  border-top: 5px solid var(--brand-evergreen) !important;
+}
+
+.premium-offer-ladder-home .ladder-offer > * {
+  min-width: 0;
+  border-right: 1px solid var(--vd-line) !important;
+  padding: clamp(0.9rem, 1.8vw, 1.2rem) !important;
+}
+
+.premium-offer-ladder-home .ladder-offer > *:last-child,
+.premium-offer-ladder-home .ladder-deliverables {
+  border-right: 0 !important;
+}
+
+.premium-offer-ladder-home .ladder-offer-header,
+.premium-offer-ladder-home .ladder-note-grid,
+.premium-offer-ladder-home .ladder-room-practice,
+.premium-offer-ladder-home .ladder-deliverables {
+  grid-row: span 2;
+}
+
+.premium-offer-ladder-home .ladder-offer-header {
+  display: grid;
+  align-content: start;
+  gap: 0.7rem;
+}
+
+.premium-offer-ladder-home .ladder-offer h3 {
+  max-width: 11.5ch;
+  font-family: var(--font-sans) !important;
+  font-size: clamp(1.85rem, 3.1vw, 3.35rem) !important;
+  font-weight: 900 !important;
+  letter-spacing: -0.06em !important;
+  line-height: 0.96 !important;
+}
+
+.premium-offer-ladder-home .ladder-offer-summary {
+  max-width: 36rem;
+}
+
+.premium-offer-ladder-home .ladder-offer-meta,
+.premium-offer-ladder-home .ladder-note-grid,
+.premium-offer-ladder-home .ladder-room-practice {
+  display: grid !important;
+  grid-template-columns: 1fr !important;
+  gap: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  padding: 0 !important;
+}
+
+.premium-offer-ladder-home .ladder-offer-meta > div,
+.premium-offer-ladder-home .ladder-fit-note,
+.premium-offer-ladder-home .ladder-leave-note,
+.premium-offer-ladder-home .ladder-room-practice > div,
+.premium-offer-ladder-home .ladder-next-step,
+.premium-offer-ladder-home .ladder-deliverables {
+  border: 0 !important;
+  border-bottom: 1px solid var(--vd-line) !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  padding: clamp(0.82rem, 1.5vw, 1rem) !important;
+}
+
+.premium-offer-ladder-home .ladder-deliverables,
+.premium-offer-ladder-home .ladder-room-practice > div:last-child,
+.premium-offer-ladder-home .ladder-note-grid > div:last-child,
+.premium-offer-ladder-home .ladder-offer-meta > div:last-child {
+  border-bottom: 0 !important;
+}
+
+.premium-offer-ladder-home .ladder-link {
+  min-height: 100%;
+  display: flex !important;
+  align-items: end !important;
+  justify-content: space-between !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: var(--vd-dark) !important;
+  color: var(--brand-ivory-2) !important;
+}
+
+.premium-offer-ladder-home .ladder-link svg path {
+  stroke: currentColor;
+}
+
+.home-page .deliverables-section {
+  border-block: 1px solid var(--vd-line);
+  background: rgba(255, 250, 241, 0.6);
+}
+
+.home-page .deliverables-layout {
+  grid-template-columns: minmax(18rem, 0.32fr) minmax(0, 1fr) !important;
+  gap: clamp(1rem, 4vw, 3rem) !important;
+}
+
+.home-page .deliverables-board {
+  display: grid !important;
+  grid-template-columns: minmax(18rem, 0.56fr) minmax(0, 1fr) !important;
+  gap: 1px !important;
+  border: 1px solid var(--vd-line-strong) !important;
+  border-radius: 0 !important;
+  background: var(--vd-line-strong) !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+
+.home-page .deliverables-media {
+  min-height: clamp(24rem, 40vw, 38rem) !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: var(--vd-panel-light) !important;
+}
+
+.home-page .deliverables-media img {
+  border-radius: 0 !important;
+  filter: saturate(0.72) contrast(1.04) !important;
+  transform: none !important;
+}
+
+.home-page .deliverables-media figcaption {
+  right: 0 !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  border: 0 !important;
+  border-top: 1px solid rgba(240, 215, 140, 0.22) !important;
+  border-radius: 0 !important;
+  background: rgba(6, 19, 15, 0.86) !important;
+}
+
+.home-page .artifact-stack {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 1px !important;
+  background: var(--vd-line-strong) !important;
+}
+
+.home-page .artifact-card {
+  display: grid !important;
+  align-content: start !important;
+  min-height: 12rem !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: var(--vd-panel-light) !important;
+  box-shadow: none !important;
+  padding: clamp(1rem, 2vw, 1.25rem) !important;
+  transform: none !important;
+}
+
+body:has(.inner-page) .page-hero {
+  border-bottom: 1px solid var(--vd-line-strong);
+  background:
+    linear-gradient(90deg, rgba(18, 73, 54, 0.052) 1px, transparent 1px),
+    linear-gradient(180deg, rgba(18, 73, 54, 0.045) 1px, transparent 1px),
+    linear-gradient(180deg, #fffaf1 0%, #f7efe2 100%) !important;
+  background-size: 72px 72px, 72px 72px, auto !important;
+}
+
+body:has(.inner-page) .page-hero::before,
+body:has(.inner-page) .page-hero::after {
+  display: none !important;
+}
+
+body:has(.inner-page) .page-hero-inner {
+  grid-template-columns: minmax(0, 0.78fr) minmax(19rem, 0.5fr) minmax(18rem, 0.52fr) !important;
+  gap: 1px !important;
+  border: 1px solid var(--vd-line-strong);
+  background: var(--vd-line-strong);
+}
+
+body:has(.inner-page) .page-hero-heading,
+body:has(.inner-page) .page-hero-copy,
+body:has(.inner-page) .page-hero-visual {
+  min-width: 0;
+  background: var(--vd-panel-light) !important;
+  padding: clamp(1.1rem, 3vw, 2rem) !important;
+}
+
+body:has(.inner-page) .page-hero h1 {
+  max-width: 11ch !important;
+  font-family: var(--font-sans) !important;
+  font-weight: 900 !important;
+  letter-spacing: -0.065em !important;
+  line-height: 0.94 !important;
+}
+
+body:has(.inner-page) .page-hero-meta {
+  gap: 0 !important;
+  border: 1px solid var(--vd-line) !important;
+  background: var(--vd-line) !important;
+}
+
+body:has(.inner-page) .page-hero-meta li {
+  border: 0 !important;
+  border-right: 1px solid var(--vd-line) !important;
+  border-radius: 0 !important;
+  background: var(--vd-panel-cream) !important;
+}
+
+body:has(.inner-page) .page-hero-meta li:last-child {
+  border-right: 0 !important;
+}
+
+body:has(.inner-page) .page-hero-visual {
+  min-height: 24rem !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+body:has(.inner-page) .page-hero-visual span,
+body:has(.inner-page) .page-hero-visual svg {
+  display: none !important;
+}
+
+body:has(.inner-page) .page-hero-visual-image,
+body:has(.inner-page) .page-hero-visual img {
+  border-radius: 0 !important;
+  filter: saturate(0.72) contrast(1.08) !important;
+}
+
+.offers-journey-page .offers-hero {
+  min-height: auto !important;
+  border-bottom: 1px solid var(--vd-line-strong);
+  background:
+    linear-gradient(90deg, rgba(18, 73, 54, 0.055) 1px, transparent 1px),
+    linear-gradient(180deg, rgba(18, 73, 54, 0.045) 1px, transparent 1px),
+    #fffaf1 !important;
+  background-size: 72px 72px, 72px 72px, auto !important;
+}
+
+.offers-journey-page .offers-hero::before,
+.offers-journey-page .offers-hero::after,
+.offers-journey-page .offer-route-thread,
+.offers-journey-page .team-offer-route-board::before,
+.offers-journey-page .offer-artefact-workbench::before,
+.offers-journey-page .offer-process-panel-premium::after,
+.offers-journey-page .offer-final-cta::before {
+  display: none !important;
+}
+
+.offers-journey-page .offers-hero-grid {
+  width: min(100% - 2rem, 1360px) !important;
+  grid-template-columns: minmax(0, 0.82fr) minmax(15rem, 0.44fr) minmax(18rem, 0.58fr) !important;
+  gap: 1px !important;
+  border: 1px solid var(--vd-line-strong);
+  background: var(--vd-line-strong);
+}
+
+.offers-journey-page .offers-hero-copy,
+.offers-journey-page .offers-hero-prompts,
+.offers-journey-page .offers-hero-board {
+  background: var(--vd-panel-light) !important;
+  padding: clamp(1rem, 2.4vw, 1.6rem) !important;
+}
+
+.offers-journey-page .offers-hero-copy h1 {
+  font-family: var(--font-sans) !important;
+  font-weight: 900 !important;
+  line-height: 0.94 !important;
+}
+
+.offers-journey-page .offers-hero-prompts {
+  gap: 1px !important;
+  border: 0 !important;
+}
+
+.offers-journey-page .offers-hero-prompts a,
+.offers-journey-page .offer-route-stage-grid article,
+.offers-journey-page .team-offer-route-row,
+.offers-journey-page .offer-artefact-workbench article,
+.offers-journey-page .offer-side-route-card,
+.offers-journey-page .offer-route-card,
+.offers-journey-page .faq-card,
+.offer-detail-page article,
+.company-page-premium article,
+.contact-next article,
+.contact-aside,
+.contact-form {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+.offers-journey-page .offers-hero-prompts a,
+.offers-journey-page .offer-route-stage-grid article,
+.offers-journey-page .team-offer-route-row,
+.offers-journey-page .offer-artefact-workbench article,
+.offers-journey-page .offer-side-route-card,
+.offers-journey-page .offer-route-card,
+.offers-journey-page .faq-card {
+  border: 1px solid var(--vd-line) !important;
+  background: var(--vd-panel-light) !important;
+}
+
+.offers-journey-page .offers-hero-board {
+  min-height: clamp(22rem, 45vw, 36rem) !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+.offers-journey-page .offers-hero-board figcaption {
+  right: 0 !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  border: 0 !important;
+  border-top: 1px solid rgba(240, 215, 140, 0.22) !important;
+  border-radius: 0 !important;
+  background: rgba(6, 19, 15, 0.86) !important;
+}
+
+.offers-journey-page .offer-route-board,
+.offers-journey-page .team-offer-route-board,
+.offers-journey-page .offer-artefact-workbench,
+.offers-journey-page .offer-process-panel,
+.company-page-premium .premium-company-story,
+.company-page-premium .premium-founder-editorial,
+.company-page-premium .founder-note-panel,
+.company-page-premium .company-split-panel,
+.company-page-premium .company-posture,
+.contact-experience,
+.contact-next {
+  gap: 1px !important;
+  border: 1px solid var(--vd-line-strong) !important;
+  border-radius: 0 !important;
+  background: var(--vd-line-strong) !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+
+.offers-journey-page .offer-route-stage-grid {
+  min-height: auto !important;
+  gap: 1px !important;
+  background: var(--vd-line-strong) !important;
+}
+
+.offers-journey-page .team-offer-route-board-header,
+.offers-journey-page .team-offer-route-footer,
+.offers-journey-page .offer-process-panel > div,
+.company-page-premium .premium-company-story > *,
+.company-page-premium .premium-founder-editorial > *,
+.company-page-premium .founder-note-panel > *,
+.company-page-premium .company-split-panel > *,
+.company-page-premium .company-posture > *,
+.contact-experience > *,
+.contact-next > * {
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: var(--vd-panel-light) !important;
+  padding: clamp(1rem, 2.5vw, 1.45rem) !important;
+}
+
+.offers-journey-page .team-offer-route-rows,
+.offers-journey-page .offer-process-steps,
+.offers-journey-page .offer-artefact-workbench,
+.company-page-premium .founder-note-cards,
+.company-page-premium .posture-cards,
+.contact-next .next-step-list {
+  display: grid !important;
+  gap: 1px !important;
+  background: var(--vd-line-strong) !important;
+}
+
+.offers-journey-page .team-offer-route-row {
+  grid-template-columns: minmax(7rem, 0.22fr) minmax(0, 1fr) minmax(10rem, 0.34fr) minmax(13rem, 0.44fr) !important;
+  gap: 0 !important;
+  padding: 0 !important;
+}
+
+.offers-journey-page .team-offer-route-row > * {
+  border-right: 1px solid var(--vd-line) !important;
+  padding: clamp(0.85rem, 1.6vw, 1.05rem) !important;
+}
+
+.offers-journey-page .team-offer-route-row > *:last-child {
+  border-right: 0 !important;
+}
+
+.offers-journey-page .team-offer-route-row::before {
+  width: 4px !important;
+}
+
+.offers-journey-page .team-offer-route-row.is-featured {
+  border-left: 5px solid var(--brand-evergreen) !important;
+  background: var(--vd-panel-light) !important;
+}
+
+.offers-journey-page .offer-artefact-workbench {
+  min-height: auto !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  padding: 0 !important;
+}
+
+.offers-journey-page .offer-artefact-workbench article,
+.offers-journey-page .offer-artefact-workbench article:nth-child(n) {
+  position: relative !important;
+  inset: auto !important;
+  width: auto !important;
+  min-height: 10rem !important;
+  border: 0 !important;
+  transform: none !important;
+}
+
+.company-page-premium .founder-note-cards,
+.company-page-premium .posture-cards,
+.contact-next .next-step-list {
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+}
+
+.company-page-premium .founder-note-cards article,
+.company-page-premium .posture-cards article,
+.contact-next .next-step-list article {
+  border: 0 !important;
+  background: var(--vd-panel-light) !important;
+}
+
+.company-page-premium .founder-portrait img,
+.founder-image-shell img {
+  border-radius: 0 !important;
+  filter: saturate(0.72) contrast(1.08) !important;
+}
+
+@media (max-width: 1180px) {
+  .premium-offer-ladder-home .ladder-offer,
+  .home-page .deliverables-layout,
+  .home-page .deliverables-board,
+  body:has(.inner-page) .page-hero-inner,
+  .offers-journey-page .offers-hero-grid,
+  .offers-journey-page .team-offer-route-row {
+    grid-template-columns: 1fr !important;
+  }
+
+  .premium-offer-ladder-home .ladder-offer > *,
+  .offers-journey-page .team-offer-route-row > * {
+    border-right: 0 !important;
+    border-bottom: 1px solid var(--vd-line) !important;
+  }
+
+  .premium-offer-ladder-home .ladder-offer > *:last-child,
+  .offers-journey-page .team-offer-route-row > *:last-child {
+    border-bottom: 0 !important;
+  }
+
+  .home-page .artifact-stack,
+  .offers-journey-page .offer-artefact-workbench,
+  .company-page-premium .founder-note-cards,
+  .company-page-premium .posture-cards,
+  .contact-next .next-step-list {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+@media (max-width: 760px) {
+  .offers-journey-page .offers-hero-grid,
+  body:has(.inner-page) .page-hero-inner,
+  .contact-experience,
+  .contact-next,
+  .company-page-premium .premium-company-story,
+  .company-page-premium .premium-founder-editorial,
+  .company-page-premium .founder-note-panel,
+  .company-page-premium .company-split-panel,
+  .company-page-premium .company-posture {
+    width: min(100% - 1rem, var(--shell)) !important;
+  }
+
+  body:has(.inner-page) .page-hero-visual {
+    min-height: 14rem !important;
+  }
+
+  .premium-offer-ladder-home .ladder-offer h3,
+  body:has(.inner-page) .page-hero h1,
+  .offers-journey-page .offers-hero-copy h1 {
+    max-width: 100% !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .premium-offer-ladder-home *,
+  .home-page .deliverables-board *,
+  .offers-journey-page *,
+  body:has(.inner-page) .page-hero * {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    transform: none !important;
+  }
+}
+
+/* Phase 5 readability fixes for flat inner heroes and light cards. */
+body:has(.inner-page) .page-hero-heading,
+body:has(.inner-page) .page-hero-copy {
+  color: var(--text-heading) !important;
+}
+
+body:has(.inner-page) .page-hero h1 {
+  color: var(--brand-evergreen) !important;
+}
+
+body:has(.inner-page) .page-hero-copy p {
+  color: var(--text-body) !important;
+}
+
+body:has(.inner-page) .page-hero-meta li {
+  color: var(--brand-evergreen) !important;
+}
+
+body:has(.inner-page) .page-hero .eyebrow,
+body:has(.inner-page) .page-hero-copy .section-kicker,
+body:has(.inner-page) .page-hero-meta {
+  color: var(--brand-gold-text) !important;
+}
+
+.offer-detail-page :is(
+  .workshop-signal-panel,
+  .workshop-flow-grid article,
+  .offer-room-practice-grid article,
+  .practice-list li,
+  .material-preview-card,
+  .fit-card,
+  .workshop-detail-panel,
+  .offer-route-card,
+  .faq-card
+) {
+  color: var(--text-heading) !important;
+}
+
+.offer-detail-page :is(
+  .workshop-signal-panel p,
+  .workshop-signal-panel li,
+  .workshop-flow-grid p,
+  .offer-room-practice-grid li,
+  .workshop-practice-layout li,
+  .material-preview-card p,
+  .fit-card li,
+  .workshop-detail-panel p,
+  .offer-route-card p,
+  .faq-card p
+) {
+  color: var(--text-body) !important;
+}
+
+.offer-detail-page :is(
+  .workshop-signal-panel .section-kicker,
+  .workshop-flow-grid span,
+  .offer-room-practice-grid span,
+  .material-preview-card span,
+  .fit-card .section-kicker,
+  .workshop-detail-panel .section-kicker,
+  .offer-buyer-fit-copy .section-kicker,
+  .offer-faq-heading .section-kicker
+) {
+  color: var(--brand-gold-text) !important;
+}
+
+.offer-detail-page :is(.signal-checklist li, .practice-list li, .fit-card li, .offer-room-practice-grid li)::before {
+  background: var(--vd-accent) !important;
+}
+
+/* Phase 5 company/contact hardening: remove inherited soft panels and restore contrast. */
+.company-page-premium :is(
+  .founder-note-copy,
+  .founder-note-copy *,
+  .founder-note-cards article,
+  .founder-note-cards article *,
+  .posture-cards article,
+  .posture-cards article *
+),
+body:has(.contact-section) :is(.contact-aside, .contact-aside *, .contact-next article, .contact-next article *) {
+  color: var(--text-heading) !important;
+}
+
+.company-page-premium :is(
+  .founder-note-copy p,
+  .founder-note-cards article p,
+  .posture-cards article p
+),
+body:has(.contact-section) :is(.contact-aside p, .contact-aside li, .contact-next article p) {
+  color: var(--text-body) !important;
+}
+
+.company-page-premium :is(
+  .founder-note-cards,
+  .founder-note-cards article,
+  .posture-cards,
+  .posture-cards article,
+  .company-split-diagram article,
+  .company-split-diagram svg
+),
+body:has(.contact-section) :is(
+  .contact-form,
+  .contact-form-intro,
+  .contact-form input,
+  .contact-form select,
+  .contact-form textarea,
+  .next-step-list,
+  .next-step-list article
+) {
+  border-radius: 0 !important;
+}
+
+.company-page-premium .founder-note-cards article,
+.company-page-premium .posture-cards article,
+body:has(.contact-section) .next-step-list article {
+  border: 0 !important;
+  border-left: 1px solid var(--vd-line) !important;
+  padding: clamp(1.05rem, 2.2vw, 1.45rem) !important;
+}
+
+/* Final high-specificity hardening over earlier premium radius rules. */
+body:has(.offers-journey-page) :is(
+  .offers-hero-prompts a,
+  .offers-hero-board,
+  .offer-route-board,
+  .offer-route-stage-grid article,
+  .team-offer-route-board,
+  .team-offer-route-board-header,
+  .team-offer-route-row,
+  .team-offer-route-row *,
+  .offer-artefact-workbench,
+  .offer-artefact-workbench article,
+  .offer-process-panel,
+  .offer-process-panel *,
+  .offer-side-route-card,
+  .offer-route-card,
+  .faq-card
+),
+body:has(.offer-detail-page) :is(
+  .workshop-signal-panel,
+  .workshop-flow-grid article,
+  .offer-room-practice-grid article,
+  .practice-list li,
+  .material-preview-card,
+  .fit-card,
+  .workshop-detail-panel,
+  .offer-route-card,
+  .faq-card
+),
+body:has(.contact-section) :is(
+  .contact-experience,
+  .contact-next,
+  .contact-aside,
+  .contact-form,
+  .contact-form-intro,
+  .contact-form input,
+  .contact-form select,
+  .contact-form textarea,
+  .next-step-list,
+  .next-step-list article
+),
+body:has(.company-page-premium) :is(
+  .premium-company-story,
+  .premium-founder-editorial,
+  .founder-note-panel,
+  .founder-note-cards,
+  .founder-note-cards article,
+  .company-split-panel,
+  .company-split-diagram article,
+  .company-split-diagram svg,
+  .company-posture,
+  .posture-cards,
+  .posture-cards article
+) {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+body:has(.offers-journey-page) :is(
+  .team-offer-route-board,
+  .team-offer-route-row,
+  .offer-route-board,
+  .offer-artefact-workbench,
+  .offer-process-panel
+) {
+  transform: none !important;
+}
+
+body:has(.offers-journey-page) main.offers-journey-page :is(
+  a:not(.button),
+  .offer-side-route-cards,
+  .team-offer-route-meta div,
+  .team-offer-route-intro-grid div,
+  .team-offer-route-board-header,
+  .team-offer-route-footer,
+  .team-offer-route-outcome
+) {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+/* Phase 5 mobile hardening: prevent late flat-system overrides from reintroducing two-column squeeze. */
+.home-page {
+  overflow-x: clip;
+}
+
+@media (max-width: 760px) {
+  .intro-section {
+    padding-top: clamp(4.5rem, 16vw, 7rem) !important;
+  }
+
+  .intro-section .intro-grid {
+    width: min(100% - 1rem, var(--shell)) !important;
+    grid-template-columns: 1fr !important;
+    gap: 1.2rem !important;
+  }
+
+  .intro-section h2 {
+    max-width: 100% !important;
+    font-size: clamp(2.45rem, 12.8vw, 3.5rem) !important;
+    line-height: 0.9 !important;
+  }
+
+  .intro-copy {
+    border-left: 0 !important;
+    padding-left: 0 !important;
+  }
+
+  .problem-card-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .offers-journey-page .offer-artefact-workbench article,
+  .offers-journey-page .offer-artefact-workbench article:nth-child(n) {
+    min-height: auto !important;
+    align-content: start !important;
+    gap: 0.45rem !important;
+  }
+
+  body:has(.inner-page) .page-hero-meta {
+    width: fit-content !important;
+    max-width: 100% !important;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-self: start !important;
+  }
+
+  body:has(.inner-page) .page-hero-meta li {
+    border-right: 0 !important;
+    border-bottom: 0 !important;
+  }
+}
+

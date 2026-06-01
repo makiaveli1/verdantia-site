@@ -58,6 +58,7 @@ export default function ContactPage() {
         kicker="Contact"
         title="Start with the right first step."
         visual="contact"
+        asset="contact"
         meta={["Briefings", "Workshops", "AI video ads", "Adoption days", "Sprints"]}
       >
         <p>

@@ -142,7 +142,7 @@ export default function Home() {
 
       <section className="home-hero premium-home-hero" aria-labelledby="hero-heading">
         <div className="hero-atmosphere" aria-hidden="true">
-          <EditorialImage assetKey="homeHero" fill priority decorative sizes="100vw" />
+          <EditorialImage assetKey="homeHero" fill priority decorative sizes="(max-width: 760px) 100vw, 98vw" />
         </div>
 
         <div className="shell hero-grid premium-hero-grid">
