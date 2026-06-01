@@ -96,8 +96,7 @@ export default async function OfferDetailPage({ params }: { params: Promise<{ sl
         kicker={offer.detail.hero.kicker}
         title={offer.detail.hero.title}
         visual="capabilities"
-        assetSrc={offer.detail.hero.asset}
-        assetAlt={offer.detail.hero.alt}
+        assetKey={offer.detail.hero.assetKey}
         meta={offer.detail.hero.meta}
         actions={
           <>
@@ -140,6 +139,36 @@ export default async function OfferDetailPage({ params }: { params: Promise<{ sl
               <p>{item.copy}</p>
             </article>
           ))}
+        </div>
+      </section>
+
+      <section className="section offer-room-practice-section scroll-rise" aria-labelledby="offer-room-practice-heading">
+        <div className="shell offer-room-practice-layout">
+          <div>
+            <p className="section-kicker">Room and practice</p>
+            <h2 id="offer-room-practice-heading">What happens in the room and what people practise.</h2>
+            <p>
+              This keeps the offer concrete: participants can see the activities, examples, and practice habits before they enquire.
+            </p>
+          </div>
+          <div className="offer-room-practice-grid">
+            <article>
+              <span>In the room</span>
+              <ul>
+                {offer.inRoom.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            </article>
+            <article>
+              <span>Participants practise</span>
+              <ul>
+                {offer.practice.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            </article>
+          </div>
         </div>
       </section>
 

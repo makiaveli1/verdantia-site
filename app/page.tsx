@@ -3,11 +3,8 @@ import { ButtonLink } from "@/components/ButtonLink";
 import { EditorialImage } from "@/components/EditorialImage";
 import { JsonLd } from "@/components/JsonLd";
 import {
-  AdoptionPathway,
   CapabilityExplorer,
   HeroStudio,
-  HomeLoader,
-  MethodPretext,
   ReactiveArtifactField,
   ScrollReveal,
 } from "@/components/HomeExperience";
@@ -73,20 +70,65 @@ const deliverables = [
     copy: "A one-page view of current tool use, confidence, risky habits, repeated tasks, and immediate opportunities.",
   },
   {
-    title: "Workflow map",
-    eyebrow: "Working map",
-    copy: "A one-page map showing the task, input data, AI role, human review point, risk level, owner, and next action.",
+    title: "Workshop agenda",
+    eyebrow: "Session plan",
+    copy: "A clear running order for the briefing, workshop, adoption day, or sprint so participants know what will happen in the room.",
   },
   {
-    title: "Prompt library",
+    title: "Role-based prompt examples",
     eyebrow: "Reusable prompts",
-    copy: "Starter prompts for agreed team tasks, with context fields, safe-use notes, review criteria, and weak prompt → improved prompt examples.",
+    copy: "Starter prompts for agreed team tasks, with context fields, safer-use notes, review criteria, and weak prompt → improved prompt examples.",
   },
   {
     title: "Responsible-use checklist",
     eyebrow: "Responsible use",
     copy: "What not to paste, when to use synthetic data, when to check sources, who reviews output before sharing, and when AI should not be used.",
   },
+  {
+    title: "Workflow map",
+    eyebrow: "Working map",
+    copy: "A one-page map showing the task, input data, AI role, human review point, risk level, owner, and next action.",
+  },
+  {
+    title: "Adoption roadmap",
+    eyebrow: "Next route",
+    copy: "A practical route from first practice into shared habits, follow-up support, or automation only when the workflow is ready.",
+  },
+  {
+    title: "Follow-up recommendations",
+    eyebrow: "After the room",
+    copy: "The lightest useful next step: pause, practise, map workflows, run a sprint, or scope deeper implementation support.",
+  },
+] as const;
+
+const methodSteps = [
+  {
+    title: "Understand the team’s work",
+    copy: "Start with the tasks, documents, decisions, risks, and repeated work the team already handles.",
+  },
+  {
+    title: "Build shared AI literacy",
+    copy: "Create plain-English alignment on what the tools can do, what they should not touch, and where judgement matters.",
+  },
+  {
+    title: "Practice on real tasks",
+    copy: "Use examples people recognise so prompts, outputs, and review habits are grounded in actual work.",
+  },
+  {
+    title: "Map repeatable workflows",
+    copy: "Turn promising examples into workflow maps, prompt patterns, owners, review points, and useful materials.",
+  },
+  {
+    title: "Review, refine, and support adoption",
+    copy: "Use follow-up recommendations or sprint support to keep the habits safe, useful, and repeatable.",
+  },
+] as const;
+
+const supportPath = [
+  { title: "Brief", copy: "Create shared language and choose the lightest useful starting point." },
+  { title: "Train", copy: "Practise with everyday AI tools against real tasks and responsible-use boundaries." },
+  { title: "Map", copy: "Select priority workflows, review points, and leave-behind material." },
+  { title: "Support", copy: "Refine the habits with checkpoints, blocker review, and a practical next route." },
 ] as const;
 
 const problemCards = [
@@ -117,7 +159,6 @@ export default function Home() {
           breadcrumbSchema([{ name: "Home", path: "/" }]),
         ])}
       />
-      <HomeLoader />
       <ScrollReveal />
       <ReactiveArtifactField />
 
@@ -222,25 +263,30 @@ export default function Home() {
             <p>
               The useful move is not adding a shiny assistant on top of a messy process. It is understanding the team’s real tasks first, then building training, prompts, review habits, and tool choices around them.
             </p>
-            <div className="method-proof-grid">
-              <article className="method-proof-card">
-                <span>01</span>
-                <strong>Map current use</strong>
-                <p>Tools, tasks, confidence gaps, and risks become visible.</p>
-              </article>
-              <article className="method-proof-card">
-                <span>02</span>
-                <strong>Train through real work</strong>
-                <p>Practice uses examples people recognise, not abstract demo prompts.</p>
-              </article>
-              <article className="method-proof-card">
-                <span>03</span>
-                <strong>Leave reusable materials behind</strong>
-                <p>Checklists, prompts, maps, and next steps help the team keep using what it learned.</p>
-              </article>
+            <div className="method-proof-grid method-step-grid" role="list" aria-label="Verdantia method steps">
+              {methodSteps.map((step, index) => (
+                <article className="method-proof-card" key={step.title} role="listitem">
+                  <span>{String(index + 1).padStart(2, "0")}</span>
+                  <strong>{step.title}</strong>
+                  <p>{step.copy}</p>
+                </article>
+              ))}
             </div>
           </div>
-          <MethodPretext />
+          <div className="method-static-panel method-map-panel">
+            <div className="method-map-image">
+              <EditorialImage
+                assetKey="generatedMethodMap"
+                fill
+                sizes="(max-width: 900px) 92vw, 42vw"
+              />
+            </div>
+            <div className="method-map-caption" aria-hidden="true">
+              <span>Scattered use</span>
+              <i />
+              <strong>Structured practice</strong>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -278,8 +324,14 @@ export default function Home() {
             You can begin with a short session, then move into hands-on training or implementation support only when it is useful.
           </p>
         </div>
-        <div className="shell">
-          <AdoptionPathway />
+        <div className="shell pathway-static-grid" role="list" aria-label="How Verdantia support can deepen">
+          {supportPath.map((step, index) => (
+            <article key={step.title} role="listitem">
+              <span>{String(index + 1).padStart(2, "0")}</span>
+              <h3>{step.title}</h3>
+              <p>{step.copy}</p>
+            </article>
+          ))}
         </div>
       </section>
 
@@ -292,14 +344,24 @@ export default function Home() {
               Progress shows up in practical materials your team can reuse: maps, prompts, checklists, and next steps.
             </p>
           </div>
-          <div className="artifact-stack" aria-label="Example Verdantia deliverables">
-            {deliverables.map((item, index) => (
-              <article className="artifact-card" key={item.title} style={{ "--artifact-index": index } as CSSProperties}>
-                <span>{item.eyebrow}</span>
-                <h3>{item.title}</h3>
-                <p>{item.copy}</p>
-              </article>
-            ))}
+          <div className="deliverables-board">
+            <figure className="deliverables-media">
+              <EditorialImage
+                assetKey="generatedWorkshopMaterials"
+                fill
+                sizes="(max-width: 900px) 92vw, 48vw"
+              />
+              <figcaption>Blank-card workshop materials: prompts, checklist, map, roadmap.</figcaption>
+            </figure>
+            <div className="artifact-stack" aria-label="Example Verdantia deliverables">
+              {deliverables.map((item, index) => (
+                <article className="artifact-card" key={item.title} style={{ "--artifact-index": index } as CSSProperties}>
+                  <span>{item.eyebrow}</span>
+                  <h3>{item.title}</h3>
+                  <p>{item.copy}</p>
+                </article>
+              ))}
+            </div>
           </div>
         </div>
       </section>

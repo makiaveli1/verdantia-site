@@ -1,7 +1,6 @@
-import Image from "next/image";
 import type { ReactNode } from "react";
 import { EditorialImage } from "@/components/EditorialImage";
-import { routeHeroAssetKeys } from "@/lib/assets";
+import { routeHeroAssetKeys, type VerdantiaAssetKey } from "@/lib/assets";
 
 type PageHeroProps = {
   title: string;
@@ -9,8 +8,7 @@ type PageHeroProps = {
   meta?: readonly string[];
   visual?: "capabilities" | "products" | "company" | "contact";
   asset?: keyof typeof routeHeroAssetKeys;
-  assetSrc?: string;
-  assetAlt?: string;
+  assetKey?: VerdantiaAssetKey;
   actions?: ReactNode;
   children: ReactNode;
 };
@@ -21,12 +19,11 @@ export function PageHero({
   meta,
   visual = "capabilities",
   asset,
-  assetSrc,
-  assetAlt = "",
+  assetKey,
   actions,
   children,
 }: PageHeroProps) {
-  const heroAssetKey = asset ? routeHeroAssetKeys[asset] : null;
+  const heroAssetKey = assetKey ?? (asset ? routeHeroAssetKeys[asset] : null);
 
   return (
     <section className={`page-hero page-hero-${visual}`}>
@@ -47,16 +44,7 @@ export function PageHero({
           {actions ? <div className="page-hero-actions">{actions}</div> : null}
         </div>
         <div className="page-hero-visual">
-          {assetSrc ? (
-            <Image
-              className="page-hero-visual-image"
-              src={assetSrc}
-              alt={assetAlt}
-              fill
-              priority
-              sizes="(max-width: 760px) 100vw, (max-width: 1120px) 92vw, 60vw"
-            />
-          ) : heroAssetKey ? (
+          {heroAssetKey ? (
             <EditorialImage
               assetKey={heroAssetKey}
               imageClassName="page-hero-visual-image"

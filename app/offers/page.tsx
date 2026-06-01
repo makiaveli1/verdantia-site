@@ -1,6 +1,6 @@
-import Image from "next/image";
 import type { CSSProperties } from "react";
 import { ButtonLink } from "@/components/ButtonLink";
+import { EditorialImage } from "@/components/EditorialImage";
 import { ScrollReveal } from "@/components/HomeExperience";
 import { JsonLd } from "@/components/JsonLd";
 import { TeamOfferDeck } from "@/components/TeamOfferDeck";
@@ -197,9 +197,8 @@ export default function OffersPage() {
           </div>
 
           <figure className="offers-hero-board">
-            <Image
-              src="/assets/verdantia-offer-decision-board.webp"
-              alt="Abstract Verdantia offer decision board with route lanes on warm paper."
+            <EditorialImage
+              assetKey="offerDecisionBoard"
               fill
               priority
               sizes="(max-width: 900px) 100vw, 42vw"

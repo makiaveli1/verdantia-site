@@ -1,5 +1,5 @@
-import Image from "next/image";
 import { ButtonLink } from "@/components/ButtonLink";
+import { EditorialImage } from "@/components/EditorialImage";
 import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
 import { pageMetadata } from "@/lib/metadata";
@@ -109,13 +109,11 @@ export default function CompanyPage() {
       <section className="section founder-section" aria-labelledby="founder-heading">
         <div className="shell founder-editorial premium-founder-editorial">
           <div className="founder-portrait">
-            <Image
-              src="/assets/gbemi-akadiri.webp"
-              width={900}
-              height={900}
-              alt="Gbemi Akadiri, founder of Verdantia."
-              sizes="(max-width: 900px) 80vw, 360px"
+            <EditorialImage
+              assetKey="founderPortrait"
+              fill={false}
               priority
+              sizes="(max-width: 900px) 80vw, 360px"
             />
           </div>
           <div className="founder-editorial-copy">

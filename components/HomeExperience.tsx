@@ -8,6 +8,7 @@ import {
   prepareWithSegments,
   type LayoutCursor,
 } from "@chenglou/pretext";
+
 import { BrandMark } from "./BrandMark";
 
 const heroStates = [
@@ -102,57 +103,6 @@ const pretextSummary =
   "Private experiments become a shared map: where AI helps, where judgement is needed, and which habits the team can repeat safely.";
 
 const pretextTokens = ["private prompts", "Copilot drafts", "review gaps", "shared practice"] as const;
-
-export function HomeLoader() {
-  const [phase, setPhase] = useState<"visible" | "leaving" | "done">("visible");
-  const skipLoader = useRef(false);
-
-  useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      skipLoader.current = true;
-      const doneTimer = window.setTimeout(() => setPhase("done"), 0);
-      return () => window.clearTimeout(doneTimer);
-    }
-
-    if (skipLoader.current) return;
-
-    document.body.classList.add("home-loading");
-    const leaveTimer = window.setTimeout(() => setPhase("leaving"), 1180);
-    const doneTimer = window.setTimeout(() => {
-      document.body.classList.remove("home-loading");
-      setPhase("done");
-    }, 1720);
-
-    return () => {
-      window.clearTimeout(leaveTimer);
-      window.clearTimeout(doneTimer);
-      document.body.classList.remove("home-loading");
-    };
-  }, []);
-
-  if (phase === "done") return null;
-
-  return (
-    <div className={`home-loader ${phase === "leaving" ? "is-leaving" : ""}`} role="status" aria-label="Loading Verdantia homepage">
-      <div className="loader-grid" aria-hidden="true">
-        <span />
-        <span />
-        <span />
-        <span />
-      </div>
-      <div className="loader-paper-stack" aria-hidden="true">
-        <div className="loader-paper loader-paper-one" />
-        <div className="loader-paper loader-paper-two" />
-        <div className="loader-paper loader-paper-three">
-          <BrandMark className="loader-mark" />
-          <span>Verdantia</span>
-          <strong>Make the work visible.</strong>
-        </div>
-      </div>
-      <p>Preparing the field guide</p>
-    </div>
-  );
-}
 
 export function ReactiveArtifactField() {
   useEffect(() => {
@@ -343,52 +293,10 @@ export function ScrollReveal() {
     }
 
     let frame = 0;
-    let curtainDistance = 680;
-    const desktopCurtainQuery = window.matchMedia("(min-width: 1121px) and (min-height: 760px)");
-
-    function clearHeroCurtain() {
-      body.classList.remove("hero-curtain-active", "hero-curtain-open");
-      document.documentElement.style.removeProperty("--hero-curtain-progress");
-      document.documentElement.style.removeProperty("--hero-curtain-lift");
-      document.documentElement.style.removeProperty("--hero-curtain-clip");
-      document.documentElement.style.removeProperty("--hero-curtain-nudge");
-      document.documentElement.style.removeProperty("--hero-curtain-shadow-y");
-      document.documentElement.style.removeProperty("--hero-curtain-shadow-blur");
-      document.documentElement.style.removeProperty("--hero-curtain-cue-opacity");
-    }
-
-    function measureHeroCurtain() {
-      const target = document.getElementById("problem-section") ?? document.getElementById("intro-heading");
-      if (!target || !desktopCurtainQuery.matches) return;
-
-      const targetTop = target.getBoundingClientRect().top + window.scrollY;
-      const headerHeight = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--header-height")) || 0;
-      curtainDistance = Math.max(680, targetTop - headerHeight);
-    }
 
     function updateScrollProgress() {
       const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
       document.documentElement.style.setProperty("--scroll-progress", String(Math.min(1, window.scrollY / max).toFixed(4)));
-
-      if (!desktopCurtainQuery.matches) {
-        clearHeroCurtain();
-        return;
-      }
-
-      const progress = Math.min(1, Math.max(0, window.scrollY / curtainDistance));
-      const eased = 1 - Math.pow(1 - progress, 3);
-      const liftEased = progress * (2 - progress);
-      const visualProgress = progress >= 0.985 ? 1 : eased;
-
-      document.documentElement.style.setProperty("--hero-curtain-progress", progress.toFixed(4));
-      document.documentElement.style.setProperty("--hero-curtain-lift", `${(-4.2 * liftEased).toFixed(3)}svh`);
-      document.documentElement.style.setProperty("--hero-curtain-clip", `${(100 * visualProgress).toFixed(2)}%`);
-      document.documentElement.style.setProperty("--hero-curtain-nudge", `${(-0.28 * liftEased).toFixed(3)}rem`);
-      document.documentElement.style.setProperty("--hero-curtain-shadow-y", `${(14 * liftEased).toFixed(2)}px`);
-      document.documentElement.style.setProperty("--hero-curtain-shadow-blur", `${(38 * liftEased).toFixed(2)}px`);
-      document.documentElement.style.setProperty("--hero-curtain-cue-opacity", String(Math.max(0, 1 - progress * 2.4).toFixed(3)));
-      body.classList.toggle("hero-curtain-active", progress > 0.03 && progress < 0.96);
-      body.classList.toggle("hero-curtain-open", progress >= 0.96);
     }
 
     function scheduleRevealCheck() {
@@ -402,12 +310,10 @@ export function ScrollReveal() {
     }
 
     function handleResize() {
-      measureHeroCurtain();
       scheduleRevealCheck();
     }
 
     targets.forEach((target) => observer.observe(target));
-    measureHeroCurtain();
     updateScrollProgress();
     revealVisibleTargets();
     window.addEventListener("scroll", scheduleRevealCheck, { passive: true });
@@ -422,7 +328,6 @@ export function ScrollReveal() {
       observer.disconnect();
       body.classList.remove("motion-ready");
       document.documentElement.style.removeProperty("--scroll-progress");
-      clearHeroCurtain();
     };
   }, []);
 

@@ -1,3 +1,4 @@
+import type { VerdantiaAssetKey } from "@/lib/assets";
 export const siteUrl = "https://verdantia.it";
 
 export const navItems = [
@@ -39,8 +40,7 @@ type OfferDetail = {
     title: string;
     body: string;
     meta: readonly string[];
-    asset: string;
-    alt: string;
+    assetKey: VerdantiaAssetKey;
   };
   signals: readonly string[];
   flow: readonly { title: string; copy: string }[];
@@ -132,8 +132,7 @@ export const offers = [
         body:
           "A 60–90 minute session to align leaders and teams on practical AI uses, risks, tool judgement, and the sensible next step.",
         meta: ["60–90 minutes", "From €750", "Remote or onsite", "Baseline + Q&A"],
-        asset: "/assets/verdantia-offer-team-briefing-hero.webp",
-        alt: "Editorial briefing table with blank paper cards, evergreen accents, and route markers.",
+        assetKey: "teamBriefingHero",
       },
       signals: [
         "Leaders are curious but unsure where AI fits.",
@@ -215,8 +214,7 @@ export const offers = [
         body:
           "A half-day workshop for teams already using AI informally and needing shared prompting, review habits, safer practice, and practical materials.",
         meta: ["Half day", "From €1,750", "Remote or onsite", "Leave-behind materials"],
-        asset: "/assets/verdantia-workshop-field-guide.webp",
-        alt: "Editorial field-guide workshop materials with paper cards and folders.",
+        assetKey: "workshopFieldGuide",
       },
       signals: [
         "AI use is already happening informally.",
@@ -299,8 +297,7 @@ export const offers = [
         body:
           "A full-day working session for teams ready to connect AI training to real workflows, review points, prompt patterns, and a practical adoption roadmap.",
         meta: ["Full day", "From €3,000", "Workflow mapping", "Roadmap output"],
-        asset: "/assets/verdantia-offer-adoption-day-map.webp",
-        alt: "Editorial workflow mapping table with blank process cards connected by gold thread.",
+        assetKey: "adoptionDayMap",
       },
       signals: [
         "The team has moved past curiosity.",
@@ -383,8 +380,7 @@ export const offers = [
         body:
           "Structured 2–4 week support for teams with enough workflow clarity who need materials, rhythm, follow-up, and blocker review.",
         meta: ["2–4 weeks", "From €5,500", "Structured support", "Workflow/prompt pack"],
-        asset: "/assets/verdantia-offer-adoption-sprint-rhythm.webp",
-        alt: "Editorial sprint workspace with four blank week cards connected by gold thread.",
+        assetKey: "adoptionSprintRhythm",
       },
       signals: [
         "A one-off session is not enough.",
@@ -470,8 +466,7 @@ export const videoAdOffer = {
       body:
         "Help with campaign angles, hooks, scripts, captions, storyboard direction, and landing-page alignment before production or launch.",
       meta: ["Project-based", "Priced after brief", "Hooks/scripts", "Storyboard prompts"],
-      asset: "/assets/verdantia-offer-video-social-ads-storyboard.webp",
-      alt: "Editorial storyboard workbench with blank frame cards, gold thread, and evergreen materials.",
+      assetKey: "videoSocialAdsStoryboard",
     },
     signals: [
       "You need clearer campaign angles.",
@@ -542,23 +537,18 @@ export const offerPages: readonly TeamOffer[] = [...offers, videoAdOffer];
 export const toolGroups = [
   {
     title: "Everyday AI assistants",
-    copy: "For drafting, summarising, ideation, analysis, and structured thinking when the task is clear.",
+    copy: "For drafting, summarising, analysis, planning, and structured thinking when the task is clear.",
     tools: ["ChatGPT", "Claude", "Gemini", "Microsoft Copilot"],
   },
   {
     title: "Research and knowledge work",
-    copy: "For source exploration, document understanding, meeting notes, and building better judgement around evidence.",
-    tools: ["Perplexity", "NotebookLM", "Copilot", "Gemini"],
+    copy: "For source exploration, document understanding, meeting notes, and evidence checks before outputs are trusted.",
+    tools: ["Perplexity", "NotebookLM", "Microsoft Copilot", "Gemini"],
   },
   {
-    title: "Creative and communication workflows",
-    copy: "For marketing drafts, visuals, presentations, learning materials, and internal communication assets.",
-    tools: ["Canva AI", "Adobe AI", "Midjourney", "Runway"],
-  },
-  {
-    title: "Automation when useful",
+    title: "Automation only when in scope",
     copy: "For repeatable workflows once the process, data, permissions, and human review points are understood.",
-    tools: ["Zapier", "Make", "Custom GPTs", "Workflow agents"],
+    tools: ["Make", "Zapier", "approved internal tools", "whatever your team already uses"],
   },
 ] as const;
 
