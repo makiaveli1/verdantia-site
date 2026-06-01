@@ -14426,3 +14426,287 @@ body:has(.offers-journey-page) main.offers-journey-page :is(
   }
 }
 
+/* Phase 6 services route + readability/theme QA pass. */
+.section-kicker,
+.eyebrow,
+.micro-label,
+.status-badge,
+.ladder-offer-topline span,
+.contact-form-header span,
+.form-ready-panel span,
+.email-preview > span {
+  font-size: clamp(0.82rem, 0.92vw, 0.94rem) !important;
+  line-height: 1.35 !important;
+  letter-spacing: 0.105em !important;
+}
+
+.page-hero-meta li,
+.capability-card li,
+.learning-track-card li,
+.tool-cluster-card div span,
+.offer-detail-page .page-hero-meta li,
+.pathfinder-options button strong,
+.pathfinder-step legend span {
+  font-size: clamp(0.86rem, 1.05vw, 0.96rem) !important;
+  line-height: 1.35 !important;
+}
+
+body:has(.inner-page) .page-hero h1,
+.offers-journey-page .offers-hero-copy h1,
+.premium-hero-copy h1,
+.adoption-story-header h2 {
+  line-height: 0.98 !important;
+  letter-spacing: -0.048em !important;
+}
+
+body:has(.inner-page) .page-hero-copy p,
+.offers-journey-page .offers-hero-copy p,
+.capability-card p,
+.capability-card small,
+.contact-aside p,
+.contact-aside li,
+.next-step-list p,
+.ladder-offer-summary,
+.ladder-fit-note p,
+.ladder-leave-note p,
+.ladder-next-step p,
+.ladder-room-practice li,
+.ladder-deliverables li {
+  line-height: 1.62 !important;
+}
+
+.field input,
+.field select,
+.field textarea {
+  min-height: 3.15rem;
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+.field textarea {
+  min-height: 11rem;
+}
+
+.field-help,
+.form-privacy-note,
+.email-preview pre {
+  font-size: clamp(0.94rem, 1vw, 1rem) !important;
+  line-height: 1.55 !important;
+}
+
+.services-page .capability-card {
+  text-decoration: none;
+}
+
+.services-page .product-principles li {
+  line-height: 1.45;
+}
+
+@media (max-width: 760px) {
+  .premium-hero-copy h1,
+  body:has(.inner-page) .page-hero h1,
+  .offers-journey-page .offers-hero-copy h1 {
+    font-size: clamp(2.72rem, 12.8vw, 4.2rem) !important;
+    line-height: 1 !important;
+    letter-spacing: -0.042em !important;
+  }
+
+  body:has(.inner-page) .page-hero-heading,
+  body:has(.inner-page) .page-hero-copy,
+  body:has(.inner-page) .page-hero-visual,
+  .offers-journey-page .offers-hero-copy,
+  .offers-journey-page .offers-hero-prompts,
+  .offers-journey-page .offers-hero-board,
+  .contact-experience > *,
+  .contact-next > * {
+    padding: clamp(1.15rem, 5vw, 1.55rem) !important;
+  }
+
+  .page-hero-meta li {
+    padding: 0.58rem 0.72rem !important;
+  }
+
+  .field-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+:root[data-theme="dark"] {
+  --vd-line: rgba(240, 215, 140, 0.18);
+  --vd-line-strong: rgba(240, 215, 140, 0.34);
+  --vd-panel-light: #0f241c;
+  --vd-panel-cream: #142d23;
+  --surface-page: #07140f;
+  --surface-page-raised: #0c1f18;
+  --surface-panel: rgba(18, 45, 35, 0.92);
+  --surface-panel-solid: #10281f;
+  --field-surface: rgba(255, 250, 241, 0.075);
+}
+
+:root[data-theme="dark"] body:has(.home-page),
+:root[data-theme="dark"] body:has(.inner-page) {
+  background:
+    linear-gradient(90deg, rgba(240, 215, 140, 0.055) 1px, transparent 1px),
+    linear-gradient(180deg, rgba(240, 215, 140, 0.044) 1px, transparent 1px),
+    linear-gradient(180deg, #07140f 0%, #0b2119 60rem, #06110d 100%) !important;
+  background-size: 88px 88px, 88px 88px, auto !important;
+}
+
+:root[data-theme="dark"] .home-page .capability-system-section[aria-labelledby="offers-heading"],
+:root[data-theme="dark"] .home-page .deliverables-section,
+:root[data-theme="dark"] .pathway-section,
+:root[data-theme="dark"] .deliverables-section,
+:root[data-theme="dark"] .tools-section,
+:root[data-theme="dark"] .individual-section,
+:root[data-theme="dark"] .audience-section,
+:root[data-theme="dark"] .founder-section,
+:root[data-theme="dark"] .principles-section {
+  background:
+    linear-gradient(90deg, rgba(240, 215, 140, 0.055) 1px, transparent 1px),
+    linear-gradient(180deg, rgba(240, 215, 140, 0.044) 1px, transparent 1px),
+    #081811 !important;
+  background-size: 72px 72px, 72px 72px, auto !important;
+}
+
+:root[data-theme="dark"] body:has(.inner-page) .page-hero,
+:root[data-theme="dark"] .offers-journey-page .offers-hero {
+  border-bottom-color: var(--vd-line-strong) !important;
+  background:
+    linear-gradient(90deg, rgba(240, 215, 140, 0.065) 1px, transparent 1px),
+    linear-gradient(180deg, rgba(240, 215, 140, 0.052) 1px, transparent 1px),
+    radial-gradient(circle at 78% 12%, rgba(214, 179, 106, 0.12), transparent 22rem),
+    linear-gradient(135deg, #06130f 0%, #0b241b 100%) !important;
+  background-size: 72px 72px, 72px 72px, auto, auto !important;
+}
+
+:root[data-theme="dark"] body:has(.inner-page) .page-hero-heading,
+:root[data-theme="dark"] body:has(.inner-page) .page-hero-copy,
+:root[data-theme="dark"] body:has(.inner-page) .page-hero-visual,
+:root[data-theme="dark"] .offers-journey-page .offers-hero-copy,
+:root[data-theme="dark"] .offers-journey-page .offers-hero-prompts,
+:root[data-theme="dark"] .offers-journey-page .offers-hero-board,
+:root[data-theme="dark"] .premium-proof-strip.hero-proof-strip,
+:root[data-theme="dark"] .premium-proof-strip article,
+:root[data-theme="dark"] .ladder-offer,
+:root[data-theme="dark"] .home-page .deliverables-media,
+:root[data-theme="dark"] .home-page .artifact-card,
+:root[data-theme="dark"] .capability-card,
+:root[data-theme="dark"] .roadmap-panel,
+:root[data-theme="dark"] .founder-editorial,
+:root[data-theme="dark"] .company-copy-panel,
+:root[data-theme="dark"] .contact-experience > *,
+:root[data-theme="dark"] .contact-next > *,
+:root[data-theme="dark"] .next-step-list article,
+:root[data-theme="dark"] .contact-form,
+:root[data-theme="dark"] .contact-form-header,
+:root[data-theme="dark"] .form-ready-panel,
+:root[data-theme="dark"] .email-preview {
+  background: var(--vd-panel-light) !important;
+  color: var(--text-body) !important;
+}
+
+:root[data-theme="dark"] body:has(.inner-page) .page-hero h1,
+:root[data-theme="dark"] .offers-journey-page .offers-hero-copy h1,
+:root[data-theme="dark"] body:has(.inner-page) .page-hero-heading,
+:root[data-theme="dark"] .premium-proof-strip strong,
+:root[data-theme="dark"] .ladder-offer h3,
+:root[data-theme="dark"] .ladder-offer strong,
+:root[data-theme="dark"] .artifact-card h3,
+:root[data-theme="dark"] .capability-card h3,
+:root[data-theme="dark"] .contact-aside h2,
+:root[data-theme="dark"] .contact-form-header strong,
+:root[data-theme="dark"] .field label,
+:root[data-theme="dark"] .next-step-list h3 {
+  color: var(--text-heading) !important;
+}
+
+:root[data-theme="dark"] body:has(.inner-page) .page-hero-copy p,
+:root[data-theme="dark"] .offers-journey-page .offers-hero-copy p,
+:root[data-theme="dark"] .premium-proof-strip p,
+:root[data-theme="dark"] .ladder-offer p,
+:root[data-theme="dark"] .ladder-offer li,
+:root[data-theme="dark"] .artifact-card p,
+:root[data-theme="dark"] .capability-card p,
+:root[data-theme="dark"] .capability-card small,
+:root[data-theme="dark"] .contact-aside p,
+:root[data-theme="dark"] .contact-aside li,
+:root[data-theme="dark"] .contact-form-header p,
+:root[data-theme="dark"] .field-help,
+:root[data-theme="dark"] .form-privacy-note,
+:root[data-theme="dark"] .next-step-list p,
+:root[data-theme="dark"] .email-preview pre {
+  color: var(--text-muted) !important;
+}
+
+:root[data-theme="dark"] body:has(.inner-page) .page-hero-meta li,
+:root[data-theme="dark"] .offers-journey-page .offers-hero-prompts a,
+:root[data-theme="dark"] .ladder-offer-meta > div,
+:root[data-theme="dark"] .ladder-fit-note,
+:root[data-theme="dark"] .ladder-leave-note,
+:root[data-theme="dark"] .ladder-next-step,
+:root[data-theme="dark"] .ladder-room-practice > div,
+:root[data-theme="dark"] .ladder-deliverables,
+:root[data-theme="dark"] .capability-card li {
+  border-color: var(--vd-line) !important;
+  background: var(--vd-panel-cream) !important;
+  color: var(--text-heading) !important;
+}
+
+:root[data-theme="dark"] .field input,
+:root[data-theme="dark"] .field select,
+:root[data-theme="dark"] .field textarea {
+  border-color: var(--vd-line) !important;
+  background: rgba(255, 250, 241, 0.07) !important;
+  color: var(--text-heading) !important;
+}
+
+:root[data-theme="dark"] .field input:focus,
+:root[data-theme="dark"] .field select:focus,
+:root[data-theme="dark"] .field textarea:focus {
+  border-color: var(--vd-accent-strong) !important;
+  background: rgba(255, 250, 241, 0.11) !important;
+}
+
+:root[data-theme="dark"] .field input::placeholder,
+:root[data-theme="dark"] .field textarea::placeholder {
+  color: rgba(255, 250, 241, 0.58) !important;
+}
+
+:root[data-theme="dark"] .button-secondary,
+:root[data-theme="dark"] .copy-brief-button,
+:root[data-theme="dark"] .direct-email {
+  color: var(--text-heading) !important;
+}
+
+:root[data-theme="dark"] .button-primary,
+:root[data-theme="dark"] .header-cta,
+:root[data-theme="dark"] .mobile-cta {
+  background: var(--brand-ivory-2) !important;
+  color: var(--vd-dark) !important;
+}
+
+.brand-subline {
+  font-size: clamp(0.66rem, 0.7vw, 0.74rem) !important;
+  line-height: 1.15 !important;
+}
+
+.site-footer .brand-link,
+.site-footer .brand-word,
+.site-footer .brand-mark {
+  color: var(--brand-evergreen) !important;
+}
+
+.site-footer .brand-subline {
+  color: var(--brand-gold-text) !important;
+}
+
+:root[data-theme="dark"] .site-footer .brand-link,
+:root[data-theme="dark"] .site-footer .brand-word,
+:root[data-theme="dark"] .site-footer .brand-mark {
+  color: var(--text-heading) !important;
+}
+
+:root[data-theme="dark"] .site-footer .brand-subline {
+  color: var(--brand-gold-on-dark) !important;
+}
+
