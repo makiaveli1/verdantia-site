@@ -3,6 +3,7 @@ import { ButtonLink } from "@/components/ButtonLink";
 import { EditorialImage } from "@/components/EditorialImage";
 import { JsonLd } from "@/components/JsonLd";
 import {
+  AdoptionStoryScroll,
   CapabilityExplorer,
   HeroStudio,
   ReactiveArtifactField,
@@ -98,29 +99,6 @@ const deliverables = [
     title: "Follow-up recommendations",
     eyebrow: "After the room",
     copy: "The lightest useful next step: pause, practise, map workflows, run a sprint, or scope deeper implementation support.",
-  },
-] as const;
-
-const methodSteps = [
-  {
-    title: "Understand the team’s work",
-    copy: "Start with the tasks, documents, decisions, risks, and repeated work the team already handles.",
-  },
-  {
-    title: "Build shared AI literacy",
-    copy: "Create plain-English alignment on what the tools can do, what they should not touch, and where judgement matters.",
-  },
-  {
-    title: "Practice on real tasks",
-    copy: "Use examples people recognise so prompts, outputs, and review habits are grounded in actual work.",
-  },
-  {
-    title: "Map repeatable workflows",
-    copy: "Turn promising examples into workflow maps, prompt patterns, owners, review points, and useful materials.",
-  },
-  {
-    title: "Review, refine, and support adoption",
-    copy: "Use follow-up recommendations or sprint support to keep the habits safe, useful, and repeatable.",
   },
 ] as const;
 
@@ -255,40 +233,7 @@ export default function Home() {
         </div>
       </div>
 
-      <section className="section method-section scroll-rise" aria-labelledby="method-heading">
-        <div className="shell method-layout">
-          <div className="method-copy">
-            <p className="section-kicker">How the work starts</p>
-            <h2 id="method-heading">Clarify the work before changing the tools.</h2>
-            <p>
-              The useful move is not adding a shiny assistant on top of a messy process. It is understanding the team’s real tasks first, then building training, prompts, review habits, and tool choices around them.
-            </p>
-            <div className="method-proof-grid method-step-grid" role="list" aria-label="Verdantia method steps">
-              {methodSteps.map((step, index) => (
-                <article className="method-proof-card" key={step.title} role="listitem">
-                  <span>{String(index + 1).padStart(2, "0")}</span>
-                  <strong>{step.title}</strong>
-                  <p>{step.copy}</p>
-                </article>
-              ))}
-            </div>
-          </div>
-          <div className="method-static-panel method-map-panel">
-            <div className="method-map-image">
-              <EditorialImage
-                assetKey="generatedMethodMap"
-                fill
-                sizes="(max-width: 900px) 92vw, 42vw"
-              />
-            </div>
-            <div className="method-map-caption" aria-hidden="true">
-              <span>Scattered use</span>
-              <i />
-              <strong>Structured practice</strong>
-            </div>
-          </div>
-        </div>
-      </section>
+      <AdoptionStoryScroll />
 
       <section className="section capability-system-section scroll-rise" aria-labelledby="offers-heading">
         <div className="shell section-heading section-heading-centered">
