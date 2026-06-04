@@ -8,6 +8,7 @@ import {
   prepareWithSegments,
   type LayoutCursor,
 } from "@chenglou/pretext";
+
 import { BrandMark } from "./BrandMark";
 
 const heroStates = [
@@ -31,6 +32,54 @@ const heroStates = [
     label: "Build capability",
     copy: "Training, working materials, champions, and follow-up support make AI use safer, clearer, and easier to repeat after the session.",
     metric: "03",
+  },
+] as const;
+
+const adoptionStorySteps = [
+  {
+    key: "curiosity",
+    marker: "01",
+    title: "Private prompts",
+    label: "Curiosity",
+    copy: "People are already testing AI in pockets: drafts, research threads, meeting notes, spreadsheet shortcuts, and quiet experiments nobody else can repeat.",
+    boardNote: "Unmapped use",
+    artifacts: ["ChatGPT draft", "Copilot summary", "Claude rewrite"],
+  },
+  {
+    key: "risk",
+    marker: "02",
+    title: "Risk becomes visible",
+    label: "Risk",
+    copy: "The team names what needs care: client data, weak sources, confident errors, quality checks, and the moments where human judgement must stay in the loop.",
+    boardNote: "Boundary set",
+    artifacts: ["Data boundary", "Quality check", "Review owner"],
+  },
+  {
+    key: "map",
+    marker: "03",
+    title: "The work is mapped",
+    label: "Map",
+    copy: "Tasks, documents, decisions, inputs, AI roles, review points, owners, and next actions are arranged into a shared operating map.",
+    boardNote: "Workflow map",
+    artifacts: ["Input", "AI task", "Review gate"],
+  },
+  {
+    key: "practice",
+    marker: "04",
+    title: "Practice becomes repeatable",
+    label: "Practice",
+    copy: "Prompt patterns, role examples, weak-to-better comparisons, and review criteria are attached to the map so people can practise against real work.",
+    boardNote: "Prompt practice",
+    artifacts: ["Role prompt", "Example output", "Review rubric"],
+  },
+  {
+    key: "adopt",
+    marker: "05",
+    title: "The habit holds",
+    label: "Adopt",
+    copy: "The session leaves behind usable materials: a checklist, a starter prompt library, a workflow map, and a practical rhythm for follow-up.",
+    boardNote: "Shared habit",
+    artifacts: ["Checklist", "Prompt library", "Roadmap"],
   },
 ] as const;
 
@@ -102,57 +151,6 @@ const pretextSummary =
   "Private experiments become a shared map: where AI helps, where judgement is needed, and which habits the team can repeat safely.";
 
 const pretextTokens = ["private prompts", "Copilot drafts", "review gaps", "shared practice"] as const;
-
-export function HomeLoader() {
-  const [phase, setPhase] = useState<"visible" | "leaving" | "done">("visible");
-  const skipLoader = useRef(false);
-
-  useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      skipLoader.current = true;
-      const doneTimer = window.setTimeout(() => setPhase("done"), 0);
-      return () => window.clearTimeout(doneTimer);
-    }
-
-    if (skipLoader.current) return;
-
-    document.body.classList.add("home-loading");
-    const leaveTimer = window.setTimeout(() => setPhase("leaving"), 1180);
-    const doneTimer = window.setTimeout(() => {
-      document.body.classList.remove("home-loading");
-      setPhase("done");
-    }, 1720);
-
-    return () => {
-      window.clearTimeout(leaveTimer);
-      window.clearTimeout(doneTimer);
-      document.body.classList.remove("home-loading");
-    };
-  }, []);
-
-  if (phase === "done") return null;
-
-  return (
-    <div className={`home-loader ${phase === "leaving" ? "is-leaving" : ""}`} role="status" aria-label="Loading Verdantia homepage">
-      <div className="loader-grid" aria-hidden="true">
-        <span />
-        <span />
-        <span />
-        <span />
-      </div>
-      <div className="loader-paper-stack" aria-hidden="true">
-        <div className="loader-paper loader-paper-one" />
-        <div className="loader-paper loader-paper-two" />
-        <div className="loader-paper loader-paper-three">
-          <BrandMark className="loader-mark" />
-          <span>Verdantia</span>
-          <strong>Make the work visible.</strong>
-        </div>
-      </div>
-      <p>Preparing the field guide</p>
-    </div>
-  );
-}
 
 export function ReactiveArtifactField() {
   useEffect(() => {
@@ -343,52 +341,10 @@ export function ScrollReveal() {
     }
 
     let frame = 0;
-    let curtainDistance = 680;
-    const desktopCurtainQuery = window.matchMedia("(min-width: 1121px) and (min-height: 760px)");
-
-    function clearHeroCurtain() {
-      body.classList.remove("hero-curtain-active", "hero-curtain-open");
-      document.documentElement.style.removeProperty("--hero-curtain-progress");
-      document.documentElement.style.removeProperty("--hero-curtain-lift");
-      document.documentElement.style.removeProperty("--hero-curtain-clip");
-      document.documentElement.style.removeProperty("--hero-curtain-nudge");
-      document.documentElement.style.removeProperty("--hero-curtain-shadow-y");
-      document.documentElement.style.removeProperty("--hero-curtain-shadow-blur");
-      document.documentElement.style.removeProperty("--hero-curtain-cue-opacity");
-    }
-
-    function measureHeroCurtain() {
-      const target = document.getElementById("problem-section") ?? document.getElementById("intro-heading");
-      if (!target || !desktopCurtainQuery.matches) return;
-
-      const targetTop = target.getBoundingClientRect().top + window.scrollY;
-      const headerHeight = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--header-height")) || 0;
-      curtainDistance = Math.max(680, targetTop - headerHeight);
-    }
 
     function updateScrollProgress() {
       const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
       document.documentElement.style.setProperty("--scroll-progress", String(Math.min(1, window.scrollY / max).toFixed(4)));
-
-      if (!desktopCurtainQuery.matches) {
-        clearHeroCurtain();
-        return;
-      }
-
-      const progress = Math.min(1, Math.max(0, window.scrollY / curtainDistance));
-      const eased = 1 - Math.pow(1 - progress, 3);
-      const liftEased = progress * (2 - progress);
-      const visualProgress = progress >= 0.985 ? 1 : eased;
-
-      document.documentElement.style.setProperty("--hero-curtain-progress", progress.toFixed(4));
-      document.documentElement.style.setProperty("--hero-curtain-lift", `${(-4.2 * liftEased).toFixed(3)}svh`);
-      document.documentElement.style.setProperty("--hero-curtain-clip", `${(100 * visualProgress).toFixed(2)}%`);
-      document.documentElement.style.setProperty("--hero-curtain-nudge", `${(-0.28 * liftEased).toFixed(3)}rem`);
-      document.documentElement.style.setProperty("--hero-curtain-shadow-y", `${(14 * liftEased).toFixed(2)}px`);
-      document.documentElement.style.setProperty("--hero-curtain-shadow-blur", `${(38 * liftEased).toFixed(2)}px`);
-      document.documentElement.style.setProperty("--hero-curtain-cue-opacity", String(Math.max(0, 1 - progress * 2.4).toFixed(3)));
-      body.classList.toggle("hero-curtain-active", progress > 0.03 && progress < 0.96);
-      body.classList.toggle("hero-curtain-open", progress >= 0.96);
     }
 
     function scheduleRevealCheck() {
@@ -402,12 +358,10 @@ export function ScrollReveal() {
     }
 
     function handleResize() {
-      measureHeroCurtain();
       scheduleRevealCheck();
     }
 
     targets.forEach((target) => observer.observe(target));
-    measureHeroCurtain();
     updateScrollProgress();
     revealVisibleTargets();
     window.addEventListener("scroll", scheduleRevealCheck, { passive: true });
@@ -422,7 +376,6 @@ export function ScrollReveal() {
       observer.disconnect();
       body.classList.remove("motion-ready");
       document.documentElement.style.removeProperty("--scroll-progress");
-      clearHeroCurtain();
     };
   }, []);
 
@@ -581,6 +534,123 @@ export function HeroStudio() {
         ))}
       </div>
     </div>
+  );
+}
+
+export function AdoptionStoryScroll() {
+  const [active, setActive] = useState(0);
+  const sectionRef = useRef<HTMLElement | null>(null);
+  const current = adoptionStorySteps[active] ?? adoptionStorySteps[0];
+
+  useEffect(() => {
+    const section = sectionRef.current;
+    if (!section) return;
+
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    if (reducedMotion.matches) return;
+
+    const cards = Array.from(section.querySelectorAll<HTMLElement>("[data-story-step]"));
+    if (!cards.length) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visible = entries
+          .filter((entry) => entry.isIntersecting)
+          .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+
+        if (!visible) return;
+        const index = Number((visible.target as HTMLElement).dataset.storyStep ?? 0);
+        if (Number.isFinite(index)) setActive(index);
+      },
+      {
+        root: null,
+        rootMargin: "-34% 0px -42% 0px",
+        threshold: [0.18, 0.35, 0.55, 0.75],
+      },
+    );
+
+    cards.forEach((card) => observer.observe(card));
+
+    return () => observer.disconnect();
+  }, []);
+
+  const progress = adoptionStorySteps.length <= 1 ? 1 : active / (adoptionStorySteps.length - 1);
+
+  return (
+    <section
+      ref={sectionRef}
+      className={`section adoption-story-section adoption-story-${current.key}`}
+      aria-labelledby="adoption-story-heading"
+      style={{ "--story-progress": progress, "--story-active": active } as CSSProperties}
+    >
+      <div className="shell adoption-story-header">
+        <p className="section-kicker">The method</p>
+        <h2 id="adoption-story-heading">Private experiments become shared practice.</h2>
+        <p>
+          Verdantia does not make AI adoption feel mysterious. The work is made visible, the risk is named, the workflow is mapped, and the team leaves with material they can keep using.
+        </p>
+      </div>
+
+      <div className="shell adoption-story-grid">
+        <div className="adoption-board-sticky" aria-hidden="true">
+          <div className="story-board-topline">
+            <span>AI adoption operating map</span>
+            <strong>{current.marker} / 05</strong>
+          </div>
+          <div className="story-progress-rail">
+            <span />
+          </div>
+          <div className="story-operating-board">
+            <div className="story-mess-field">
+              {adoptionStorySteps.slice(0, 3).map((step, index) => (
+                <span className={`story-token story-token-${index + 1}`} key={step.key}>{step.label}</span>
+              ))}
+            </div>
+            <div className="story-workflow-row">
+              {["Input", "AI task", "Review gate", "Reusable output", "Owner"].map((label, index) => (
+                <div className="story-cell" key={label} style={{ "--cell-index": index } as CSSProperties}>
+                  <span>{String(index + 1).padStart(2, "0")}</span>
+                  <strong>{label}</strong>
+                </div>
+              ))}
+            </div>
+            <svg className="story-route-svg" viewBox="0 0 760 260" focusable="false">
+              <path className="story-route-base" d="M62 155H188c36 0 36-54 72-54h92c36 0 36 54 72 54h96c36 0 36-54 72-54h106" />
+              <path className="story-route-live" d="M62 155H188c36 0 36-54 72-54h92c36 0 36 54 72 54h96c36 0 36-54 72-54h106" />
+            </svg>
+            <div className="story-risk-gate">
+              <span>Human review</span>
+              <strong>quality · privacy · source check</strong>
+            </div>
+            <div className="story-output-pack">
+              {current.artifacts.map((artifact) => (
+                <span key={artifact}>{artifact}</span>
+              ))}
+            </div>
+          </div>
+          <div className="story-board-note">
+            <span>{current.boardNote}</span>
+            <strong>{current.title}</strong>
+          </div>
+        </div>
+
+        <div className="adoption-story-copy" role="list" aria-label="Verdantia adoption story steps">
+          {adoptionStorySteps.map((step, index) => (
+            <article
+              className={index === active ? "is-active" : ""}
+              data-story-step={index}
+              key={step.key}
+              role="listitem"
+            >
+              <span>{step.marker}</span>
+              <p>{step.label}</p>
+              <h3>{step.title}</h3>
+              <p>{step.copy}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
   );
 }
 

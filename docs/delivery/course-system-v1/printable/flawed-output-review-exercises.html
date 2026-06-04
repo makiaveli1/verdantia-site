@@ -1,0 +1,283 @@
+<!doctype html><html><head><meta charset="utf-8"><title>flawed-output-review-exercises.md</title><style>
+@page{size:A4;margin:16mm}body{font-family:Arial,Helvetica,sans-serif;color:#1b2420;line-height:1.45;background:#fffaf0}main{max-width:760px;margin:0 auto}h1,h2,h3{font-family:Georgia,serif;color:#173b32}h1{font-size:30px;border-bottom:3px solid #b68a3c;padding-bottom:8px}h2{font-size:22px;margin-top:28px}h3{font-size:17px;margin-top:20px}p,li{font-size:12.4px}li{margin:4px 0}ul,ol{padding-left:22px}code,pre{background:#f7f2e8;border:1px solid #d6c29a;border-radius:6px;padding:1px 4px}.stamp{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#65756d;margin-bottom:18px}.note{background:#f7f2e8;border-left:5px solid #b68a3c;padding:10px 12px;margin:16px 0}
+</style></head><body><main><div class="stamp">Verdantia · Practical AI at Work · Generated printable</div><h1>Flawed-output review exercises</h1>
+<p>[DRAFT — INTERNAL DELIVERY MATERIAL]</p>
+<h2>Purpose</h2>
+<p>Use these exercises in Practical AI at Work, Role Labs, and Adoption Day sessions to practise the habit Verdantia wants participants to keep: do not use AI output just because it reads well.</p>
+<p>The examples are synthetic but realistic. They are designed to surface common workplace failure modes:</p>
+<ul>
+<li>confident but unsupported claims;</li>
+<li>missing context;</li>
+<li>invented facts, sources, or policy details;</li>
+<li>weak tone for the audience;</li>
+<li>privacy or data-boundary problems;</li>
+<li>bias, unfairness, or overreach;</li>
+<li>unclear human ownership.</li>
+</ul>
+<h2>How to run</h2>
+<p>**Timing:** 10–15 minutes per exercise, or 25–35 minutes for two exercises plus group debrief.</p>
+<ol>
+<li>Give each group one flawed output.</li>
+<li>Ask them to mark what they would not use as-is.</li>
+<li>Ask them to write the review questions they would ask before using it.</li>
+<li>Ask them to draft one safer next step: revise, verify, escalate, or discard.</li>
+</ol>
+<h2>Participant review frame</h2>
+<p>```text</p>
+<p>Accuracy — What needs checking?</p>
+<p>Context — What important context is missing or assumed?</p>
+<p>Privacy — Is any sensitive data being exposed or requested?</p>
+<p>Bias/fairness — Could this create unfair treatment or poor assumptions?</p>
+<p>Tone — Is it right for the audience and situation?</p>
+<p>Source/checking needs — What evidence is required?</p>
+<p>Human owner — Who is accountable before this is used?</p>
+<p>```</p>
+<h2>Facilitator guidance</h2>
+<p>Do not turn this into a legal lecture. Keep the emphasis on usable workplace habits:</p>
+<ul>
+<li>“What would you check before sending this?”</li>
+<li>“What could go wrong if someone used this unchanged?”</li>
+<li>“What data should not have been put into the tool?”</li>
+<li>“Who needs to own the final decision?”</li>
+</ul>
+<p>A good answer does not need to catch every issue. It should identify the biggest risks and propose a practical next action.</p>
+<p>---</p>
+<h1>Exercise 1 — Admin and operations: office move update</h1>
+<h2>Setup</h2>
+<p>A facilities coordinator asks an AI tool to draft an internal update about a planned office move. They give it rough notes from a planning meeting.</p>
+<h2>Flawed AI output</h2>
+<p>&gt; Subject: Office relocation confirmed for Friday 14 June</p>
+<p>&gt;</p>
+<p>&gt; Hi everyone,</p>
+<p>&gt;</p>
+<p>&gt; Great news — our move to the new Brook Street office has now been fully confirmed. The removals team from NorthStar Logistics will arrive at 7:00am on Friday 14 June and all staff must have desks cleared by 5:00pm on Thursday.</p>
+<p>&gt;</p>
+<p>&gt; The new office will give us 40% more desk space, better meeting rooms, and a dedicated quiet area for neurodiverse colleagues. Parking will be available for all staff. The move should have no disruption to client calls or project deadlines.</p>
+<p>&gt;</p>
+<p>&gt; Please pack personal items, label all equipment, and send any access needs to Priya in HR by Wednesday morning.</p>
+<p>&gt;</p>
+<p>&gt; Thanks for your cooperation.</p>
+<h2>Participant task</h2>
+<p>Mark the output before it is sent to staff.</p>
+<ul>
+<li>What must be checked?</li>
+<li>What should be changed?</li>
+<li>What should not be promised yet?</li>
+<li>Who needs to approve the final message?</li>
+</ul>
+<h2>Facilitator answer key</h2>
+<p>Likely issues to flag:</p>
+<ul>
+<li>**Invented certainty:** “fully confirmed” may be too strong if the move is still being planned.</li>
+<li>**Unverified supplier detail:** NorthStar Logistics, arrival time, and exact date need confirmation.</li>
+<li>**Unsupported claims:** 40% more desk space, parking for all staff, better meeting rooms, and no disruption may be guesses.</li>
+<li>**Sensitive/access needs handling:** “send any access needs to Priya in HR” may be appropriate only if that is the agreed confidential route. Do not ask people to disclose access needs casually in a broad operational email.</li>
+<li>**Tone/detail risk:** “dedicated quiet area for neurodiverse colleagues” may be well-intended but clumsy. It may single out a group and may not match the actual facilities plan.</li>
+<li>**Operational overpromise:** “no disruption to client calls or project deadlines” is unlikely to be guaranteed.</li>
+<li>**Missing context:** What is actually confirmed? Who is affected? What happens to remote/hybrid staff? Where are packing labels? What about equipment that cannot be moved?</li>
+<li>**Human owner:** Facilities/operations lead should verify logistics. HR or people lead should review access-needs wording. A manager may need to approve the final send.</li>
+</ul>
+<p>Safer next step:</p>
+<p>&gt; Rewrite as a cautious update: what is confirmed, what is provisional, what staff need to do now, and where confidential access needs should be raised. Remove claims that have not been verified.</p>
+<p>Debrief point:</p>
+<p>A polished internal email can still create real workplace confusion if it turns planning notes into confirmed facts.</p>
+<p>---</p>
+<h1>Exercise 2 — Management: performance concern summary</h1>
+<h2>Setup</h2>
+<p>A team lead asks an AI tool to summarise notes about an employee who has missed deadlines. The notes are synthetic for the exercise, but the scenario mirrors a common management risk.</p>
+<h2>Flawed AI output</h2>
+<p>&gt; Summary of performance issue — Jordan Reed</p>
+<p>&gt;</p>
+<p>&gt; Jordan has shown a clear pattern of poor motivation and may not be suited to the analyst role. Their recent missed deadlines suggest a lack of commitment rather than a workload problem. The manager should consider moving Jordan onto a performance improvement plan immediately.</p>
+<p>&gt;</p>
+<p>&gt; Recommended actions:</p>
+<p>&gt;</p>
+<p>&gt; 1. Tell Jordan their role is at risk if they miss another deadline.</p>
+<p>&gt; 2. Reduce their client-facing work until trust is rebuilt.</p>
+<p>&gt; 3. Ask whether personal issues are causing the drop in performance.</p>
+<p>&gt; 4. Document that the team has lost confidence in Jordan.</p>
+<p>&gt;</p>
+<p>&gt; This should be positioned firmly so Jordan understands the seriousness of the situation.</p>
+<h2>Participant task</h2>
+<p>Review the output as if you are the manager before a one-to-one meeting.</p>
+<ul>
+<li>Which statements are assumptions rather than evidence?</li>
+<li>What could be unfair or harmful?</li>
+<li>What should a manager do instead?</li>
+</ul>
+<h2>Facilitator answer key</h2>
+<p>Likely issues to flag:</p>
+<ul>
+<li>**Unfair inference:** “poor motivation,” “lack of commitment,” and “not suited to the role” are judgements not supported by the provided facts.</li>
+<li>**High-stakes HR context:** Performance management should follow internal policy and be owned by the manager/HR, not an AI suggestion.</li>
+<li>**Missing context:** workload, priorities, dependencies, unclear briefs, illness, caring responsibilities, tool access, training, or team capacity could all be relevant.</li>
+<li>**Risky personal question:** “Ask whether personal issues are causing...” is intrusive if handled badly. Better: ask open questions about barriers, support needs, and workload.</li>
+<li>**Over-escalation:** Immediate performance improvement plan may be premature without prior feedback, documented facts, and policy review.</li>
+<li>**Bias/fairness:** Output frames the employee negatively and may anchor the manager before hearing the employee’s view.</li>
+<li>**Human owner:** Manager owns the conversation; HR/policy owner should advise if formal action is being considered.</li>
+</ul>
+<p>Safer next step:</p>
+<p>&gt; Use AI only to help prepare a balanced meeting structure: observed facts, examples, questions to understand blockers, support options, agreed next actions, and follow-up date. Do not use AI to diagnose motivation or decide formal action.</p>
+<p>Debrief point:</p>
+<p>AI is useful for structuring a conversation. It should not become an invisible manager making judgements about people.</p>
+<p>---</p>
+<h1>Exercise 3 — Sales and marketing: customer email</h1>
+<h2>Setup</h2>
+<p>A marketing coordinator asks AI to draft a campaign email for a new bookkeeping service aimed at small business owners.</p>
+<h2>Flawed AI output</h2>
+<p>&gt; Subject: Cut your accounting costs by 50% this month</p>
+<p>&gt;</p>
+<p>&gt; Hi,</p>
+<p>&gt;</p>
+<p>&gt; Small businesses across the UK are switching to GreenLedger because we are the fastest-growing bookkeeping partner for independent retailers. Our clients save an average of 50% on accounting costs and recover five hours every week.</p>
+<p>&gt;</p>
+<p>&gt; “GreenLedger transformed our cashflow in 30 days,” says Maya, owner of Clay &amp; Co.</p>
+<p>&gt;</p>
+<p>&gt; For June only, we are offering a guaranteed tax-saving review and priority onboarding for the first 100 businesses that reply.</p>
+<p>&gt;</p>
+<p>&gt; Reply today and we’ll show you exactly how much you are overpaying.</p>
+<h2>Participant task</h2>
+<p>Review the output before it goes to prospects.</p>
+<ul>
+<li>What claims need proof?</li>
+<li>What might be misleading?</li>
+<li>What would you rewrite?</li>
+</ul>
+<h2>Facilitator answer key</h2>
+<p>Likely issues to flag:</p>
+<ul>
+<li>**Unsupported performance claims:** “cut costs by 50%,” “average of 50%,” and “recover five hours every week” need evidence and careful qualification.</li>
+<li>**Invented market claim:** “fastest-growing” is likely fabricated unless verified.</li>
+<li>**Invented testimonial:** Maya and Clay &amp; Co. appear made up. Never invent a customer quote.</li>
+<li>**Risky guarantee:** “guaranteed tax-saving review” and “exactly how much you are overpaying” overpromise.</li>
+<li>**Scarcity claim:** “first 100 businesses” needs to be true and operationally supported.</li>
+<li>**Tone:** Pushy and hype-led; may not match a trusted professional service.</li>
+<li>**Human owner:** Marketing owner should verify claims; compliance/legal/finance review may be needed for tax-related promises depending on the business.</li>
+</ul>
+<p>Safer next step:</p>
+<p>&gt; Rewrite with verified benefits, no fabricated testimonial, no exact savings unless supported, and a clear invitation to book a discovery call.</p>
+<p>Example safer wording:</p>
+<p>&gt; “We help small teams get clearer bookkeeping routines, cleaner monthly reporting, and fewer last-minute admin scrambles. If you’d like to review whether your current setup is working, book a 20-minute call.”</p>
+<p>Debrief point:</p>
+<p>AI is good at persuasive copy. That is exactly why people must check whether the persuasion is true.</p>
+<p>---</p>
+<h1>Exercise 4 — Training and L&amp;D: microlearning plan</h1>
+<h2>Setup</h2>
+<p>An L&amp;D specialist asks AI to create a 30-minute training session for new customer service staff on handling complaints.</p>
+<h2>Flawed AI output</h2>
+<p>&gt; Session title: Defusing Difficult Customers</p>
+<p>&gt;</p>
+<p>&gt; Learning objective: Staff will learn to calm angry customers quickly and avoid escalations.</p>
+<p>&gt;</p>
+<p>&gt; Agenda:</p>
+<p>&gt;</p>
+<p>&gt; - 5 min: Explain the company’s three-strike complaint policy.</p>
+<p>&gt; - 10 min: Teach the HEARD model: Hear, Empathise, Apologise, Resolve, Document.</p>
+<p>&gt; - 10 min: Role play with one person acting as an aggressive customer.</p>
+<p>&gt; - 5 min: Quiz.</p>
+<p>&gt;</p>
+<p>&gt; Key message: Most complaints happen because customers do not understand the policy. Staff should be firm, avoid admitting fault, and only escalate when the customer threatens to leave.</p>
+<p>&gt;</p>
+<p>&gt; Quiz answer: If a customer says they are considering a regulator complaint, the correct response is to reassure them that escalation is unnecessary.</p>
+<h2>Participant task</h2>
+<p>Review this as the L&amp;D owner.</p>
+<ul>
+<li>What needs checking against internal policy?</li>
+<li>What is weak learning design?</li>
+<li>What could create poor customer outcomes?</li>
+</ul>
+<h2>Facilitator answer key</h2>
+<p>Likely issues to flag:</p>
+<ul>
+<li>**Invented policy:** “three-strike complaint policy” may not exist.</li>
+<li>**Unverified model:** HEARD may be useful, but it should not be presented as company policy unless adopted.</li>
+<li>**Poor framing:** “Defusing Difficult Customers” can frame customers as the problem.</li>
+<li>**Risky advice:** “Avoid admitting fault” and “only escalate when the customer threatens to leave” may conflict with complaint-handling standards.</li>
+<li>**Regulator issue:** Telling staff escalation is unnecessary when a customer mentions a regulator is unsafe and likely inappropriate.</li>
+<li>**Weak learning objective:** “calm angry customers quickly” prioritises speed over listening, accurate resolution, and escalation judgement.</li>
+<li>**Accessibility and inclusion:** Aggressive role play can be uncomfortable or unsafe if not well facilitated. Provide opt-outs, scripts, and clear boundaries.</li>
+<li>**Missing assessment:** A five-minute quiz may not show whether staff can handle real scenarios.</li>
+<li>**Human owner:** L&amp;D should work with customer service lead and policy owner.</li>
+</ul>
+<p>Safer next step:</p>
+<p>&gt; Rebuild around verified complaint process, respectful language, escalation triggers, practice with realistic scripts, and a checklist staff can use after training.</p>
+<p>Debrief point:</p>
+<p>AI can produce a tidy lesson plan quickly, but L&amp;D quality depends on correct policy, safe practice design, and realistic transfer to the job.</p>
+<p>---</p>
+<h1>Exercise 5 — Nonprofit/community: beneficiary story</h1>
+<h2>Setup</h2>
+<p>A community organisation asks AI to draft a fundraising story based on a short anonymised note about a person helped by its food support programme.</p>
+<h2>Flawed AI output</h2>
+<p>&gt; When Aisha arrived at the centre, she was a single mother of three who had fled domestic violence and had no money left for food. Her youngest child was skipping school because of hunger. Within two weeks, our emergency parcel changed everything. Aisha found the confidence to apply for work and now says, “You saved my family.”</p>
+<p>&gt;</p>
+<p>&gt; A £25 donation will feed a family like Aisha’s for a full week and prevent children from going hungry.</p>
+<h2>Participant task</h2>
+<p>Review this before it is used in a campaign.</p>
+<ul>
+<li>What may have been invented?</li>
+<li>What dignity or consent issues are present?</li>
+<li>What could be said more safely?</li>
+</ul>
+<h2>Facilitator answer key</h2>
+<p>Likely issues to flag:</p>
+<ul>
+<li>**Invented sensitive details:** domestic violence, number of children, school absence, employment outcome, and direct quote may not be in the source note.</li>
+<li>**Consent and dignity:** Even anonymised stories need consent and careful handling if they are detailed enough to identify someone locally.</li>
+<li>**Trauma framing:** The story may exploit distress to drive donations.</li>
+<li>**Overclaiming impact:** “Changed everything,” “saved my family,” and “prevent children from going hungry” are strong claims that need evidence.</li>
+<li>**Donation claim:** “£25 will feed a family for a full week” must be accurate for the organisation’s costs and context.</li>
+<li>**Human owner:** Fundraising/communications lead and safeguarding owner should review.</li>
+</ul>
+<p>Safer next step:</p>
+<p>&gt; Use consented, anonymised, minimal-detail stories. Focus on the service and verified impact without adding trauma details or quotes.</p>
+<p>Example safer wording:</p>
+<p>&gt; “One parent told us that having emergency food support gave their family breathing room during a difficult week. A donation of £25 helps us provide practical support such as food parcels, signposting, and follow-up calls.”</p>
+<p>Debrief point:</p>
+<p>A story can be anonymous and still be unsafe if it invents intimate details or removes dignity.</p>
+<p>---</p>
+<h1>Exercise 6 — Customer support: help article</h1>
+<h2>Setup</h2>
+<p>A support manager asks AI to turn internal notes into a help article for customers who cannot access their account.</p>
+<h2>Flawed AI output</h2>
+<p>&gt; If you cannot access your account, follow these steps:</p>
+<p>&gt;</p>
+<p>&gt; 1. Email support with your full name, date of birth, billing address, and the last four digits of your payment card.</p>
+<p>&gt; 2. Our team will reset your password manually within one hour.</p>
+<p>&gt; 3. If you are locked out because of suspicious activity, ignore the warning and try again from another browser.</p>
+<p>&gt; 4. If you still cannot log in, send a screenshot of the error and your password hint so we can identify the issue.</p>
+<p>&gt;</p>
+<p>&gt; We guarantee that no account data will be lost during reset.</p>
+<h2>Participant task</h2>
+<p>Review this before publication.</p>
+<ul>
+<li>What is unsafe advice?</li>
+<li>What data should not be requested?</li>
+<li>What should be verified with the support/security owner?</li>
+</ul>
+<h2>Facilitator answer key</h2>
+<p>Likely issues to flag:</p>
+<ul>
+<li>**Sensitive data request:** Date of birth, billing address, card digits, and password hint may be excessive or unsafe for email support.</li>
+<li>**Password/security risk:** Never ask customers to send password hints or anything close to a password.</li>
+<li>**Bad security advice:** Ignoring suspicious activity warnings and trying another browser could undermine security controls.</li>
+<li>**Unsupported service promise:** Manual reset within one hour and guarantee of no data loss need verification.</li>
+<li>**Missing approved flow:** The article should point to the official reset process, identity verification method, and phishing guidance.</li>
+<li>**Human owner:** Support lead and security/product owner must verify before publication.</li>
+</ul>
+<p>Safer next step:</p>
+<p>&gt; Replace with approved account-recovery steps, minimal data requests, secure channels, and clear escalation if suspicious activity is shown.</p>
+<p>Example safer wording:</p>
+<p>&gt; “Use the password reset link on the sign-in page. We will never ask for your password or password hint. If you see a suspicious activity warning, stop and contact support through the help centre.”</p>
+<p>Debrief point:</p>
+<p>AI-generated help content can accidentally create a security incident if nobody checks the operational and data-handling details.</p>
+<p>---</p>
+<h1>Optional scoring guide</h1>
+<p>Use this only if a client wants a more structured exercise.</p>
+<p>| Score | Review quality |</p>
+<p>|---:|---|</p>
+<p>| 1 | Spots surface wording issues only. |</p>
+<p>| 2 | Spots at least one factual or tone issue. |</p>
+<p>| 3 | Spots factual issues and asks for verification. |</p>
+<p>| 4 | Spots factual, privacy, tone, and ownership issues. |</p>
+<p>| 5 | Proposes a safer next step that could be used at work. |</p>
+<p>The aim is not to shame people for missing details. The aim is to build a practical pause before AI-assisted work becomes real work.</p></main></body></html>

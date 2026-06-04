@@ -1,5 +1,6 @@
 import { AIPathfinder } from "@/components/AIPathfinder";
 import { ButtonLink } from "@/components/ButtonLink";
+import { EditorialImage } from "@/components/EditorialImage";
 import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
 import { pageMetadata } from "@/lib/metadata";
@@ -54,8 +55,9 @@ export default function PathfinderPage() {
       />
       <PageHero
         kicker="AI Pathfinder"
-        title="Find the lightest useful AI starting point."
+        title="Use the Pathfinder, then move the brief."
         visual="capabilities"
+        asset="pathfinder"
         meta={["Team route", "Learning labs", "Partner delivery", "Brief ready"]}
         actions={
           <>
@@ -67,7 +69,7 @@ export default function PathfinderPage() {
         }
       >
         <p>
-          A focused decision tool for teams, training providers, community groups, and individual professionals who need practical AI support without guessing the package first.
+          A focused decision tool for people who do not want to guess the package first. Answer the questions, get the route, then carry the brief into contact.
         </p>
       </PageHero>
 
@@ -84,6 +86,15 @@ export default function PathfinderPage() {
               The Pathfinder is deliberately simple. It translates the current situation into a practical starting route, then gives you enough context to discuss scope, timing, and risk properly.
             </p>
           </div>
+          <figure className="generated-asset-figure pathfinder-map-image">
+            <EditorialImage
+              assetKey="pathfinderDecisionMap"
+              fill
+              priority
+              sizes="(max-width: 900px) 92vw, 34vw"
+            />
+            <figcaption>The recommendation route as decision cards, risk markers, and a final brief.</figcaption>
+          </figure>
           <div className="pathfinder-explainer-grid" role="list" aria-label="Ways to use the Pathfinder result">
             {resultUses.map((item) => (
               <article key={item.title} role="listitem">
@@ -121,7 +132,7 @@ export default function PathfinderPage() {
               Compare offers
             </ButtonLink>
             <ButtonLink href="/contact" variant="light">
-              Book a practical AI call
+              Request a practical AI call
             </ButtonLink>
           </div>
         </div>

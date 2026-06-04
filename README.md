@@ -134,6 +134,11 @@ The current sitemap includes:
 
 - `/`
 - `/offers`
+- `/offers/ai-team-briefing`
+- `/offers/practical-ai-workshop`
+- `/offers/ai-adoption-day`
+- `/offers/ai-adoption-sprint`
+- `/offers/ai-video-social-ads`
 - `/pathfinder`
 - `/learning`
 - `/company`

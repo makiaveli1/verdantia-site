@@ -1,0 +1,285 @@
+<!doctype html><html><head><meta charset="utf-8"><title>safe-data-scenarios.md</title><style>
+@page{size:A4;margin:16mm}body{font-family:Arial,Helvetica,sans-serif;color:#1b2420;line-height:1.45;background:#fffaf0}main{max-width:760px;margin:0 auto}h1,h2,h3{font-family:Georgia,serif;color:#173b32}h1{font-size:30px;border-bottom:3px solid #b68a3c;padding-bottom:8px}h2{font-size:22px;margin-top:28px}h3{font-size:17px;margin-top:20px}p,li{font-size:12.4px}li{margin:4px 0}ul,ol{padding-left:22px}code,pre{background:#f7f2e8;border:1px solid #d6c29a;border-radius:6px;padding:1px 4px}.stamp{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#65756d;margin-bottom:18px}.note{background:#f7f2e8;border-left:5px solid #b68a3c;padding:10px 12px;margin:16px 0}
+</style></head><body><main><div class="stamp">Verdantia · Practical AI at Work · Generated printable</div><h1>Safe data scenarios</h1>
+<p>[DRAFT — INTERNAL DELIVERY MATERIAL]</p>
+<h2>Purpose</h2>
+<p>Use these scenarios to help participants decide what information is safe to use with AI tools, what needs anonymising, what must stay inside approved systems, and what should not be used at all without a policy owner.</p>
+<p>The aim is practical judgement, not legalese. Participants should leave with a simple habit:</p>
+<p>&gt; Before using AI, check the work, the tool, the data, and the person accountable for the final output.</p>
+<h2>How to run</h2>
+<p>**Timing:** 20–35 minutes.</p>
+<ol>
+<li>Split participants into pairs or small groups.</li>
+<li>Give each group 4–6 scenarios.</li>
+<li>Ask them to choose a handling route for each scenario.</li>
+<li>Debrief using the answer key.</li>
+</ol>
+<h2>Handling routes</h2>
+<p>Use these four labels during the activity.</p>
+<p>| Label | Meaning | Practical action |</p>
+<p>|---|---|---|</p>
+<p>| **A — OK to use** | Low-risk information that is public, generic, or already intended for broad sharing. | Use normal judgement and review the output. |</p>
+<p>| **B — Use approved/internal tool only** | Information may be work-sensitive but can be used in an approved environment with the right permissions. | Check tool approval and access settings before use. |</p>
+<p>| **C — Anonymise or reduce first** | The task is reasonable, but the raw data contains names, identifiers, sensitive detail, or unnecessary specifics. | Remove or replace details before prompting. |</p>
+<p>| **D — Do not use / ask the owner** | Data is too sensitive, regulated, confidential, high-stakes, or outside the participant’s authority. | Do not paste it into a general AI tool. Ask the policy, data, legal, HR, safeguarding, security, or client owner. |</p>
+<h2>Quick rule of thumb</h2>
+<p>If the information would be a problem in the wrong inbox, it is probably a problem in the wrong AI tool.</p>
+<p>---</p>
+<h1>Scenario set</h1>
+<h2>Scenario 1 — Public event description</h2>
+<p>A charity team wants help rewriting the public description for a community open day. The source text is already published on the charity’s website and contains date, time, location, accessibility notes, and the public contact email.</p>
+<p>**Participant question:** Can this be pasted into an AI tool for rewriting?</p>
+<h3>Facilitator answer key</h3>
+<p>Recommended route: **A — OK to use**</p>
+<p>Why:</p>
+<ul>
+<li>The information is already public and intended for broad sharing.</li>
+<li>The task is low risk: rewriting for clarity and tone.</li>
+</ul>
+<p>Practical checks:</p>
+<ul>
+<li>Review for accuracy after rewriting.</li>
+<li>Check that accessibility and contact details are not changed.</li>
+<li>Do not let the tool invent sponsors, prices, or services.</li>
+</ul>
+<p>---</p>
+<h2>Scenario 2 — Customer complaint email</h2>
+<p>A support agent wants AI to summarise a customer complaint. The email includes the customer’s full name, account number, order reference, phone number, address, and a detailed complaint about a missed delivery.</p>
+<p>**Participant question:** Can the agent paste the email into a general AI tool?</p>
+<h3>Facilitator answer key</h3>
+<p>Recommended route: **C — Anonymise or reduce first**, or **B — Use approved/internal tool only** if the organisation has one for support data.</p>
+<p>Why:</p>
+<ul>
+<li>The raw email contains personal data and customer identifiers.</li>
+<li>The task is reasonable, but the prompt does not need every detail.</li>
+</ul>
+<p>Safer version:</p>
+<p>&gt; “Summarise this customer complaint into issue, impact, requested outcome, and next action. Customer A says an order was due Monday, did not arrive, and they had to cancel an installation appointment. They want a replacement delivery date and refund of the delivery fee.”</p>
+<p>Practical checks:</p>
+<ul>
+<li>Keep account numbers, phone numbers, addresses, and order references out of general tools.</li>
+<li>Use approved support systems for customer-specific action.</li>
+<li>Human support owner decides the response.</li>
+</ul>
+<p>---</p>
+<h2>Scenario 3 — Employee sickness notes</h2>
+<p>A manager wants AI to draft a return-to-work conversation plan. Their notes include the employee’s name, recent sickness dates, medication details, family situation, and comments from colleagues about reliability.</p>
+<p>**Participant question:** Is this suitable for AI support?</p>
+<h3>Facilitator answer key</h3>
+<p>Recommended route: **D — Do not use / ask the owner** for raw notes. A reduced, generic planning prompt may be acceptable.</p>
+<p>Why:</p>
+<ul>
+<li>Health details and family circumstances are highly sensitive.</li>
+<li>Colleague comments may be unfair, unverified, or inappropriate.</li>
+<li>Return-to-work processes are high-stakes for the employee and organisation.</li>
+</ul>
+<p>Safer version:</p>
+<p>&gt; “Help me prepare a fair return-to-work conversation structure. Include: welcome back, check wellbeing, discuss any support needs, clarify current priorities, agree next steps, and note when HR guidance is needed. Do not make assumptions about health or performance.”</p>
+<p>Practical checks:</p>
+<ul>
+<li>Follow internal HR policy.</li>
+<li>Do not ask AI to judge reliability or medical issues.</li>
+<li>Manager and HR own the final plan.</li>
+</ul>
+<p>---</p>
+<h2>Scenario 4 — Sales pipeline review</h2>
+<p>A sales manager wants AI to analyse the quarter’s pipeline. The spreadsheet includes company names, deal values, probability ratings, next-step notes, and private comments such as “finance director seems unhappy with current supplier.”</p>
+<p>**Participant question:** Can this be uploaded to an AI tool for analysis?</p>
+<h3>Facilitator answer key</h3>
+<p>Recommended route: **B — Use approved/internal tool only** or **C — Anonymise or reduce first**.</p>
+<p>Why:</p>
+<ul>
+<li>The data is commercially sensitive.</li>
+<li>Private notes about prospects may be confidential and reputationally sensitive.</li>
+<li>A general AI tool may not be approved for live pipeline data.</li>
+</ul>
+<p>Safer version:</p>
+<p>&gt; Use anonymised deal labels, bands instead of exact values, and remove private comments: “Deal A: £25k–£50k, proposal sent, next step scheduled, risk: budget approval.”</p>
+<p>Practical checks:</p>
+<ul>
+<li>Check whether the tool is approved for CRM/export data.</li>
+<li>Remove unnecessary names and commentary.</li>
+<li>Validate any analysis against the source spreadsheet.</li>
+</ul>
+<p>---</p>
+<h2>Scenario 5 — Board paper summary</h2>
+<p>An operations director wants AI to summarise a confidential board paper about potential redundancies, cost reductions, supplier negotiations, and next year’s budget.</p>
+<p>**Participant question:** Can they use AI to produce a shorter version?</p>
+<h3>Facilitator answer key</h3>
+<p>Recommended route: **D — Do not use / ask the owner**, unless there is a specifically approved internal tool and governance route.</p>
+<p>Why:</p>
+<ul>
+<li>The paper contains confidential, high-impact business and employee information.</li>
+<li>Redundancy planning and budget decisions are sensitive and time-bound.</li>
+<li>Supplier negotiations may be commercially confidential.</li>
+</ul>
+<p>Practical checks:</p>
+<ul>
+<li>Ask the document owner or governance lead.</li>
+<li>If an approved tool exists, confirm permissions and retention settings.</li>
+<li>Consider manual summary or tightly controlled internal workflow.</li>
+</ul>
+<p>Safer AI-adjacent use:</p>
+<p>&gt; Ask AI for a generic board-paper summary structure without pasting the paper: “Give me a concise structure for summarising a confidential board paper for directors.”</p>
+<p>---</p>
+<h2>Scenario 6 — Public job advert</h2>
+<p>An HR coordinator wants AI to improve the wording of a job advert. The advert has already been approved for publication and contains no internal salary bands beyond the published range.</p>
+<p>**Participant question:** Is this safe to use?</p>
+<h3>Facilitator answer key</h3>
+<p>Recommended route: **A — OK to use**</p>
+<p>Why:</p>
+<ul>
+<li>The information is intended to be public.</li>
+<li>The task is improving clarity, structure, and accessibility.</li>
+</ul>
+<p>Practical checks:</p>
+<ul>
+<li>Check that AI does not add qualifications, duties, benefits, or flexibility promises.</li>
+<li>Review for inclusive language.</li>
+<li>Keep the approved salary and conditions unchanged.</li>
+</ul>
+<p>Useful prompt:</p>
+<p>&gt; “Rewrite this job advert in plain English. Keep the duties, salary range, location, contract type, and benefits exactly as stated. Flag any wording that may discourage applicants unnecessarily.”</p>
+<p>---</p>
+<h2>Scenario 7 — Training feedback survey</h2>
+<p>An L&amp;D team wants AI to summarise free-text feedback from a workshop. The comments include names of facilitators and a few comments that identify participants by role, such as “the new finance assistant was clearly lost.”</p>
+<p>**Participant question:** What should happen before using AI?</p>
+<h3>Facilitator answer key</h3>
+<p>Recommended route: **C — Anonymise or reduce first**, or **B — Use approved/internal tool only** for internal survey tools with AI features.</p>
+<p>Why:</p>
+<ul>
+<li>Feedback can identify individuals, especially in small teams.</li>
+<li>Named criticism can be sensitive.</li>
+<li>The useful task is theme analysis, not exposing raw comments.</li>
+</ul>
+<p>Safer version:</p>
+<p>&gt; Remove names and unique role identifiers. Group comments by theme: pacing, examples, confidence, tool access, follow-up needs.</p>
+<p>Practical checks:</p>
+<ul>
+<li>Do not paste raw identifiable comments into a general tool.</li>
+<li>Preserve minority concerns; do not only summarise the majority view.</li>
+<li>Human L&amp;D owner reviews themes before sharing.</li>
+</ul>
+<p>---</p>
+<h2>Scenario 8 — Internal policy draft</h2>
+<p>A people team wants AI to improve the readability of a draft hybrid-working policy. The draft is not yet approved but contains no employee names, personal data, or confidential case examples.</p>
+<p>**Participant question:** Is AI use appropriate?</p>
+<h3>Facilitator answer key</h3>
+<p>Recommended route: **B — Use approved/internal tool only** or **C — Reduce first** depending on policy sensitivity.</p>
+<p>Why:</p>
+<ul>
+<li>Even without personal data, an unapproved policy can be internally sensitive.</li>
+<li>AI may accidentally change meaning or introduce obligations.</li>
+</ul>
+<p>Practical checks:</p>
+<ul>
+<li>Use the organisation’s approved tool if available.</li>
+<li>Ask for readability suggestions, not final policy decisions.</li>
+<li>Track changes manually.</li>
+<li>Policy owner/HR/legal reviewer must approve final wording.</li>
+</ul>
+<p>Useful prompt:</p>
+<p>&gt; “Suggest plain-English improvements to this draft. Do not add new rules, rights, eligibility criteria, or manager responsibilities. Flag unclear wording separately.”</p>
+<p>---</p>
+<h2>Scenario 9 — Product roadmap notes</h2>
+<p>A product manager wants AI to turn roadmap notes into a client-facing update. The notes include unreleased feature ideas, target dates, known defects, and comments about a competitor.</p>
+<p>**Participant question:** Can these notes be pasted into AI for drafting?</p>
+<h3>Facilitator answer key</h3>
+<p>Recommended route: **D — Do not use / ask the owner** for raw notes; **C — Reduce first** may be possible.</p>
+<p>Why:</p>
+<ul>
+<li>Roadmap timing, defects, and competitor comments are commercially sensitive.</li>
+<li>AI may turn tentative ideas into promises.</li>
+<li>Client-facing updates need careful product and account approval.</li>
+</ul>
+<p>Safer version:</p>
+<p>&gt; Provide only approved talking points: “We are improving reporting, simplifying onboarding, and reviewing integration requests. Draft a short client update that avoids dates and commitments.”</p>
+<p>Practical checks:</p>
+<ul>
+<li>Confirm what is approved for external sharing.</li>
+<li>Remove competitor commentary and defect details.</li>
+<li>Product owner signs off before use.</li>
+</ul>
+<p>---</p>
+<h2>Scenario 10 — Finance variance explanation</h2>
+<p>A finance analyst wants AI to explain monthly budget variances. The data includes department names, actual spend, forecast spend, supplier names, and one note that a manager approved spend outside policy.</p>
+<p>**Participant question:** Is this safe to upload?</p>
+<h3>Facilitator answer key</h3>
+<p>Recommended route: **B — Use approved/internal tool only** or **C — Anonymise or reduce first**. The policy breach note may require **D — ask the owner**.</p>
+<p>Why:</p>
+<ul>
+<li>Finance data and supplier spend can be commercially sensitive.</li>
+<li>A policy breach note could affect an individual and should be handled through proper channels.</li>
+<li>AI can help explain numbers, but it should not casually process disciplinary or audit-sensitive comments.</li>
+</ul>
+<p>Safer version:</p>
+<p>&gt; Use department codes, spend bands, and neutral variance reasons. Remove names and policy-breach notes unless the approved finance/audit workflow allows them.</p>
+<p>Practical checks:</p>
+<ul>
+<li>Validate calculations outside the AI tool.</li>
+<li>Keep exact financials inside approved systems if required.</li>
+<li>Finance owner signs off the narrative.</li>
+</ul>
+<p>---</p>
+<h2>Scenario 11 — Client contract clause</h2>
+<p>A project manager wants AI to explain a clause from a client contract about service credits. The clause includes the client name, contract value, renewal date, and negotiated service terms.</p>
+<p>**Participant question:** Can AI help explain it?</p>
+<h3>Facilitator answer key</h3>
+<p>Recommended route: **D — Do not use / ask the owner** for the raw clause in a general AI tool. A generic explanation prompt may be acceptable.</p>
+<p>Why:</p>
+<ul>
+<li>Contract terms are confidential and may be commercially sensitive.</li>
+<li>AI may provide inaccurate legal interpretation.</li>
+<li>The project manager may not have authority to process or interpret the clause this way.</li>
+</ul>
+<p>Safer version:</p>
+<p>&gt; “Explain, in general terms, what a service credit clause usually covers in a supplier contract. Do not give legal advice. List questions I should ask our contract owner.”</p>
+<p>Practical checks:</p>
+<ul>
+<li>Ask legal/commercial owner for interpretation.</li>
+<li>Do not paste identifiable contract terms into unapproved tools.</li>
+<li>Treat AI as a preparation aid, not an adviser.</li>
+</ul>
+<p>---</p>
+<h2>Scenario 12 — Synthetic practice data</h2>
+<p>A team lead creates a fake customer dataset for AI practice. It uses invented names, invented emails at `example.com`, made-up order numbers, and simple fictional complaints. No real customer data is included.</p>
+<p>**Participant question:** Is this suitable for workshop practice?</p>
+<h3>Facilitator answer key</h3>
+<p>Recommended route: **A — OK to use**</p>
+<p>Why:</p>
+<ul>
+<li>The data is synthetic and does not identify real people.</li>
+<li>It supports safe learning without exposing live data.</li>
+</ul>
+<p>Practical checks:</p>
+<ul>
+<li>Make it clearly labelled as synthetic.</li>
+<li>Avoid accidentally using real-looking phone numbers, addresses, or unique local details.</li>
+<li>Do not base “fake” examples too closely on a real sensitive case.</li>
+</ul>
+<p>Good practice:</p>
+<p>&gt; Add a note: “All names, emails, order numbers, and complaint details in this exercise are fictional.”</p>
+<p>---</p>
+<h1>Facilitator debrief prompts</h1>
+<p>Use these questions after the sorting activity:</p>
+<ol>
+<li>What made a scenario feel safe or unsafe?</li>
+<li>Which scenarios were tempting because the AI task was useful?</li>
+<li>What details could be removed without harming the task?</li>
+<li>When would an approved internal tool change the answer?</li>
+<li>Who in your organisation can answer “is this tool approved for this data?”</li>
+<li>What is one safe-data habit this team should use from tomorrow?</li>
+</ol>
+<h2>Common teaching points</h2>
+<ul>
+<li>The same task can be safe or unsafe depending on the data and the tool.</li>
+<li>Anonymising means more than deleting names. Remove account numbers, exact dates, addresses, rare job titles, quotes, and local details that identify people.</li>
+<li>“Internal” does not automatically mean “safe.” Check tool approval, access, retention, and permissions.</li>
+<li>AI can help with structure using generic prompts even when the real data should not be pasted.</li>
+<li>High-stakes topics need human ownership: HR, legal, finance, safeguarding, security, clinical, client, or senior decision-making.</li>
+<li>If you are unsure, use a smaller prompt with synthetic or generic data and ask the owner before using live information.</li>
+</ul>
+<h2>Optional team output</h2>
+<p>Ask participants to complete this sentence for their own team:</p>
+<p>&gt; We can use AI freely for __________. We must anonymise __________. We must use approved tools for __________. We must ask before using __________.</p>
+<p>This turns the exercise from awareness into a practical working rule.</p></main></body></html>

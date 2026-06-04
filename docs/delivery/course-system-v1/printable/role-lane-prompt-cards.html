@@ -1,0 +1,1335 @@
+<!doctype html><html><head><meta charset="utf-8"><title>role-lane-prompt-cards.md</title><style>
+@page{size:A4;margin:16mm}body{font-family:Arial,Helvetica,sans-serif;color:#1b2420;line-height:1.45;background:#fffaf0}main{max-width:760px;margin:0 auto}h1,h2,h3{font-family:Georgia,serif;color:#173b32}h1{font-size:30px;border-bottom:3px solid #b68a3c;padding-bottom:8px}h2{font-size:22px;margin-top:28px}h3{font-size:17px;margin-top:20px}p,li{font-size:12.4px}li{margin:4px 0}ul,ol{padding-left:22px}code,pre{background:#f7f2e8;border:1px solid #d6c29a;border-radius:6px;padding:1px 4px}.stamp{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#65756d;margin-bottom:18px}.note{background:#f7f2e8;border-left:5px solid #b68a3c;padding:10px 12px;margin:16px 0}
+</style></head><body><main><div class="stamp">Verdantia · Practical AI at Work · Generated printable</div><h1>Role-lane prompt cards — Practical AI at Work</h1>
+<p>[DRAFT — INTERNAL DELIVERY MATERIAL]</p>
+<h2>Purpose</h2>
+<p>Participant-facing prompt cards for the Verdantia flagship workshop and role labs. Each card gives a safe starting prompt for a common workplace task, plus review checks and adaptation notes.</p>
+<p>Use these during:</p>
+<ul>
+<li>role-lane practice;</li>
+<li>prompt rewriting exercises;</li>
+<li>role labs;</li>
+<li>post-workshop follow-up packs.</li>
+</ul>
+<p>The cards are designed to teach judgement, not to create a “magic prompt” library.</p>
+<h2>Universal rules before using any card</h2>
+<ol>
+<li>**Use approved tools.** If the task involves internal, customer, employee, financial, legal, medical, or confidential information, use only tools approved for that data.</li>
+<li>**Use synthetic or anonymised examples in training.** Do not paste live client-sensitive material into public tools.</li>
+<li>**Keep the human owner visible.** AI can draft, sort, and suggest. A person still decides, verifies, and sends.</li>
+<li>**Ask for uncertainty.** Prompts should make the tool identify assumptions, gaps, and what needs checking.</li>
+<li>**Review before use.** Check accuracy, privacy, tone, bias/fairness, sources, and policy fit.</li>
+</ol>
+<h2>The Verdantia prompt frame</h2>
+<p>```text</p>
+<p>Role → Task → Context → Constraints → Output format → Review criteria</p>
+<p>```</p>
+<p>Quick fill-in:</p>
+<p>```text</p>
+<p>You are helping [role/person].</p>
+<p>Task: [what you want done]</p>
+<p>Context: [audience, situation, purpose, key facts]</p>
+<p>Constraints:</p>
+<ul>
+<li>[data boundary]</li>
+<li>[tone]</li>
+<li>[what not to do]</li>
+<li>[policy/tool limits]</li>
+</ul>
+<p>Output format:</p>
+<ul>
+<li>[table / email / checklist / brief / outline]</li>
+</ul>
+<p>Review criteria:</p>
+<ul>
+<li>Flag assumptions.</li>
+<li>List what a human must verify.</li>
+<li>Do not invent facts.</li>
+</ul>
+<p>```</p>
+<h2>How to run role-lane practice</h2>
+<ol>
+<li>Pick one card from the lane closest to your work.</li>
+<li>Replace bracketed text with safe synthetic or approved material.</li>
+<li>Run the prompt or compare it to the offline sample output.</li>
+<li>Mark what must be reviewed before use.</li>
+<li>Convert the useful parts into a repeatable workflow step.</li>
+</ol>
+<p>---</p>
+<h1>Lane 1 — Admin and operations</h1>
+<p>Common safe first uses:</p>
+<ul>
+<li>summarising meeting notes;</li>
+<li>drafting process checklists;</li>
+<li>rewriting internal updates;</li>
+<li>preparing handover notes;</li>
+<li>sorting tasks into owners, deadlines, and dependencies.</li>
+</ul>
+<p>Avoid using unapproved tools for:</p>
+<ul>
+<li>employee records;</li>
+<li>personal data;</li>
+<li>private finance information;</li>
+<li>confidential supplier terms;</li>
+<li>live client documents.</li>
+</ul>
+<h2>Card A1 — Meeting notes to action log</h2>
+<h3>Use when</h3>
+<p>You have rough notes and need a structured follow-up.</p>
+<h3>Prompt</h3>
+<p>```text</p>
+<p>You are helping an operations coordinator turn rough meeting notes into a practical follow-up.</p>
+<p>Task: Convert the notes into:</p>
+<ol>
+<li>a concise summary;</li>
+<li>an action log with owner, action, deadline/status, and dependency;</li>
+<li>open questions;</li>
+<li>a short draft update for [audience].</li>
+</ol>
+<p>Context:</p>
+<ul>
+<li>Meeting topic: [topic]</li>
+<li>Audience for update: [project group / team / sponsor]</li>
+<li>Anything not yet confirmed: [list]</li>
+</ul>
+<p>Constraints:</p>
+<ul>
+<li>Use only the notes provided.</li>
+<li>Do not invent decisions, owners, dates, or approvals.</li>
+<li>Mark missing information as &quot;Needs confirmation&quot;.</li>
+<li>Keep the tone [calm/practical/formal/friendly].</li>
+<li>Do not include sensitive personal or client information.</li>
+</ul>
+<p>Output format:</p>
+<ul>
+<li>Summary</li>
+<li>Action log table</li>
+<li>Open questions</li>
+<li>Draft update</li>
+</ul>
+<p>Review criteria:</p>
+<ul>
+<li>Separate confirmed decisions from assumptions.</li>
+<li>Flag risks and dependencies.</li>
+<li>List what a human must verify before sending.</li>
+</ul>
+<p>Notes:</p>
+<p>[Paste safe notes]</p>
+<p>```</p>
+<h3>Human review checks</h3>
+<ul>
+<li>Are owners and deadlines real, or guessed?</li>
+<li>Has the tool turned a possibility into a decision?</li>
+<li>Is the audience right?</li>
+<li>Is any sensitive information included?</li>
+<li>Does the update need approval before sending?</li>
+</ul>
+<h3>Make it stronger by adding</h3>
+<ul>
+<li>a project name;</li>
+<li>decision status;</li>
+<li>preferred update length;</li>
+<li>who is allowed to receive the update;</li>
+<li>any terms the organisation uses for priorities or risks.</li>
+</ul>
+<h2>Card A2 — Process checklist from messy steps</h2>
+<h3>Use when</h3>
+<p>A process lives in someone’s head and needs a first documented version.</p>
+<h3>Prompt</h3>
+<p>```text</p>
+<p>You are helping document a repeatable internal process.</p>
+<p>Task: Turn the rough steps below into a clear process checklist for [role/team].</p>
+<p>Context:</p>
+<ul>
+<li>Process: [name]</li>
+<li>Who uses it: [role/team]</li>
+<li>When it starts: [trigger]</li>
+<li>Desired outcome: [outcome]</li>
+</ul>
+<p>Constraints:</p>
+<ul>
+<li>Do not add policy requirements unless they are in the notes.</li>
+<li>Mark unclear steps as &quot;Needs confirmation&quot;.</li>
+<li>Keep the checklist practical and short enough to use during work.</li>
+<li>Include handoff points and common failure points.</li>
+</ul>
+<p>Output format:</p>
+<ol>
+<li>Process purpose</li>
+<li>Trigger and end point</li>
+<li>Step-by-step checklist</li>
+<li>Roles/owners table</li>
+<li>Common risks or missing information</li>
+<li>Questions to ask the process owner</li>
+</ol>
+<p>Review criteria:</p>
+<ul>
+<li>Does each step have an owner or clear role?</li>
+<li>Are any assumptions visible?</li>
+<li>What must be checked with the process owner?</li>
+</ul>
+<p>Rough steps:</p>
+<p>[Paste safe synthetic or approved notes]</p>
+<p>```</p>
+<h3>Human review checks</h3>
+<ul>
+<li>Does the process match how work really happens?</li>
+<li>Are approvals accurate?</li>
+<li>Are exceptions handled?</li>
+<li>Is anything confidential included unnecessarily?</li>
+</ul>
+<h2>Card A3 — Rewrite an internal update</h2>
+<h3>Use when</h3>
+<p>A message is too long, unclear, or likely to create confusion.</p>
+<h3>Prompt</h3>
+<p>```text</p>
+<p>You are helping rewrite an internal update for clarity.</p>
+<p>Task: Rewrite the draft message below so it is clear, concise, and appropriate for [audience].</p>
+<p>Context:</p>
+<ul>
+<li>Audience: [team/project group/all staff]</li>
+<li>Purpose: [inform / request action / explain change]</li>
+<li>Required action from readers: [action]</li>
+<li>Deadline: [deadline or &quot;none&quot;]</li>
+</ul>
+<p>Constraints:</p>
+<ul>
+<li>Do not change the meaning.</li>
+<li>Do not add new facts.</li>
+<li>Keep the tone [plain/calm/friendly/direct].</li>
+<li>Make any requested action obvious.</li>
+<li>If the original contains ambiguity, list questions instead of guessing.</li>
+</ul>
+<p>Output format:</p>
+<ul>
+<li>Improved subject line</li>
+<li>Rewritten message</li>
+<li>Bullet list of what changed</li>
+<li>Questions/risks to check before sending</li>
+</ul>
+<p>Draft:</p>
+<p>[Paste safe draft]</p>
+<p>```</p>
+<h3>Human review checks</h3>
+<ul>
+<li>Did the tool preserve the meaning?</li>
+<li>Did it make the deadline/action clear?</li>
+<li>Is the tone right for the organisation?</li>
+<li>Does someone need to approve the message?</li>
+</ul>
+<h2>Card A4 — Handover note builder</h2>
+<h3>Use when</h3>
+<p>Someone is going on leave or handing over recurring work.</p>
+<h3>Prompt</h3>
+<p>```text</p>
+<p>You are helping prepare a practical handover note.</p>
+<p>Task: Create a handover note for [role/task/project] using the information below.</p>
+<p>Context:</p>
+<ul>
+<li>Handover period: [dates]</li>
+<li>Person taking over: [role/name if appropriate]</li>
+<li>Work covered: [tasks/projects]</li>
+<li>Important deadlines: [dates]</li>
+</ul>
+<p>Constraints:</p>
+<ul>
+<li>Do not include passwords, private personal data, or confidential information.</li>
+<li>Mark unknowns as &quot;Needs confirmation&quot;.</li>
+<li>Separate urgent items from background information.</li>
+<li>Include where approved documents can be found, but do not paste restricted content.</li>
+</ul>
+<p>Output format:</p>
+<ol>
+<li>Overview</li>
+<li>Urgent items</li>
+<li>Recurring tasks</li>
+<li>Key contacts/roles</li>
+<li>Documents or systems to check</li>
+<li>Risks and open questions</li>
+</ol>
+<p>Handover notes:</p>
+<p>[Paste safe notes]</p>
+<p>```</p>
+<h3>Human review checks</h3>
+<ul>
+<li>Are access details handled safely?</li>
+<li>Are deadlines accurate?</li>
+<li>Are responsibilities clear?</li>
+<li>Is the handover too dependent on one person’s memory?</li>
+</ul>
+<p>---</p>
+<h1>Lane 2 — Managers and team leads</h1>
+<p>Common safe first uses:</p>
+<ul>
+<li>preparing decision briefs;</li>
+<li>structuring meeting agendas;</li>
+<li>identifying risks and assumptions;</li>
+<li>drafting internal updates;</li>
+<li>preparing coaching conversations without outsourcing judgement.</li>
+</ul>
+<p>Avoid using unapproved tools for:</p>
+<ul>
+<li>performance management records;</li>
+<li>disciplinary issues;</li>
+<li>grievance or wellbeing details;</li>
+<li>personal employee data;</li>
+<li>decisions that require human accountability.</li>
+</ul>
+<h2>Card M1 — Decision brief from options</h2>
+<h3>Use when</h3>
+<p>You need to compare options before a meeting or sponsor decision.</p>
+<h3>Prompt</h3>
+<p>```text</p>
+<p>You are helping a manager prepare a decision brief. You are not making the final decision.</p>
+<p>Task: Compare the options below and create a concise decision brief.</p>
+<p>Context:</p>
+<ul>
+<li>Decision question: [question]</li>
+<li>Audience: [manager / sponsor / team]</li>
+<li>Goal: [what the decision should improve]</li>
+<li>Constraints: [budget/time/policy/data/resource constraints]</li>
+</ul>
+<p>Options:</p>
+<p>[Option A]</p>
+<p>[Option B]</p>
+<p>[Option C]</p>
+<p>Constraints:</p>
+<ul>
+<li>Use only the information provided.</li>
+<li>Do not invent data, costs, legal advice, or stakeholder views.</li>
+<li>Make assumptions visible.</li>
+<li>Include what to verify before deciding.</li>
+<li>Recommend a safe first test if appropriate.</li>
+</ul>
+<p>Output format:</p>
+<ol>
+<li>Decision question</li>
+<li>Option comparison table: benefits, risks, effort, controls</li>
+<li>Assumptions and unknowns</li>
+<li>Recommended next step or test</li>
+<li>Questions for the decision owner</li>
+</ol>
+<p>Review criteria:</p>
+<ul>
+<li>Is the recommendation proportionate?</li>
+<li>Are risks and data boundaries clear?</li>
+<li>What needs human judgement?</li>
+</ul>
+<p>```</p>
+<h3>Human review checks</h3>
+<ul>
+<li>Is any option unfairly framed?</li>
+<li>Are costs, benefits, or risks invented?</li>
+<li>Are affected people represented accurately?</li>
+<li>Is the next step reversible?</li>
+</ul>
+<h2>Card M2 — Meeting agenda for a useful decision</h2>
+<h3>Use when</h3>
+<p>A meeting risks becoming a discussion with no decision.</p>
+<h3>Prompt</h3>
+<p>```text</p>
+<p>You are helping a manager design a meeting agenda that leads to a clear outcome.</p>
+<p>Task: Create a focused agenda for [meeting topic].</p>
+<p>Context:</p>
+<ul>
+<li>Meeting length: [minutes]</li>
+<li>Participants: [roles]</li>
+<li>Desired outcome: [decision / input / alignment / next actions]</li>
+<li>Background: [brief facts]</li>
+<li>Decisions already made: [if any]</li>
+<li>Decisions not yet made: [if any]</li>
+</ul>
+<p>Constraints:</p>
+<ul>
+<li>Keep discussion time realistic.</li>
+<li>Include pre-reading only if necessary.</li>
+<li>Do not invent decisions or stakeholder positions.</li>
+<li>Include a final action/owner check.</li>
+</ul>
+<p>Output format:</p>
+<ul>
+<li>Meeting purpose</li>
+<li>Pre-work, if any</li>
+<li>Timed agenda</li>
+<li>Decision points</li>
+<li>Questions to answer</li>
+<li>Follow-up action template</li>
+</ul>
+<p>Review criteria:</p>
+<ul>
+<li>Does the agenda fit the time?</li>
+<li>Is the decision owner clear?</li>
+<li>Are participants asked for the right type of input?</li>
+</ul>
+<p>```</p>
+<h3>Human review checks</h3>
+<ul>
+<li>Are the right people in the room?</li>
+<li>Does this need a meeting at all?</li>
+<li>Is there enough information to decide?</li>
+<li>Are next actions likely to be captured?</li>
+</ul>
+<h2>Card M3 — Risk and assumption scan</h2>
+<h3>Use when</h3>
+<p>A plan sounds plausible but needs stress-testing.</p>
+<h3>Prompt</h3>
+<p>```text</p>
+<p>You are helping a team lead review a draft plan for risks and assumptions.</p>
+<p>Task: Scan the plan below and identify risks, assumptions, missing information, and review points.</p>
+<p>Context:</p>
+<ul>
+<li>Plan purpose: [purpose]</li>
+<li>Team affected: [team]</li>
+<li>Timeframe: [timeframe]</li>
+<li>Non-negotiables: [constraints]</li>
+</ul>
+<p>Constraints:</p>
+<ul>
+<li>Do not rewrite the whole plan unless asked.</li>
+<li>Do not invent facts.</li>
+<li>Be constructive and specific.</li>
+<li>Separate high-risk issues from minor improvements.</li>
+</ul>
+<p>Output format:</p>
+<ol>
+<li>Top risks table: risk, why it matters, suggested control</li>
+<li>Assumptions to verify</li>
+<li>Missing information</li>
+<li>Questions for the plan owner</li>
+<li>Safe first test or pilot idea</li>
+</ol>
+<p>Plan:</p>
+<p>[Paste safe plan]</p>
+<p>```</p>
+<h3>Human review checks</h3>
+<ul>
+<li>Are risks realistic or speculative?</li>
+<li>Are controls practical?</li>
+<li>Does the tool miss people/change-management issues?</li>
+<li>Does this need expert review?</li>
+</ul>
+<h2>Card M4 — Prepare for a coaching conversation</h2>
+<h3>Use when</h3>
+<p>You want to organise your thoughts before a low-stakes coaching conversation.</p>
+<h3>Prompt</h3>
+<p>```text</p>
+<p>You are helping a manager prepare for a supportive coaching conversation. This is not a disciplinary, HR, medical, or legal matter.</p>
+<p>Task: Help structure a respectful conversation about [work behaviour/output], focused on support and next steps.</p>
+<p>Context:</p>
+<ul>
+<li>Situation: [specific work situation, anonymised if training]</li>
+<li>Desired outcome: [clarity/support/improvement]</li>
+<li>What is known: [facts]</li>
+<li>What is not known: [unknowns]</li>
+</ul>
+<p>Constraints:</p>
+<ul>
+<li>Do not diagnose motives, personality, health, or intent.</li>
+<li>Do not write formal HR/performance language.</li>
+<li>Keep the tone respectful and specific.</li>
+<li>Include questions the manager can ask rather than assumptions.</li>
+<li>Mark anything that should be referred to HR/policy.</li>
+</ul>
+<p>Output format:</p>
+<ul>
+<li>Preparation notes</li>
+<li>Conversation structure</li>
+<li>Open questions</li>
+<li>Phrases to avoid</li>
+<li>Follow-up actions</li>
+<li>Escalation/policy cautions</li>
+</ul>
+<p>```</p>
+<h3>Human review checks</h3>
+<ul>
+<li>Is this truly a coaching conversation, or does it need HR guidance?</li>
+<li>Are examples specific and work-related?</li>
+<li>Does the prompt avoid personal or sensitive details?</li>
+<li>Is the manager retaining responsibility?</li>
+</ul>
+<p>---</p>
+<h1>Lane 3 — Sales and marketing</h1>
+<p>Common safe first uses:</p>
+<ul>
+<li>generating message options;</li>
+<li>checking claims;</li>
+<li>adapting tone by channel;</li>
+<li>summarising public research;</li>
+<li>planning campaign tasks.</li>
+</ul>
+<p>Avoid using unapproved tools for:</p>
+<ul>
+<li>confidential pipeline data;</li>
+<li>private customer notes;</li>
+<li>unreleased pricing or strategy;</li>
+<li>unsupported performance claims;</li>
+<li>personal data from prospects or customers.</li>
+</ul>
+<h2>Card S1 — Message options without overclaiming</h2>
+<h3>Use when</h3>
+<p>You need several positioning routes for an offer, event, or campaign.</p>
+<h3>Prompt</h3>
+<p>```text</p>
+<p>You are helping draft credible marketing message options.</p>
+<p>Task: Create message options for [offer/campaign/event].</p>
+<p>Context:</p>
+<ul>
+<li>Audience: [audience]</li>
+<li>Problem they recognise: [problem]</li>
+<li>Offer/promise: [plain description]</li>
+<li>Tone: [tone]</li>
+<li>Channel: [LinkedIn/email/web/event listing]</li>
+<li>Proof available: [none / testimonials / public case study / internal data approved for use]</li>
+</ul>
+<p>Constraints:</p>
+<ul>
+<li>Do not invent proof, statistics, case studies, guarantees, awards, or named clients.</li>
+<li>Avoid hype and exaggerated transformation claims.</li>
+<li>Keep claims supportable from the context.</li>
+<li>Make unsupported claims visible.</li>
+</ul>
+<p>Output format:</p>
+<ol>
+<li>Three positioning angles with when to use each</li>
+<li>Draft copy for [channel] under [word count]</li>
+<li>Claim-check table: phrase, support status, suggested edit</li>
+<li>Questions before publishing</li>
+</ol>
+<p>Offer details:</p>
+<p>[Paste safe details]</p>
+<p>```</p>
+<h3>Human review checks</h3>
+<ul>
+<li>Does every claim have support?</li>
+<li>Is the tone credible for the brand?</li>
+<li>Are there regulated claims or legal review needs?</li>
+<li>Is the call to action appropriate?</li>
+</ul>
+<h2>Card S2 — Turn public research into a buyer snapshot</h2>
+<h3>Use when</h3>
+<p>You are preparing for a market, segment, or account conversation using public information.</p>
+<h3>Prompt</h3>
+<p>```text</p>
+<p>You are helping summarise public research into a buyer snapshot. Treat this as preparation, not a source of truth.</p>
+<p>Task: Summarise the information below into a practical snapshot for [audience/team].</p>
+<p>Context:</p>
+<ul>
+<li>Source type: [website copy / public report / public posts / notes from approved research]</li>
+<li>Buyer segment/account: [name or synthetic label]</li>
+<li>Purpose: [meeting prep / campaign planning / message testing]</li>
+</ul>
+<p>Constraints:</p>
+<ul>
+<li>Use only the provided material.</li>
+<li>Do not infer private strategy, budget, intent, or pain points as facts.</li>
+<li>Separate observations from hypotheses.</li>
+<li>Include source-checking needs.</li>
+</ul>
+<p>Output format:</p>
+<ol>
+<li>Plain-English summary</li>
+<li>Observable themes</li>
+<li>Possible needs or hypotheses, clearly labelled</li>
+<li>Message angles to test</li>
+<li>What to verify with a human/source</li>
+</ol>
+<p>Material:</p>
+<p>[Paste public or approved material]</p>
+<p>```</p>
+<h3>Human review checks</h3>
+<ul>
+<li>Are hypotheses labelled as hypotheses?</li>
+<li>Is any private information being inferred too strongly?</li>
+<li>Are sources current and credible?</li>
+<li>Would this feel respectful if the buyer saw it?</li>
+</ul>
+<h2>Card S3 — Campaign task plan</h2>
+<h3>Use when</h3>
+<p>You have a campaign idea and need the work broken into steps.</p>
+<h3>Prompt</h3>
+<p>```text</p>
+<p>You are helping a marketing coordinator turn a campaign idea into a practical task plan.</p>
+<p>Task: Create a task plan for [campaign].</p>
+<p>Context:</p>
+<ul>
+<li>Campaign goal: [goal]</li>
+<li>Audience: [audience]</li>
+<li>Channels: [channels]</li>
+<li>Launch date or window: [date]</li>
+<li>Assets available: [assets]</li>
+<li>Constraints: [budget/tools/approval]</li>
+</ul>
+<p>Constraints:</p>
+<ul>
+<li>Do not invent budget, performance forecasts, or approvals.</li>
+<li>Include review/approval points.</li>
+<li>Keep the plan realistic for [team size].</li>
+<li>Include risks and dependencies.</li>
+</ul>
+<p>Output format:</p>
+<ul>
+<li>Campaign summary</li>
+<li>Workstream table: task, owner role, due date/status, dependency</li>
+<li>Approval checklist</li>
+<li>Risks and mitigations</li>
+<li>First three actions</li>
+</ul>
+<p>```</p>
+<h3>Human review checks</h3>
+<ul>
+<li>Are timelines realistic?</li>
+<li>Are approval owners real?</li>
+<li>Does the plan rely on assets that do not exist?</li>
+<li>Are measurement assumptions clear?</li>
+</ul>
+<h2>Card S4 — Review copy for clarity and risk</h2>
+<h3>Use when</h3>
+<p>You have draft copy and want a structured review before publishing.</p>
+<h3>Prompt</h3>
+<p>```text</p>
+<p>You are reviewing draft copy for clarity, credibility, and risk. Do not rewrite it yet unless asked.</p>
+<p>Task: Review the copy below and flag issues.</p>
+<p>Context:</p>
+<ul>
+<li>Audience: [audience]</li>
+<li>Channel: [channel]</li>
+<li>Desired action: [action]</li>
+<li>Claims that are approved: [list]</li>
+<li>Claims that are not approved: [list or &quot;unknown&quot;]</li>
+</ul>
+<p>Constraints:</p>
+<ul>
+<li>Do not invent evidence.</li>
+<li>Flag unsupported claims.</li>
+<li>Flag vague, hype-led, or confusing language.</li>
+<li>Flag possible compliance/brand review needs.</li>
+</ul>
+<p>Output format:</p>
+<ol>
+<li>Overall clarity note</li>
+<li>Issue table: phrase, issue, risk, suggested edit</li>
+<li>Claims needing evidence</li>
+<li>Questions before publishing</li>
+</ol>
+<p>Copy:</p>
+<p>[Paste draft]</p>
+<p>```</p>
+<h3>Human review checks</h3>
+<ul>
+<li>Is the review too conservative or too permissive?</li>
+<li>What must legal/brand/product approve?</li>
+<li>Does the edit still sound human?</li>
+<li>Does it preserve the strategic intent?</li>
+</ul>
+<p>---</p>
+<h1>Lane 4 — Training and L&amp;D</h1>
+<p>Common safe first uses:</p>
+<ul>
+<li>drafting session outlines;</li>
+<li>creating quiz questions;</li>
+<li>adapting explanations for learner levels;</li>
+<li>drafting feedback comments;</li>
+<li>producing facilitator checklists.</li>
+</ul>
+<p>Avoid using unapproved tools for:</p>
+<ul>
+<li>learner personal data;</li>
+<li>assessment results tied to named people;</li>
+<li>confidential internal capability reviews;</li>
+<li>sensitive HR or performance information.</li>
+</ul>
+<h2>Card L1 — Session outline from a learning goal</h2>
+<h3>Use when</h3>
+<p>You need a first draft structure for a workshop, webinar, or module.</p>
+<h3>Prompt</h3>
+<p>```text</p>
+<p>You are supporting an L&amp;D designer. Create a draft session outline for human review.</p>
+<p>Task: Design a [length] session on [topic].</p>
+<p>Context:</p>
+<ul>
+<li>Audience: [audience]</li>
+<li>Delivery mode: [live online / in-person / self-paced]</li>
+<li>Learning goal: [goal]</li>
+<li>Existing knowledge level: [beginner/intermediate/advanced/mixed]</li>
+<li>Must include: [activities/elements]</li>
+</ul>
+<p>Constraints:</p>
+<ul>
+<li>Keep language accessible.</li>
+<li>Do not include legal, HR, medical, or policy advice unless provided.</li>
+<li>Avoid sensitive or high-stakes scenarios unless approved.</li>
+<li>Include timings and facilitator prompts.</li>
+<li>Mark assumptions.</li>
+</ul>
+<p>Output format:</p>
+<ol>
+<li>Session overview</li>
+<li>Learning outcomes</li>
+<li>Timed agenda</li>
+<li>Activity instructions</li>
+<li>Materials needed</li>
+<li>Risks/accessibility considerations</li>
+<li>Review questions for the L&amp;D owner</li>
+</ol>
+<p>```</p>
+<h3>Human review checks</h3>
+<ul>
+<li>Does the outline meet the learning goal?</li>
+<li>Are timings realistic?</li>
+<li>Are activities safe for the audience?</li>
+<li>Does it need accessibility adjustments?</li>
+</ul>
+<h2>Card L2 — Quiz questions with rationales</h2>
+<h3>Use when</h3>
+<p>You need a first draft knowledge check.</p>
+<h3>Prompt</h3>
+<p>```text</p>
+<p>You are helping create a low-stakes knowledge check.</p>
+<p>Task: Write [number] quiz questions for [topic] and [audience].</p>
+<p>Context:</p>
+<ul>
+<li>Learning outcomes: [outcomes]</li>
+<li>Level: [beginner/intermediate]</li>
+<li>Question types allowed: [multiple choice / true-false / scenario]</li>
+<li>Content source: [paste approved content]</li>
+</ul>
+<p>Constraints:</p>
+<ul>
+<li>Test understanding, not trick memory.</li>
+<li>Include correct answers and rationales.</li>
+<li>Do not introduce facts not in the source content.</li>
+<li>Avoid ambiguous questions.</li>
+<li>Flag questions that need subject-matter review.</li>
+</ul>
+<p>Output format:</p>
+<ul>
+<li>Question table: question, options, correct answer, rationale, outcome tested</li>
+<li>Review notes for SME/L&amp;D owner</li>
+</ul>
+<p>Source content:</p>
+<p>[Paste approved content]</p>
+<p>```</p>
+<h3>Human review checks</h3>
+<ul>
+<li>Does each question map to an outcome?</li>
+<li>Is there one clearly correct answer?</li>
+<li>Are rationales accurate?</li>
+<li>Are questions accessible and bias-aware?</li>
+</ul>
+<h2>Card L3 — Adapt explanation for learner level</h2>
+<h3>Use when</h3>
+<p>Material is too technical, too basic, or not suitable for the audience.</p>
+<h3>Prompt</h3>
+<p>```text</p>
+<p>You are helping adapt learning material for a specific audience.</p>
+<p>Task: Rewrite the explanation below for [learner level/audience].</p>
+<p>Context:</p>
+<ul>
+<li>Audience: [audience]</li>
+<li>Prior knowledge: [level]</li>
+<li>Purpose: [what learners need to do after reading]</li>
+<li>Tone: [plain/supportive/professional]</li>
+</ul>
+<p>Constraints:</p>
+<ul>
+<li>Preserve the core meaning.</li>
+<li>Do not add new policy or technical claims.</li>
+<li>Define necessary terms simply.</li>
+<li>Include one safe example if helpful.</li>
+<li>List anything that needs subject-matter review.</li>
+</ul>
+<p>Output format:</p>
+<ul>
+<li>Rewritten explanation</li>
+<li>Terms simplified</li>
+<li>Example, if useful</li>
+<li>What changed</li>
+<li>Review questions</li>
+</ul>
+<p>Original material:</p>
+<p>[Paste approved material]</p>
+<p>```</p>
+<h3>Human review checks</h3>
+<ul>
+<li>Is the explanation accurate after simplification?</li>
+<li>Does it patronise or overcomplicate?</li>
+<li>Are examples safe and relevant?</li>
+<li>Does SME review need to happen?</li>
+</ul>
+<h2>Card L4 — Draft learner feedback comments</h2>
+<h3>Use when</h3>
+<p>You need wording support for constructive, low-stakes feedback.</p>
+<h3>Prompt</h3>
+<p>```text</p>
+<p>You are helping draft constructive learning feedback. This is not a formal HR or performance-management document.</p>
+<p>Task: Draft feedback comments for a learner based on the work evidence below.</p>
+<p>Context:</p>
+<ul>
+<li>Learning activity: [activity]</li>
+<li>Criteria: [criteria]</li>
+<li>Tone: [supportive/specific/practical]</li>
+<li>Feedback purpose: [development / next practice step]</li>
+</ul>
+<p>Constraints:</p>
+<ul>
+<li>Do not infer personality, motivation, health, or private circumstances.</li>
+<li>Do not include sensitive personal data.</li>
+<li>Be specific about the work evidence.</li>
+<li>Include one strength and one next step.</li>
+<li>Mark anything the assessor must verify.</li>
+</ul>
+<p>Output format:</p>
+<ul>
+<li>Feedback comment</li>
+<li>Evidence referenced</li>
+<li>Suggested next step</li>
+<li>Assessor review notes</li>
+</ul>
+<p>Evidence:</p>
+<p>[Paste anonymised or approved evidence]</p>
+<p>```</p>
+<h3>Human review checks</h3>
+<ul>
+<li>Is the feedback evidence-based?</li>
+<li>Is the tone fair and useful?</li>
+<li>Are there any personal inferences?</li>
+<li>Does the assessor agree with the judgement?</li>
+</ul>
+<p>---</p>
+<h1>Lane 5 — Nonprofit and community teams</h1>
+<p>Common safe first uses:</p>
+<ul>
+<li>volunteer updates;</li>
+<li>event planning;</li>
+<li>funding first drafts;</li>
+<li>impact-note structuring;</li>
+<li>community communications.</li>
+</ul>
+<p>Avoid using unapproved tools for:</p>
+<ul>
+<li>beneficiary personal stories without permission;</li>
+<li>safeguarding details;</li>
+<li>health, immigration, housing, or financial hardship information;</li>
+<li>donor private data;</li>
+<li>invented impact numbers.</li>
+</ul>
+<h2>Card N1 — Volunteer update</h2>
+<h3>Use when</h3>
+<p>You need a clear, warm update for volunteers.</p>
+<h3>Prompt</h3>
+<p>```text</p>
+<p>You are helping a community coordinator draft a volunteer update.</p>
+<p>Task: Turn the notes below into a clear volunteer update.</p>
+<p>Context:</p>
+<ul>
+<li>Audience: [volunteers/group]</li>
+<li>Purpose: [inform/request help/confirm plan]</li>
+<li>Tone: warm, practical, respectful</li>
+<li>Action needed: [action]</li>
+<li>Deadline: [deadline]</li>
+</ul>
+<p>Constraints:</p>
+<ul>
+<li>Do not include private beneficiary, volunteer, or safeguarding information.</li>
+<li>Do not invent confirmed dates, roles, or approvals.</li>
+<li>Make the action needed clear.</li>
+<li>Keep it short enough to read quickly.</li>
+</ul>
+<p>Output format:</p>
+<ul>
+<li>Subject/title</li>
+<li>Draft message</li>
+<li>Action checklist</li>
+<li>What needs verifying before sending</li>
+</ul>
+<p>Notes:</p>
+<p>[Paste safe notes]</p>
+<p>```</p>
+<h3>Human review checks</h3>
+<ul>
+<li>Are any personal or safeguarding details included?</li>
+<li>Is the ask clear?</li>
+<li>Are dates/venues confirmed?</li>
+<li>Does the message respect volunteer time?</li>
+</ul>
+<h2>Card N2 — Funding note without invented proof</h2>
+<h3>Use when</h3>
+<p>You need a first draft for a small grant, funder email, or project summary.</p>
+<h3>Prompt</h3>
+<p>```text</p>
+<p>You are helping draft a funder-facing note for a community project.</p>
+<p>Task: Write a short funding note based only on the information provided.</p>
+<p>Context:</p>
+<ul>
+<li>Organisation/project: [name]</li>
+<li>Funding requested: [amount]</li>
+<li>Purpose of funding: [purpose]</li>
+<li>Community need: [need]</li>
+<li>Confirmed evidence/proof: [list, or &quot;none yet&quot;]</li>
+<li>Tone: clear, practical, community-centred</li>
+</ul>
+<p>Constraints:</p>
+<ul>
+<li>Do not invent impact statistics, quotes, beneficiary stories, partnerships, permissions, or previous results.</li>
+<li>Do not imply provisional plans are confirmed.</li>
+<li>Mark gaps a human must fill.</li>
+<li>Avoid emotionally exploitative language.</li>
+</ul>
+<p>Output format:</p>
+<ol>
+<li>Draft note under [word count]</li>
+<li>Claim-check table</li>
+<li>Missing information</li>
+<li>Questions before submission</li>
+</ol>
+<p>Project notes:</p>
+<p>[Paste safe notes]</p>
+<p>```</p>
+<h3>Human review checks</h3>
+<ul>
+<li>Are all impact claims supported?</li>
+<li>Is permission needed for any story or quote?</li>
+<li>Does the funder require a specific format?</li>
+<li>Are costs accurate?</li>
+</ul>
+<h2>Card N3 — Community event checklist</h2>
+<h3>Use when</h3>
+<p>You need to organise an event plan from scattered notes.</p>
+<h3>Prompt</h3>
+<p>```text</p>
+<p>You are helping a community team create a practical event checklist.</p>
+<p>Task: Turn the event details below into a planning checklist and volunteer rota structure.</p>
+<p>Context:</p>
+<ul>
+<li>Event: [event]</li>
+<li>Audience: [audience]</li>
+<li>Date/time: [confirmed or provisional]</li>
+<li>Venue: [confirmed or provisional]</li>
+<li>Known activities: [activities]</li>
+<li>Required approvals: [safeguarding/venue/insurance/etc.]</li>
+</ul>
+<p>Constraints:</p>
+<ul>
+<li>Mark provisional details clearly.</li>
+<li>Do not invent attendance numbers, approvals, partners, or permissions.</li>
+<li>Include safeguarding and accessibility review points if relevant.</li>
+<li>Avoid collecting unnecessary personal data.</li>
+</ul>
+<p>Output format:</p>
+<ul>
+<li>Checklist by phase</li>
+<li>Volunteer role table</li>
+<li>Risk/approval list</li>
+<li>Items to verify</li>
+<li>Short participant-facing description</li>
+</ul>
+<p>Event notes:</p>
+<p>[Paste safe notes]</p>
+<p>```</p>
+<h3>Human review checks</h3>
+<ul>
+<li>Are approvals real and complete?</li>
+<li>Is the plan safe and accessible?</li>
+<li>Are roles realistic for volunteer capacity?</li>
+<li>Is any participant data collection necessary and approved?</li>
+</ul>
+<h2>Card N4 — Impact notes into a short report structure</h2>
+<h3>Use when</h3>
+<p>You have scattered activity notes and need a report outline, not invented impact.</p>
+<h3>Prompt</h3>
+<p>```text</p>
+<p>You are helping structure a short community impact report from approved notes.</p>
+<p>Task: Organise the notes below into a report outline.</p>
+<p>Context:</p>
+<ul>
+<li>Reporting period: [period]</li>
+<li>Audience: [trustees/funder/community]</li>
+<li>Activities included: [activities]</li>
+<li>Approved evidence: [counts/quotes/stories with permission]</li>
+</ul>
+<p>Constraints:</p>
+<ul>
+<li>Do not invent numbers, quotes, outcomes, or causal claims.</li>
+<li>Distinguish activities from outcomes.</li>
+<li>Mark evidence gaps.</li>
+<li>Avoid including personal or sensitive beneficiary details.</li>
+</ul>
+<p>Output format:</p>
+<ol>
+<li>Executive summary draft</li>
+<li>Activity summary</li>
+<li>Evidence table: claim, support, gap</li>
+<li>Human stories section placeholder, if permission exists</li>
+<li>Questions before publication</li>
+</ol>
+<p>Notes:</p>
+<p>[Paste approved notes]</p>
+<p>```</p>
+<h3>Human review checks</h3>
+<ul>
+<li>Are activities being overstated as outcomes?</li>
+<li>Is permission documented for quotes/stories?</li>
+<li>Are numbers accurate and sourced?</li>
+<li>Is the report respectful to the community?</li>
+</ul>
+<p>---</p>
+<h1>Lane 6 — Customer support</h1>
+<p>Common safe first uses:</p>
+<ul>
+<li>summarising support themes;</li>
+<li>drafting help-centre outlines;</li>
+<li>rewriting technical explanations plainly;</li>
+<li>preparing escalation checklists;</li>
+<li>classifying synthetic or anonymised ticket examples.</li>
+</ul>
+<p>Avoid using unapproved tools for:</p>
+<ul>
+<li>live customer tickets with personal data;</li>
+<li>account identifiers;</li>
+<li>confidential product incidents;</li>
+<li>security details;</li>
+<li>promises outside support policy.</li>
+</ul>
+<h2>Card C1 — Support themes from ticket snippets</h2>
+<h3>Use when</h3>
+<p>You want to understand recurring customer questions from safe, anonymised snippets.</p>
+<h3>Prompt</h3>
+<p>```text</p>
+<p>You are helping a customer support team summarise themes from anonymised support snippets.</p>
+<p>Task: Identify recurring themes, likely article needs, and review questions.</p>
+<p>Context:</p>
+<ul>
+<li>Product/service: [product]</li>
+<li>Time period: [period]</li>
+<li>Snippets are [synthetic/anonymised/approved]</li>
+<li>Known product facts: [facts]</li>
+</ul>
+<p>Constraints:</p>
+<ul>
+<li>Do not include customer names, account details, ticket IDs, or personal data.</li>
+<li>Do not invent product behaviour.</li>
+<li>Separate confirmed facts from questions for product review.</li>
+<li>Keep recommendations practical.</li>
+</ul>
+<p>Output format:</p>
+<ol>
+<li>Theme summary</li>
+<li>Theme table: theme, evidence snippet numbers, likely cause, suggested action</li>
+<li>Help-centre article ideas</li>
+<li>Product/support questions</li>
+<li>Data/privacy cautions</li>
+</ol>
+<p>Snippets:</p>
+<p>[Paste safe snippets]</p>
+<p>```</p>
+<h3>Human review checks</h3>
+<ul>
+<li>Were snippets properly anonymised?</li>
+<li>Did the tool overgeneralise from too little evidence?</li>
+<li>Are product facts accurate?</li>
+<li>What needs product owner review?</li>
+</ul>
+<h2>Card C2 — Help-centre article outline</h2>
+<h3>Use when</h3>
+<p>You have a known support issue and need a first draft article structure.</p>
+<h3>Prompt</h3>
+<p>```text</p>
+<p>You are helping draft a help-centre article outline for support review.</p>
+<p>Task: Create an article outline for [support topic].</p>
+<p>Context:</p>
+<ul>
+<li>Product/service: [product]</li>
+<li>User problem: [problem]</li>
+<li>Known facts: [approved facts]</li>
+<li>Things not to promise: [limits]</li>
+<li>Audience knowledge level: [beginner/intermediate]</li>
+</ul>
+<p>Constraints:</p>
+<ul>
+<li>Do not invent features, settings, timelines, or support commitments.</li>
+<li>Use plain language.</li>
+<li>Include escalation guidance.</li>
+<li>Mark any product facts that need confirmation.</li>
+</ul>
+<p>Output format:</p>
+<ul>
+<li>Proposed title</li>
+<li>Article purpose</li>
+<li>Section outline</li>
+<li>Draft answer for top questions</li>
+<li>Escalation notes</li>
+<li>Product/support review checklist</li>
+</ul>
+<p>```</p>
+<h3>Human review checks</h3>
+<ul>
+<li>Are all steps accurate in the product?</li>
+<li>Are screenshots needed?</li>
+<li>Does the article overpromise support response?</li>
+<li>Is escalation guidance policy-compliant?</li>
+</ul>
+<h2>Card C3 — Rewrite technical explanation plainly</h2>
+<h3>Use when</h3>
+<p>A support answer is accurate but hard for customers to understand.</p>
+<h3>Prompt</h3>
+<p>```text</p>
+<p>You are helping rewrite a support explanation in plain language.</p>
+<p>Task: Rewrite the explanation below for [customer type].</p>
+<p>Context:</p>
+<ul>
+<li>Product/service: [product]</li>
+<li>Customer issue: [issue]</li>
+<li>Required facts to preserve: [facts]</li>
+<li>Tone: helpful, clear, not patronising</li>
+</ul>
+<p>Constraints:</p>
+<ul>
+<li>Do not change the technical meaning.</li>
+<li>Do not add troubleshooting steps unless provided.</li>
+<li>Do not promise outcomes or timelines not approved.</li>
+<li>Include a short &quot;what to do next&quot; section if supported by the facts.</li>
+</ul>
+<p>Output format:</p>
+<ul>
+<li>Plain-language explanation</li>
+<li>What changed</li>
+<li>Facts preserved</li>
+<li>Questions for product/support review</li>
+</ul>
+<p>Original explanation:</p>
+<p>[Paste approved explanation]</p>
+<p>```</p>
+<h3>Human review checks</h3>
+<ul>
+<li>Did the rewrite stay accurate?</li>
+<li>Is the tone appropriate for a frustrated customer?</li>
+<li>Are support commitments correct?</li>
+<li>Does this need product review?</li>
+</ul>
+<h2>Card C4 — Escalation checklist</h2>
+<h3>Use when</h3>
+<p>Support agents need a consistent way to decide when to escalate.</p>
+<h3>Prompt</h3>
+<p>```text</p>
+<p>You are helping a support lead draft an escalation checklist.</p>
+<p>Task: Create a checklist for when support agents should escalate [issue type].</p>
+<p>Context:</p>
+<ul>
+<li>Product/service: [product]</li>
+<li>Issue type: [issue]</li>
+<li>Current escalation route: [route]</li>
+<li>Known policy or SLA: [policy/SLA]</li>
+<li>Information agents may safely collect: [list]</li>
+</ul>
+<p>Constraints:</p>
+<ul>
+<li>Do not invent SLA, severity levels, or policy rules.</li>
+<li>Avoid requesting unnecessary personal or sensitive data.</li>
+<li>Mark missing policy details as questions.</li>
+<li>Keep the checklist easy to use during a ticket.</li>
+</ul>
+<p>Output format:</p>
+<ol>
+<li>Escalate immediately if...</li>
+<li>Gather before escalation</li>
+<li>Do not collect</li>
+<li>Suggested customer wording</li>
+<li>Questions for support lead/product owner</li>
+</ol>
+<p>```</p>
+<h3>Human review checks</h3>
+<ul>
+<li>Are escalation criteria authorised?</li>
+<li>Does the checklist collect too much data?</li>
+<li>Is the customer wording accurate?</li>
+<li>Does this align with support policy?</li>
+</ul>
+<p>---</p>
+<h1>Cross-lane cards</h1>
+<p>These cards work in any lane.</p>
+<h2>Card X1 — Improve my prompt</h2>
+<h3>Use when</h3>
+<p>A participant has written a vague prompt and wants to improve it safely.</p>
+<h3>Prompt</h3>
+<p>```text</p>
+<p>You are helping me improve a workplace AI prompt before I use it.</p>
+<p>Task: Review my draft prompt and rewrite it using this frame:</p>
+<p>Role → Task → Context → Constraints → Output format → Review criteria.</p>
+<p>Context:</p>
+<ul>
+<li>My role/team: [role/team]</li>
+<li>Task I want help with: [task]</li>
+<li>Data sensitivity: [public / internal / confidential / personal / unsure]</li>
+<li>Tool I plan to use: [tool]</li>
+</ul>
+<p>Constraints:</p>
+<ul>
+<li>If the data sensitivity suggests I should not use this tool, warn me clearly.</li>
+<li>Do not complete the original work yet.</li>
+<li>Ask clarifying questions if needed.</li>
+<li>Include review checks for the final output.</li>
+</ul>
+<p>Output format:</p>
+<ol>
+<li>Data/tool caution</li>
+<li>Improved prompt</li>
+<li>Clarifying questions</li>
+<li>Review checklist</li>
+</ol>
+<p>My draft prompt:</p>
+<p>[Paste prompt]</p>
+<p>```</p>
+<h3>Human review checks</h3>
+<ul>
+<li>Did the tool warn appropriately about sensitive data?</li>
+<li>Is the improved prompt too long for the task?</li>
+<li>Are the review criteria useful?</li>
+</ul>
+<h2>Card X2 — Review AI output before use</h2>
+<h3>Use when</h3>
+<p>You have an AI-generated draft and need to decide what can be used.</p>
+<h3>Prompt</h3>
+<p>```text</p>
+<p>You are helping me review an AI-generated workplace draft before I use it.</p>
+<p>Task: Critically review the draft for accuracy, assumptions, missing context, privacy, tone, bias/fairness, and human verification needs.</p>
+<p>Context:</p>
+<ul>
+<li>Intended audience: [audience]</li>
+<li>Purpose: [purpose]</li>
+<li>Source material used: [source summary]</li>
+<li>Things that must be true/approved: [list]</li>
+</ul>
+<p>Constraints:</p>
+<ul>
+<li>Do not assume the draft is correct.</li>
+<li>Do not invent sources.</li>
+<li>Separate minor edits from serious issues.</li>
+<li>Recommend what a human should verify.</li>
+</ul>
+<p>Output format:</p>
+<ol>
+<li>Safe to use? [Yes / Yes with edits / No / Unsure]</li>
+<li>Serious issues</li>
+<li>Minor improvements</li>
+<li>Unsupported claims or assumptions</li>
+<li>Privacy/data concerns</li>
+<li>Human verification checklist</li>
+</ol>
+<p>AI draft:</p>
+<p>[Paste draft]</p>
+<p>```</p>
+<h3>Human review checks</h3>
+<ul>
+<li>Are serious issues actually serious?</li>
+<li>What source checks are required?</li>
+<li>Does the draft need expert, legal, HR, product, or brand review?</li>
+</ul>
+<h2>Card X3 — Turn a task into a workflow step</h2>
+<h3>Use when</h3>
+<p>A prompt works once and you want to make it repeatable.</p>
+<h3>Prompt</h3>
+<p>```text</p>
+<p>You are helping turn a one-off AI-assisted task into a safe repeatable workflow step.</p>
+<p>Task: Create a workflow note for using AI at one step of [process].</p>
+<p>Context:</p>
+<ul>
+<li>Process: [process]</li>
+<li>AI-supported step: [step]</li>
+<li>Human owner: [role]</li>
+<li>Approved tool: [tool]</li>
+<li>Data allowed: [allowed data]</li>
+<li>Data not allowed: [forbidden data]</li>
+</ul>
+<p>Constraints:</p>
+<ul>
+<li>Keep the human decision/review point explicit.</li>
+<li>Do not automate high-risk decisions.</li>
+<li>Include stop conditions: when not to use AI.</li>
+<li>Make it simple enough for a team agreement.</li>
+</ul>
+<p>Output format:</p>
+<ol>
+<li>Workflow step name</li>
+<li>When to use AI</li>
+<li>Approved input data</li>
+<li>Prompt pattern</li>
+<li>Human review checklist</li>
+<li>Stop conditions</li>
+<li>Owner and review rhythm</li>
+</ol>
+<p>```</p>
+<h3>Human review checks</h3>
+<ul>
+<li>Is the tool approved for the data?</li>
+<li>Is there a clear review point?</li>
+<li>Could this accidentally become automation without oversight?</li>
+<li>Who maintains the workflow note?</li>
+</ul>
+<h2>Card X4 — Use-case shortlist</h2>
+<h3>Use when</h3>
+<p>A team has many ideas and needs to choose sensible first experiments.</p>
+<h3>Prompt</h3>
+<p>```text</p>
+<p>You are helping a team prioritise AI use-case ideas for safe first experiments.</p>
+<p>Task: Score the use cases below using value, risk/control need, ease, owner clarity, and safe first test.</p>
+<p>Context:</p>
+<ul>
+<li>Team: [team]</li>
+<li>Approved tools: [tools]</li>
+<li>Data boundaries: [boundaries]</li>
+<li>Time available for testing: [time]</li>
+</ul>
+<p>Constraints:</p>
+<ul>
+<li>Do not recommend high-risk automation as a first experiment.</li>
+<li>Prefer reversible, low-data-sensitivity tests.</li>
+<li>Mark ideas that need policy/sponsor approval.</li>
+<li>Do not invent business value or effort data; use relative ratings.</li>
+</ul>
+<p>Output format:</p>
+<ul>
+<li>Scoring table</li>
+<li>Recommended first 1–3 experiments</li>
+<li>Not-yet list with reasons</li>
+<li>Sponsor/policy questions</li>
+<li>7-day next action</li>
+</ul>
+<p>Use-case ideas:</p>
+<p>[Paste list]</p>
+<p>```</p>
+<h3>Human review checks</h3>
+<ul>
+<li>Are value ratings based on evidence or guesswork?</li>
+<li>Are risks underplayed?</li>
+<li>Is there an owner for each test?</li>
+<li>Is the first step small enough?</li>
+</ul>
+<p>---</p>
+<h1>Facilitator guidance</h1>
+<h2>What good participant prompts usually include</h2>
+<ul>
+<li>A named work situation.</li>
+<li>A clear output format.</li>
+<li>A real audience.</li>
+<li>Constraints on tone, length, and claims.</li>
+<li>A data boundary.</li>
+<li>Instructions not to invent facts.</li>
+<li>A review checklist.</li>
+</ul>
+<h2>Common prompt problems to coach</h2>
+<p>| Problem | Coaching question |</p>
+<p>|---|---|</p>
+<p>| Too vague | “What would a capable colleague need to know before doing this?” |</p>
+<p>| No audience | “Who will read or use the output?” |</p>
+<p>| No constraints | “What must it avoid?” |</p>
+<p>| No data boundary | “What information should not go into this tool?” |</p>
+<p>| Asks AI to decide | “What should the human decide after reviewing options?” |</p>
+<p>| No output format | “Would a table, checklist, email, or brief be easier to review?” |</p>
+<p>| No review criteria | “How will you know whether the output is safe and useful?” |</p>
+<h2>Safe adaptation language for participants</h2>
+<p>If someone brings live work into the room, suggest:</p>
+<p>```text</p>
+<p>Before using this in a public AI tool, replace real names, organisations, figures, account details, personal information, and sensitive context with synthetic placeholders. If the meaning depends on confidential details, use an approved internal tool or do not use AI for this task in the workshop.</p>
+<p>```</p>
+<h2>Closing reminder for the handout</h2>
+<p>&gt; A good prompt does not remove the need for judgement. It makes the work easier to review.</p></main></body></html>

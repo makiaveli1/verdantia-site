@@ -43,6 +43,11 @@ export function OfferLadder({ context = "home" }: OfferLadderProps) {
 
             <div className="ladder-note-grid">
               <div className="ladder-fit-note">
+                <span>Best for</span>
+                <p>{offer.bestFor}</p>
+              </div>
+
+              <div className="ladder-fit-note">
                 <span>Choose this when</span>
                 <p>{offer.bestWhen}</p>
               </div>
@@ -51,6 +56,30 @@ export function OfferLadder({ context = "home" }: OfferLadderProps) {
                 <span>Team leaves with</span>
                 <p>{offer.leaveWith}</p>
               </div>
+            </div>
+
+            <div className="ladder-room-practice" aria-label={`${offer.title} room activities and practice`}>
+              <div>
+                <span>In the room</span>
+                <ul>
+                  {offer.inRoom.slice(0, 3).map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </div>
+              <div>
+                <span>Practise</span>
+                <ul>
+                  {offer.practice.slice(0, 3).map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+
+            <div className="ladder-next-step">
+              <span>Next logical step</span>
+              <p>{offer.nextStep}</p>
             </div>
 
             <div className="ladder-deliverables">
@@ -62,11 +91,7 @@ export function OfferLadder({ context = "home" }: OfferLadderProps) {
               </ul>
             </div>
 
-            <Link
-              className="ladder-link"
-              href={`/contact?enquiryType=${encodeURIComponent(offer.title)}`}
-              aria-label={`Start an enquiry about ${offer.title}`}
-            >
+            <Link className="ladder-link" href={offer.href} aria-label={`View details for ${offer.title}`}>
               {offer.ctaLabel}
               <svg viewBox="0 0 18 18" aria-hidden="true" focusable="false">
                 <path d="M6.2 3.2 12 9l-5.8 5.8" />

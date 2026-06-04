@@ -1,13 +1,11 @@
 import type { CSSProperties } from "react";
-import Image from "next/image";
 import { ButtonLink } from "@/components/ButtonLink";
+import { EditorialImage } from "@/components/EditorialImage";
 import { JsonLd } from "@/components/JsonLd";
 import {
-  AdoptionPathway,
+  AdoptionStoryScroll,
   CapabilityExplorer,
   HeroStudio,
-  HomeLoader,
-  MethodPretext,
   ReactiveArtifactField,
   ScrollReveal,
 } from "@/components/HomeExperience";
@@ -27,11 +25,11 @@ export const metadata = pageMetadata({
 const proofItems = [
   {
     label: "Founder-led",
-    copy: "Work is led by Gbemi Akadiri, so clients know who is shaping the training, materials, and adoption guidance.",
+    copy: "Gbemi Akadiri leads the work directly and has delivered Microsoft Copilot and introductory AI training for public-sector, financial-services, and workplace teams.",
   },
   {
     label: "Built for teams",
-    copy: "Practical AI training and adoption support for SMEs, training providers, nonprofits, and smaller corporate teams.",
+    copy: "Designed for teams already using AI for drafts, summaries, research, or planning who need clearer habits before heavier automation.",
   },
   {
     label: "Professional learning labs",
@@ -50,15 +48,15 @@ const proofItems = [
 const audienceItems = [
   {
     title: "SMEs and smaller corporate teams",
-    copy: "For teams where AI use is already happening, but practice is inconsistent, risky, or hard to repeat.",
+    copy: "For a 10–50 person team where some staff use ChatGPT, Copilot, Claude, or Gemini, but nobody has agreed what data is safe, what outputs need review, or which tasks should become normal practice.",
   },
   {
     title: "Training providers",
-    copy: "For providers that need extra delivery capacity, workshop design, or practical GenAI sessions for clients.",
+    copy: "For providers that need a practical GenAI module, half-day workshop, or client-ready session covering tool choice, safer prompting, output review, and workplace examples.",
   },
   {
     title: "Nonprofits and community organisations",
-    copy: "For small teams that need accessible AI literacy without a heavy enterprise programme.",
+    copy: "For small staff or volunteer teams that need accessible AI help for funding drafts, event planning, volunteer communications, reporting, research, or admin — without enterprise jargon.",
   },
   {
     title: "Individual professionals",
@@ -70,22 +68,86 @@ const deliverables = [
   {
     title: "AI readiness snapshot",
     eyebrow: "Starting point",
-    copy: "A clear view of current tool use, confidence, risks, and immediate opportunities.",
+    copy: "A one-page view of current tool use, confidence, risky habits, repeated tasks, and immediate opportunities.",
   },
   {
-    title: "Workflow map",
-    eyebrow: "Working map",
-    copy: "Priority tasks, decision points, review moments, and where AI support belongs.",
+    title: "Workshop agenda",
+    eyebrow: "Session plan",
+    copy: "A clear running order for the briefing, workshop, adoption day, or sprint so participants know what will happen in the room.",
   },
   {
-    title: "Prompt library",
+    title: "Role-based prompt examples",
     eyebrow: "Reusable prompts",
-    copy: "Role-based prompts, usage notes, and examples your team can improve over time.",
+    copy: "Starter prompts for agreed team tasks, with context fields, safer-use notes, review criteria, and weak prompt → improved prompt examples.",
   },
   {
     title: "Responsible-use checklist",
     eyebrow: "Responsible use",
-    copy: "Practical guidance for data handling, review habits, quality checks, and human judgement.",
+    copy: "What not to paste, when to use synthetic data, when to check sources, who reviews output before sharing, and when AI should not be used.",
+  },
+  {
+    title: "Workflow map",
+    eyebrow: "Working map",
+    copy: "A one-page map showing the task, input data, AI role, human review point, risk level, owner, and next action.",
+  },
+  {
+    title: "Adoption roadmap",
+    eyebrow: "Next route",
+    copy: "A practical route from first practice into shared habits, follow-up support, or automation only when the workflow is ready.",
+  },
+  {
+    title: "Follow-up recommendations",
+    eyebrow: "After the room",
+    copy: "The lightest useful next step: pause, practise, map workflows, run a sprint, or scope deeper implementation support.",
+  },
+] as const;
+
+const homeArtifactPreviews = [
+  {
+    label: "Checklist preview",
+    title: "Responsible-use decision aid",
+    sample: "Do not paste customer, HR, finance, legal, or confidential source material into public AI tools unless the team has an approved route.",
+    footer: "Covers safe data, review ownership, source checks, and when not to use AI.",
+  },
+  {
+    label: "Prompt practice",
+    title: "Weak prompt → better prompt",
+    sample: "Instead of “summarise this”, define audience, source limits, desired format, checking criteria, and what the output must not invent.",
+    footer: "Used in workshop exercises so prompts become reusable work patterns.",
+  },
+  {
+    label: "Workflow map",
+    title: "Task, AI role, human review",
+    sample: "Map the task, input data, AI assistant role, human review point, risk level, owner, and the next action before automation is discussed.",
+    footer: "Useful after training when a promising use case needs structure.",
+  },
+  {
+    label: "Readiness snapshot",
+    title: "Where the team is now",
+    sample: "Capture current tools, repeated tasks, confidence gaps, risky habits, quick wins, and the lightest useful next step.",
+    footer: "Helps leaders avoid buying a bigger programme than they need.",
+  },
+] as const;
+
+const supportPath = [
+  { title: "Brief", copy: "Create shared language and choose the lightest useful starting point." },
+  { title: "Train", copy: "Practise with everyday AI tools against real tasks and responsible-use boundaries." },
+  { title: "Map", copy: "Select priority workflows, review points, and leave-behind material." },
+  { title: "Support", copy: "Refine the habits with checkpoints, blocker review, and a practical next route." },
+] as const;
+
+const problemCards = [
+  {
+    title: "Access is not adoption.",
+    copy: "Teams can have ChatGPT, Copilot, Claude, or Gemini and still lack shared confidence about where AI belongs.",
+  },
+  {
+    title: "Prompts are not process.",
+    copy: "Useful AI work needs repeatable workflows, review habits, and clear examples people can return to.",
+  },
+  {
+    title: "Automation comes after judgement.",
+    copy: "The sensible sequence is to map the work, risks, and review model before building heavier systems.",
   },
 ] as const;
 
@@ -102,37 +164,44 @@ export default function Home() {
           breadcrumbSchema([{ name: "Home", path: "/" }]),
         ])}
       />
-      <HomeLoader />
       <ScrollReveal />
       <ReactiveArtifactField />
 
       <section className="home-hero premium-home-hero" aria-labelledby="hero-heading">
         <div className="hero-atmosphere" aria-hidden="true">
-          <Image
-            src="/assets/verdantia-hero-field-guide.png"
-            alt=""
-            fill
-            priority
-            sizes="100vw"
-          />
+          <EditorialImage assetKey="homeHero" fill priority decorative sizes="(max-width: 760px) 100vw, 98vw" />
         </div>
 
         <div className="shell hero-grid premium-hero-grid">
           <div className="hero-copy premium-hero-copy">
-            <p className="eyebrow">Practical AI training and adoption support</p>
-            <h1 id="hero-heading">Turn scattered AI use into safe, repeatable practice.</h1>
+            <p className="eyebrow">Dublin + remote · Practical AI training for teams</p>
+            <h1 id="hero-heading">Turn scattered AI into safe, repeatable workflows.</h1>
             <p className="hero-lede">
-              Verdantia helps teams, training providers, and community organisations turn scattered AI use into safer, repeatable practice. Individual professionals can join a separate learning-labs lane for practical skill-building.
+              Verdantia helps teams learn when to use AI, how to use it well, and how to turn promising experiments into practical working habits.
             </p>
             <p>
-              Start with a briefing, workshop, adoption day, focused sprint, or skills lab shaped around the work you actually do.
+              Most teams start with the half-day Practical AI Workshop. Use a briefing first if leaders need a baseline; move to an adoption day or sprint when workflows are ready to map.
             </p>
             <div className="hero-actions">
-              <ButtonLink href="/offers">Compare team offers</ButtonLink>
-              <ButtonLink href="/learning" variant="secondary" className="hero-secondary-link">
-                Explore learning labs
+              <ButtonLink href="/contact?enquiryType=Practical%20AI%20Workshop">Book an AI adoption call</ButtonLink>
+              <ButtonLink href="/offers" variant="secondary" className="hero-secondary-link">
+                View workshops
               </ButtonLink>
             </div>
+            <dl className="hero-commercial-strip" aria-label="Verdantia workshop summary">
+              <div>
+                <dt>Most common start</dt>
+                <dd>Practical AI Workshop</dd>
+              </div>
+              <div>
+                <dt>Format</dt>
+                <dd>Half-day · remote or onsite</dd>
+              </div>
+              <div>
+                <dt>Leave with</dt>
+                <dd>Prompts, checklist, next steps</dd>
+              </div>
+            </dl>
           </div>
 
           <aside className="hero-stage premium-hero-stage" aria-label="Verdantia method preview">
@@ -152,6 +221,40 @@ export default function Home() {
         </a>
       </section>
 
+      <div className="shell hero-proof-strip premium-proof-strip" aria-label="Verdantia summary">
+        {proofItems.map((item, index) => (
+          <article key={item.label} style={{ "--proof-index": index } as CSSProperties}>
+            <span>{item.label}</span>
+            <p>{item.copy}</p>
+          </article>
+        ))}
+      </div>
+
+      <section className="section home-artifact-section scroll-rise" aria-labelledby="home-artifacts-heading">
+        <div className="shell home-artifact-layout">
+          <div className="home-artifact-copy">
+            <p className="section-kicker">Sample artefacts</p>
+            <h2 id="home-artifacts-heading">See the kind of material the work leaves behind.</h2>
+            <p>
+              Verdantia sessions are designed around reusable working material, not one-off inspiration. These examples are representative previews, shaped to each client during delivery.
+            </p>
+            <ButtonLink href="/resources" variant="secondary">
+              Preview the resource library
+            </ButtonLink>
+          </div>
+          <div className="home-artifact-preview-grid" role="list" aria-label="Sample Verdantia workshop artefacts">
+            {homeArtifactPreviews.map((item, index) => (
+              <article key={item.title} role="listitem" style={{ "--artifact-preview-index": index } as CSSProperties}>
+                <span>{item.label}</span>
+                <h3>{item.title}</h3>
+                <p>{item.sample}</p>
+                <small>{item.footer}</small>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section id="problem-section" className="section intro-section scroll-rise" aria-labelledby="intro-heading">
         <div className="shell intro-grid">
           <div>
@@ -162,21 +265,18 @@ export default function Home() {
             <p>
               People are already testing ChatGPT, Claude, Gemini, Copilot, Perplexity, and other tools. The hard part is deciding which tasks are suitable, what information is safe to use, how to check the output, and when not to use AI.
             </p>
-            <p>
-              Verdantia helps teams turn informal AI use into shared practices people can use safely and consistently.
-            </p>
+            <div className="problem-card-grid" role="list" aria-label="Common AI adoption gaps">
+              {problemCards.map((item, index) => (
+                <article key={item.title} role="listitem" style={{ "--problem-index": index } as CSSProperties}>
+                  <span>{String(index + 1).padStart(2, "0")}</span>
+                  <h3>{item.title}</h3>
+                  <p>{item.copy}</p>
+                </article>
+              ))}
+            </div>
           </div>
         </div>
       </section>
-
-      <div className="shell hero-proof-strip premium-proof-strip" aria-label="Verdantia summary">
-        {proofItems.map((item, index) => (
-          <article key={item.label} style={{ "--proof-index": index } as CSSProperties}>
-            <span>{item.label}</span>
-            <p>{item.copy}</p>
-          </article>
-        ))}
-      </div>
 
       <div className="signal-band" aria-hidden="true">
         <div>
@@ -185,46 +285,31 @@ export default function Home() {
         </div>
       </div>
 
-      <section className="section method-section scroll-rise" aria-labelledby="method-heading">
-        <div className="shell method-layout">
-          <div className="method-copy">
-            <p className="section-kicker">How the work starts</p>
-            <h2 id="method-heading">Clarify the work before changing the tools.</h2>
-            <p>
-              The useful move is not adding a shiny assistant on top of a messy process. It is understanding the team’s real tasks first, then building training, prompts, review habits, and tool choices around them.
-            </p>
-            <div className="method-proof-grid">
-              <article className="method-proof-card">
-                <span>01</span>
-                <strong>Map current use</strong>
-                <p>Tools, tasks, confidence gaps, and risks become visible.</p>
-              </article>
-              <article className="method-proof-card">
-                <span>02</span>
-                <strong>Train through real work</strong>
-                <p>Practice uses examples people recognise, not abstract demo prompts.</p>
-              </article>
-              <article className="method-proof-card">
-                <span>03</span>
-                <strong>Leave reusable materials behind</strong>
-                <p>Checklists, prompts, maps, and next steps help the team keep using what it learned.</p>
-              </article>
-            </div>
-          </div>
-          <MethodPretext />
-        </div>
-      </section>
+      <AdoptionStoryScroll />
 
       <section className="section capability-system-section scroll-rise" aria-labelledby="offers-heading">
         <div className="shell section-heading section-heading-centered">
           <p className="section-kicker">Ways to start</p>
           <h2 id="offers-heading">Four clear ways for teams to start.</h2>
           <p>
-            Each organisation offer gives teams a concrete outcome without committing to more support than they need.
+            For most teams already experimenting with AI, the Practical AI Workshop is the likely starting point. The other offers keep the route proportionate when you need less or more.
           </p>
         </div>
         <div className="shell">
           <OfferLadder />
+        </div>
+        <div className="shell flagship-offer-callout" aria-labelledby="home-flagship-heading">
+          <div>
+            <p className="section-kicker">Most common starting point</p>
+            <h3 id="home-flagship-heading">Practical AI Workshop for teams already experimenting.</h3>
+            <p>
+              A half-day session for teams using ChatGPT, Copilot, Claude, Gemini, or Perplexity informally. Participants practise safer prompts, compare outputs, review privacy and quality risks, and capture realistic team use cases.
+            </p>
+          </div>
+          <div className="flagship-offer-actions">
+            <ButtonLink href="/offers/practical-ai-workshop">See workshop details</ButtonLink>
+            <ButtonLink href="/resources" variant="secondary">Preview materials</ButtonLink>
+          </div>
         </div>
       </section>
 
@@ -236,8 +321,14 @@ export default function Home() {
             You can begin with a short session, then move into hands-on training or implementation support only when it is useful.
           </p>
         </div>
-        <div className="shell">
-          <AdoptionPathway />
+        <div className="shell pathway-static-grid" role="list" aria-label="How Verdantia support can deepen">
+          {supportPath.map((step, index) => (
+            <article key={step.title} role="listitem">
+              <span>{String(index + 1).padStart(2, "0")}</span>
+              <h3>{step.title}</h3>
+              <p>{step.copy}</p>
+            </article>
+          ))}
         </div>
       </section>
 
@@ -250,14 +341,24 @@ export default function Home() {
               Progress shows up in practical materials your team can reuse: maps, prompts, checklists, and next steps.
             </p>
           </div>
-          <div className="artifact-stack" aria-label="Example Verdantia deliverables">
-            {deliverables.map((item, index) => (
-              <article className="artifact-card" key={item.title} style={{ "--artifact-index": index } as CSSProperties}>
-                <span>{item.eyebrow}</span>
-                <h3>{item.title}</h3>
-                <p>{item.copy}</p>
-              </article>
-            ))}
+          <div className="deliverables-board">
+            <figure className="deliverables-media">
+              <EditorialImage
+                assetKey="offersLeavebehindWorkbench"
+                fill
+                sizes="(max-width: 900px) 92vw, 48vw"
+              />
+              <figcaption>Leave-behind materials: prompts, checklist, map, roadmap.</figcaption>
+            </figure>
+            <div className="artifact-stack" aria-label="Example Verdantia deliverables">
+              {deliverables.map((item, index) => (
+                <article className="artifact-card" key={item.title} style={{ "--artifact-index": index } as CSSProperties}>
+                  <span>{item.eyebrow}</span>
+                  <h3>{item.title}</h3>
+                  <p>{item.copy}</p>
+                </article>
+              ))}
+            </div>
           </div>
         </div>
       </section>
@@ -360,13 +461,10 @@ export default function Home() {
       <section className="section founder-signal-section scroll-rise" aria-labelledby="founder-signal-heading">
         <div className="shell founder-signal premium-founder-signal">
           <div className="founder-image-shell">
-            <Image
-              src="/assets/gbemi-akadiri.webp"
-              width={900}
-              height={900}
-              alt="Gbemi Akadiri, founder of Verdantia."
+            <EditorialImage
+              assetKey="founderPortrait"
+              fill={false}
               sizes="(max-width: 900px) 88vw, 280px"
-              loading="eager"
             />
             <p className="founder-image-caption">Gbemi Akadiri · Founder and lead trainer</p>
           </div>
@@ -408,10 +506,10 @@ export default function Home() {
           <p className="section-kicker">Start the work</p>
           <h2 id="final-cta-heading">Book the right first step.</h2>
           <p>
-            If your team, organisation, or personal workflow needs AI to become clearer, safer, and more useful, start with the route that fits: an organisation offer or a professional learning lab.
+            Send a short brief and Verdantia will recommend the lightest useful starting point: briefing, workshop, adoption day, sprint, learning lab, or no engagement yet.
           </p>
           <ButtonLink href="/contact" variant="light">
-            Book a practical AI fit call
+            Request a practical AI fit call
           </ButtonLink>
         </div>
       </section>

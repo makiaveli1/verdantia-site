@@ -1,4 +1,5 @@
 import { ContactForm } from "@/components/ContactForm";
+import { EditorialImage } from "@/components/EditorialImage";
 import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
 import { contactEmail } from "@/lib/site";
@@ -6,7 +7,7 @@ import { pageMetadata } from "@/lib/metadata";
 import { breadcrumbSchema, contactPageSchema, graphSchema, webPageSchema } from "@/lib/schema";
 
 const contactDescription =
-  "Contact Verdantia about AI team briefings, practical AI workshops, adoption days, adoption sprints, learning labs, and training provider partnerships.";
+  "Contact Verdantia about AI team briefings, practical workshops, adoption support, AI video social ad concepts, learning labs, and training provider partnerships.";
 
 export const metadata = pageMetadata({
   title: "Contact Verdantia | AI Training & Adoption Enquiries",
@@ -17,6 +18,7 @@ export const metadata = pageMetadata({
 const enquiryGuidance = [
   "Where your team, organisation, or workflow is with AI today",
   "The tools you are already using or considering",
+  "Video goal, audience, platform, source assets, and offer mix (if this is for social video ads)",
   "The workflows, roles, skills, or risks that need attention",
   "Whether you want a team offer, learning lab, workflow clinic, or partnership conversation",
 ] as const;
@@ -38,7 +40,7 @@ const nextSteps = [
 
 export default function ContactPage() {
   return (
-    <main id="main" className="inner-page">
+    <main id="main" className="inner-page contact-page">
       <JsonLd
         data={graphSchema([
           webPageSchema({
@@ -57,7 +59,8 @@ export default function ContactPage() {
         kicker="Contact"
         title="Start with the right first step."
         visual="contact"
-        meta={["Briefings", "Workshops", "Adoption days", "Sprints"]}
+        asset="contact"
+        meta={["Briefings", "Workshops", "AI video ads", "Adoption days", "Sprints"]}
       >
         <p>
           Tell us what you are trying to improve, where AI is already showing up, and what kind of support you are considering. If you used AI Pathfinder, your brief can be carried into the form automatically.
@@ -73,6 +76,14 @@ export default function ContactPage() {
               This form helps you prepare a clear enquiry and send it directly by email. Share enough context for a useful first reply; a few specific details are better than a long generic message.
             </p>
             <a href={`mailto:${contactEmail}`}>{contactEmail}</a>
+            <figure className="generated-asset-figure contact-brief-image">
+              <EditorialImage
+                assetKey="contactBriefDesk"
+                fill
+                sizes="(max-width: 900px) 92vw, 28vw"
+              />
+              <figcaption>A useful enquiry starts as a clear project brief.</figcaption>
+            </figure>
             <ul aria-label="What to include">
               {enquiryGuidance.map((item) => (
                 <li key={item}>{item}</li>
