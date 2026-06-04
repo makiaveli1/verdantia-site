@@ -148,12 +148,12 @@ export default function Home() {
         <div className="shell hero-grid premium-hero-grid">
           <div className="hero-copy premium-hero-copy">
             <p className="eyebrow">Dublin + remote · Practical AI training for teams</p>
-            <h1 id="hero-heading">Turn scattered AI use into safe, repeatable team workflows.</h1>
+            <h1 id="hero-heading">Turn scattered AI into safe, repeatable workflows.</h1>
             <p className="hero-lede">
               Verdantia helps teams learn when to use AI, how to use it well, and how to turn promising experiments into practical working habits.
             </p>
             <p>
-              Most teams start with the half-day Practical AI Workshop. Use a briefing if leaders need a baseline first; move to an adoption day or sprint when workflows are ready to map.
+              Most teams start with the half-day Practical AI Workshop. Use a briefing first if leaders need a baseline; move to an adoption day or sprint when workflows are ready to map.
             </p>
             <div className="hero-actions">
               <ButtonLink href="/contact?enquiryType=Practical%20AI%20Workshop">Book an AI adoption call</ButtonLink>
@@ -292,11 +292,11 @@ export default function Home() {
           <div className="deliverables-board">
             <figure className="deliverables-media">
               <EditorialImage
-                assetKey="generatedWorkshopMaterials"
+                assetKey="offersLeavebehindWorkbench"
                 fill
                 sizes="(max-width: 900px) 92vw, 48vw"
               />
-              <figcaption>Blank-card workshop materials: prompts, checklist, map, roadmap.</figcaption>
+              <figcaption>Leave-behind materials: prompts, checklist, map, roadmap.</figcaption>
             </figure>
             <div className="artifact-stack" aria-label="Example Verdantia deliverables">
               {deliverables.map((item, index) => (

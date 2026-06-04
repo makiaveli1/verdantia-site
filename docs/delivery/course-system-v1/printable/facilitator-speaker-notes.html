@@ -1,0 +1,357 @@
+<!doctype html><html><head><meta charset="utf-8"><title>facilitator-speaker-notes.md</title><style>
+@page{size:A4;margin:16mm}body{font-family:Arial,Helvetica,sans-serif;color:#1b2420;line-height:1.45;background:#fffaf0}main{max-width:760px;margin:0 auto}h1,h2,h3{font-family:Georgia,serif;color:#173b32}h1{font-size:30px;border-bottom:3px solid #b68a3c;padding-bottom:8px}h2{font-size:22px;margin-top:28px}h3{font-size:17px;margin-top:20px}p,li{font-size:12.4px}li{margin:4px 0}ul,ol{padding-left:22px}code,pre{background:#f7f2e8;border:1px solid #d6c29a;border-radius:6px;padding:1px 4px}.stamp{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#65756d;margin-bottom:18px}.note{background:#f7f2e8;border-left:5px solid #b68a3c;padding:10px 12px;margin:16px 0}
+</style></head><body><main><div class="stamp">Verdantia · Practical AI at Work · Generated printable</div><h1>Facilitator speaker notes — Practical AI at Work</h1>
+<p>[INTERNAL DELIVERY NOTES — DECK/PDF SUPPORT]</p>
+<p>Use these notes alongside `deck-skeleton-practical-ai-at-work.md`. They are written to support a polished live workshop, not to become participant-facing slide copy.</p>
+<h2>Delivery intent</h2>
+<p>The session should feel practical, calm, and credible. Avoid hype, tool worship, and fear. Keep returning to the same message:</p>
+<p>&gt; AI is useful when the work is clear, the data boundary is safe, the prompt gives context, and a human reviews the result before use.</p>
+<h2>Standard timing</h2>
+<p>Core delivery time: **195 minutes / 3h15**. Add a 10–15 minute break for a 3.5 hour booking.</p>
+<p>| Segment | Slides | Time | Purpose |</p>
+<p>|---|---:|---:|---|</p>
+<p>| Opening and baseline | 1–5 | 15 min | Set expectations and introduce the adoption spine |</p>
+<p>| Tool fit by task | 6–9 | 30 min | Anchor tool choice in work, risk, and review |</p>
+<p>| Prompting that survives real work | 10–14 | 40 min | Practise a reusable prompt structure |</p>
+<p>| Review and responsible use | 15–18 | 30 min | Build checking, privacy, and accountability habits |</p>
+<p>| Role-lane practice | 19–20 | 55 min | Apply the method to relevant work examples |</p>
+<p>| Use-case capture and next steps | 21–26 | 25 min | Leave with safe first experiments and follow-up options |</p>
+<h2>Room setup and facilitation guardrails</h2>
+<p>Before delivery:</p>
+<ul>
+<li>Confirm approved tools and data boundaries with the sponsor.</li>
+<li>Use synthetic, anonymised, or approved demo examples only.</li>
+<li>Keep an offline PDF deck ready.</li>
+<li>Keep screenshots or prepared outputs ready in case live tools fail.</li>
+<li>Tell participants they do not need to share confidential information to participate.</li>
+<li>If live tools are used, remind participants not to paste client, employee, personal, financial, legal, medical, or confidential material.</li>
+</ul>
+<p>Useful facilitator line:</p>
+<p>&gt; If your real example contains sensitive information, turn it into a made-up version. We want the working habit, not the real data.</p>
+<h2>Slide-by-slide notes</h2>
+<h3>1. Title</h3>
+<p>**Purpose:** Set a calm, workplace-focused tone.</p>
+<p>**Say:**</p>
+<p>&gt; Welcome. Today is about practical AI at work: where these tools can help, where they can mislead, and how to use them without giving up human judgement.</p>
+<p>**Facilitation note:** Keep introductions short. If the sponsor is present, ask them to give a 60-second reason for the session.</p>
+<p>---</p>
+<h3>2. What today is for</h3>
+<p>**Purpose:** Make the buyer promise explicit.</p>
+<p>**Say:**</p>
+<p>&gt; We are aiming for better judgement, better prompts, better review habits, and a shortlist of useful first experiments. This is not a technical deep dive and it is not a bag of magic prompts.</p>
+<p>**Ask:**</p>
+<ul>
+<li>What would make today useful for you?</li>
+<li>What have you already tried with AI, even informally?</li>
+</ul>
+<p>**Watch for:** Overconfident users and anxious beginners. Reassure both groups that the session is about habits, not status.</p>
+<p>---</p>
+<h3>3. What today is not</h3>
+<p>**Purpose:** Create a safe boundary early.</p>
+<p>**Say:**</p>
+<p>&gt; We are not here to use AI for everything. We are not going to paste sensitive data into tools. We are not replacing human responsibility. And this is not a vendor sales pitch.</p>
+<p>**If needed:**</p>
+<p>&gt; Your organisation&#x27;s policy always beats workshop enthusiasm.</p>
+<p>---</p>
+<h3>4. The better starting question</h3>
+<p>**Purpose:** Shift the group away from tool-first thinking.</p>
+<p>**Say:**</p>
+<p>&gt; “Which AI tool is best?” is rarely the best first question. The better question is: what work are we improving, what data is involved, and what review is needed?</p>
+<p>**Mini activity:** Ask participants to name one task they are curious about. For each, ask:</p>
+<ol>
+<li>What work is this?</li>
+<li>What data would it need?</li>
+<li>What could go wrong if the output is wrong?</li>
+<li>Who reviews it?</li>
+</ol>
+<p>---</p>
+<h3>5. The adoption spine</h3>
+<p>**Purpose:** Introduce the reusable Verdantia method.</p>
+<p>**Say:**</p>
+<p>&gt; This is the spine we will use all day: Work, Tool, Data, Prompt, Review, Next action. If one step is unclear, pause before moving on.</p>
+<p>**Emphasise:** This is not bureaucracy. It is a simple way to avoid poor-quality or risky AI use.</p>
+<p>---</p>
+<h3>6. Where AI helps</h3>
+<p>**Purpose:** Give practical examples without hype.</p>
+<p>**Say:**</p>
+<p>&gt; AI is often useful as a drafting, summarising, planning, brainstorming, comparison, rewriting, and checklist tool. It can help you get from blank page to first draft, or from messy notes to something structured.</p>
+<p>**Examples to mention:**</p>
+<ul>
+<li>Turn meeting notes into action items.</li>
+<li>Draft a first version of a process email.</li>
+<li>Create a checklist from an existing process.</li>
+<li>Compare three options before a team decision.</li>
+</ul>
+<p>**Caution:** Do not imply the first output is final.</p>
+<p>---</p>
+<h3>7. Where AI misleads</h3>
+<p>**Purpose:** Normalise review and healthy scepticism.</p>
+<p>**Say:**</p>
+<p>&gt; These tools can sound confident even when they are wrong. They can invent facts, miss context, use stale information, and produce a tone that does not fit your organisation.</p>
+<p>**Ask:**</p>
+<ul>
+<li>Where would a confident but wrong answer cause trouble in your work?</li>
+</ul>
+<p>**Transition:**</p>
+<p>&gt; That is why tool fit and review matter before prompting technique.</p>
+<p>---</p>
+<h3>8. Tool fit by task</h3>
+<p>**Purpose:** Help participants choose tools by work type and risk.</p>
+<p>**Say:**</p>
+<p>&gt; Think in tool categories, not brands. Drafting and reasoning tools are different from source-aware research tools, and both are different from approved internal tools that can handle organisational data.</p>
+<p>**Facilitator guidance:** Adapt the table to the client&#x27;s approved tools. If the client uses Microsoft Copilot, be specific about what Copilot is and is not approved to access in their environment.</p>
+<p>**Safe line:**</p>
+<p>&gt; If the task needs sensitive internal data, the tool must be approved for that data. If it is not approved, use synthetic or anonymised examples instead.</p>
+<p>---</p>
+<h3>9. Activity — task sort</h3>
+<p>**Purpose:** Build judgement through sorting, not lecturing.</p>
+<p>**Instructions:**</p>
+<ol>
+<li>Give participants 6–8 example tasks relevant to the audience.</li>
+<li>Ask them to sort each into: good first use, useful with review, high-risk, or unclear.</li>
+<li>Discuss one example from each category.</li>
+</ol>
+<p>**Good first use examples:**</p>
+<ul>
+<li>Drafting a non-sensitive internal update.</li>
+<li>Creating a meeting agenda from public context.</li>
+<li>Rewriting a confusing process note in plain English.</li>
+</ul>
+<p>**High-risk examples:**</p>
+<ul>
+<li>Analysing identifiable HR cases in a public tool.</li>
+<li>Making decisions about benefits, access, discipline, safeguarding, or eligibility.</li>
+<li>Uploading confidential contracts or client records without approval.</li>
+</ul>
+<p>**Debrief question:**</p>
+<p>&gt; What made this safe, risky, or unclear?</p>
+<p>---</p>
+<h3>10. Prompting frame</h3>
+<p>**Purpose:** Introduce the repeatable prompt structure.</p>
+<p>**Say:**</p>
+<p>&gt; A good workplace prompt usually gives role, task, context, constraints, output format, and review criteria. Most poor outputs are not mysterious — the tool was missing context or constraints.</p>
+<p>**Repetition cue:** Repeat the six-part frame slowly. Ask the group to say what each part means in their own words.</p>
+<p>---</p>
+<h3>11. Weak prompt example</h3>
+<p>**Purpose:** Show why vague prompts fail.</p>
+<p>**Say:**</p>
+<p>&gt; “Write an email about the new process” might produce something polished, but it does not know the audience, the process, the tone, the deadline, or what must be checked.</p>
+<p>**Ask:**</p>
+<ul>
+<li>What is missing?</li>
+<li>What could the tool assume incorrectly?</li>
+<li>What would make this output unsafe or unusable?</li>
+</ul>
+<p>**Expected answers:** audience, purpose, process details, tone, constraints, length, policy checks, facts to verify.</p>
+<p>---</p>
+<h3>12. Better prompt example</h3>
+<p>**Purpose:** Demonstrate prompt improvement.</p>
+<p>**Say:**</p>
+<p>&gt; The better prompt does not try to be clever. It is clearer about the job. It gives the tool enough context to be useful and asks it to flag what should be checked.</p>
+<p>**Point out:**</p>
+<ul>
+<li>Role: operations manager.</li>
+<li>Task: draft email explaining expense approval process.</li>
+<li>Context: current problem and goal.</li>
+<li>Constraints: calm, practical, no blame, plain English.</li>
+<li>Output format: subject line, short email, checklist.</li>
+<li>Review criteria: confirm details with Finance.</li>
+</ul>
+<p>**Transition:**</p>
+<p>&gt; Now we will do the same with your work, using safe examples only.</p>
+<p>---</p>
+<h3>13. Activity — rewrite your own prompt</h3>
+<p>**Purpose:** Turn the frame into practice.</p>
+<p>**Instructions:**</p>
+<ol>
+<li>Ask each participant to choose a low-risk task.</li>
+<li>Write the weak version first.</li>
+<li>Rewrite it using the prompt frame.</li>
+<li>Pair-share or table-share.</li>
+<li>Ask each person to add one review criterion.</li>
+</ol>
+<p>**If participants are stuck:** Offer these starting tasks:</p>
+<ul>
+<li>Draft a project update.</li>
+<li>Summarise meeting notes.</li>
+<li>Create a checklist.</li>
+<li>Rewrite a message in clearer language.</li>
+<li>Generate options for a team plan.</li>
+</ul>
+<p>**Safety reminder:**</p>
+<p>&gt; Use a synthetic version if the real task involves private or confidential information.</p>
+<p>---</p>
+<h3>14. Ask for alternatives, not magic answers</h3>
+<p>**Purpose:** Reduce over-reliance on a single confident answer.</p>
+<p>**Say:**</p>
+<p>&gt; For workplace decisions, it is often safer to ask for options, risks, effort, and what to verify. This turns AI into a thinking aid rather than a decision-maker.</p>
+<p>**Prompt pattern to model:**</p>
+<p>&gt; Give me three approaches. For each, include when it is useful, risks, effort, and what to verify. Then recommend the safest first step.</p>
+<p>**Use case:** Planning a new team process, communication approach, onboarding improvement, or event plan.</p>
+<p>---</p>
+<h3>15. Review before use</h3>
+<p>**Purpose:** Make human review non-negotiable.</p>
+<p>**Say:**</p>
+<p>&gt; The output is not the work. The reviewed output is the work. Before using anything, check accuracy, assumptions, sources, privacy, tone, bias or fairness, and who owns the final decision.</p>
+<p>**Emphasise:** Review effort should match risk. Low-risk draft copy may need light review. People-impacting decisions need strong review or may not be appropriate for AI at all.</p>
+<p>---</p>
+<h3>16. Activity — review a flawed AI output</h3>
+<p>**Purpose:** Practise spotting problems.</p>
+<p>**Instructions:**</p>
+<ol>
+<li>Show a prepared flawed output.</li>
+<li>Ask participants to mark issues in pairs.</li>
+<li>Group issues under: invented facts, missing context, tone, privacy, bias/fairness, verification needed.</li>
+<li>Ask what would need to change before use.</li>
+</ol>
+<p>**Facilitator note:** Use an output with subtle errors, not cartoonishly bad errors. The learning is in careful review.</p>
+<p>**Debrief line:**</p>
+<p>&gt; The point is not “AI is bad.” The point is “AI needs review before it becomes work you stand behind.”</p>
+<p>---</p>
+<h3>17. Data boundaries</h3>
+<p>**Purpose:** Give clear do-not-cross lines.</p>
+<p>**Say:**</p>
+<p>&gt; Do not paste client data, employee data, personal data, financial, legal, medical, confidential, commercially sensitive, or unapproved material into public AI tools.</p>
+<p>**If someone asks “what counts as sensitive?”**</p>
+<p>&gt; If you would not comfortably put it into an external website, do not put it into an unapproved AI tool.</p>
+<p>**If client has a policy:** Refer to it directly.</p>
+<p>---</p>
+<h3>18. Safer examples</h3>
+<p>**Purpose:** Keep practice useful without real data exposure.</p>
+<p>**Say:**</p>
+<p>&gt; We can still practise properly using synthetic examples, anonymised excerpts, approved public information, simplified scenarios, and prepared demo material.</p>
+<p>**Activity option:** Ask participants to convert one real example into a safe synthetic version:</p>
+<ul>
+<li>Remove names.</li>
+<li>Remove identifiable details.</li>
+<li>Replace real figures with rounded or fake figures.</li>
+<li>Keep the work pattern intact.</li>
+</ul>
+<p>---</p>
+<h3>19. Role lane practice</h3>
+<p>**Purpose:** Make the session relevant to participant work.</p>
+<p>**Say:**</p>
+<p>&gt; We will now apply the method in role lanes. The goal is not to build the perfect workflow today. The goal is to practise a safe, repeatable pattern for a task your team recognises.</p>
+<p>**Choose 2–4 lanes based on scoping:**</p>
+<ul>
+<li>Admin/operations.</li>
+<li>Managers/team leads.</li>
+<li>Sales/marketing.</li>
+<li>Training/L&amp;D.</li>
+<li>Nonprofit/community.</li>
+<li>Customer support.</li>
+</ul>
+<p>**Facilitator note:** If the group is mixed, let participants self-select. If the group is one function, run one shared lane with table variations.</p>
+<p>---</p>
+<h3>20. Role lane worksheet instructions</h3>
+<p>**Purpose:** Structure the practice.</p>
+<p>**Instructions to participants:**</p>
+<ol>
+<li>Pick one task.</li>
+<li>Write a prompt using the frame.</li>
+<li>Generate or review a prepared output.</li>
+<li>Mark what needs human checking.</li>
+<li>Turn it into a repeatable checklist.</li>
+</ol>
+<p>**Walk the room / breakout prompts:**</p>
+<ul>
+<li>What is the safe version of the data?</li>
+<li>What would good output look like?</li>
+<li>What should the AI not do?</li>
+<li>Who reviews the result?</li>
+<li>What is the smallest safe test?</li>
+</ul>
+<p>**Debrief:** Ask each lane to share one useful pattern and one risk/control point.</p>
+<p>---</p>
+<h3>21. From task to workflow</h3>
+<p>**Purpose:** Prevent “use AI more” from becoming the adoption plan.</p>
+<p>**Say:**</p>
+<p>&gt; Bad adoption says “use AI more.” Better adoption says “use AI at this step, with this data boundary, this prompt pattern, and this review point.”</p>
+<p>**Example:**</p>
+<ul>
+<li>Task: draft first version of monthly stakeholder update.</li>
+<li>Data boundary: use approved internal notes only or synthetic summary.</li>
+<li>Prompt: ask for concise update, risks, decisions, and verification list.</li>
+<li>Review: project owner checks facts and tone before sending.</li>
+</ul>
+<p>---</p>
+<h3>22. Use-case capture</h3>
+<p>**Purpose:** Help the sponsor/team leave with prioritised next experiments.</p>
+<p>**Instructions:**</p>
+<ol>
+<li>Capture candidate use cases.</li>
+<li>Score value, risk/control need, and ease.</li>
+<li>Identify an owner.</li>
+<li>Define a safe first test.</li>
+</ol>
+<p>**Facilitator note:** Push back on vague items like “use AI for admin.” Convert them into a specific workflow step.</p>
+<p>**Better version:**</p>
+<p>&gt; Use AI to turn approved meeting notes into a draft action tracker, reviewed by the meeting owner before sharing.</p>
+<p>---</p>
+<h3>23. Good first experiments</h3>
+<p>**Purpose:** Define what “safe first test” means.</p>
+<p>**Say:**</p>
+<p>&gt; Good first experiments usually have low data sensitivity, a clear owner, visible benefit, simple human review, easy rollback, and no high-stakes decision automation.</p>
+<p>**Ask:**</p>
+<ul>
+<li>Which use case here is valuable but too risky for a first test?</li>
+<li>Which one is boring enough to be a good place to start?</li>
+</ul>
+<p>**Line to use:**</p>
+<p>&gt; Boring, low-risk use cases are often the best way to build reliable AI habits.</p>
+<p>---</p>
+<h3>24. Your 7-day action</h3>
+<p>**Purpose:** Convert learning into individual behaviour.</p>
+<p>**Instructions:** Ask each participant to write:</p>
+<ul>
+<li>One safe thing to test.</li>
+<li>What data they will not use.</li>
+<li>Who or what reviews the output.</li>
+</ul>
+<p>**Say:**</p>
+<p>&gt; If you leave with one safe repeatable habit, today has done its job.</p>
+<p>---</p>
+<h3>25. Team next steps</h3>
+<p>**Purpose:** Give sponsor-friendly options without hard selling.</p>
+<p>**Say:**</p>
+<p>&gt; Depending on what came up today, the next step may be nothing. It may be a sponsor debrief, a focused role lab, a full adoption day, or a short adoption sprint for one priority workflow.</p>
+<p>**Facilitator note:** Recommend the lightest useful next step. Do not oversell a sprint if the team only needs time to practise.</p>
+<p>---</p>
+<h3>26. Closing</h3>
+<p>**Purpose:** Reinforce the core promise and close with confidence.</p>
+<p>**Say:**</p>
+<p>&gt; The win is not that everyone uses AI for everything. The win is that the team can spot sensible use cases, prompt clearly, avoid obvious risks, and review outputs before relying on them.</p>
+<p>**Final ask:**</p>
+<p>&gt; Before you leave, choose the one safe test you will try and the one data boundary you will protect.</p>
+<h2>Handling common participant questions</h2>
+<h3>“Which tool should we use?”</h3>
+<p>&gt; Start with the work, data, risk, and review. If the task uses sensitive internal data, use only tools approved for that data. If it is drafting, planning, or rewriting low-risk content, general tools may help if your organisation allows them.</p>
+<h3>“Can AI replace this whole process?”</h3>
+<p>&gt; Maybe parts of it can be supported, but map the workflow first. Decide where AI helps, where a human decides, and where review happens. Do not automate a process you do not understand.</p>
+<h3>“Is the output copyrighted / legally safe / compliant?”</h3>
+<p>&gt; That needs specialist or policy review. In this workshop, treat AI output as a draft that must be checked before use, especially for legal, commercial, brand, or regulated work.</p>
+<h3>“Can we upload this document?”</h3>
+<p>&gt; Only if the tool is approved for that document and data type. If not, use a synthetic summary or anonymised excerpt.</p>
+<h3>“What if the AI gets it wrong?”</h3>
+<p>&gt; Assume it can. Ask it to flag assumptions and verification needs, then review the output against your own knowledge, sources, policy, and accountable owner.</p>
+<h2>Live demo fallback script</h2>
+<p>If the tool fails, gives poor output, or connectivity breaks:</p>
+<p>&gt; The tool is not cooperating, which is annoying but useful. This is exactly why AI adoption needs a method, not just live demos. We will use the prepared output and apply the same review checklist, so the learning still holds.</p>
+<p>Then:</p>
+<ol>
+<li>Show the prepared prompt.</li>
+<li>Show the prepared output.</li>
+<li>Ask participants to review it.</li>
+<li>Discuss what would change before use.</li>
+</ol>
+<h2>After-session capture</h2>
+<p>Immediately after delivery, record:</p>
+<ul>
+<li>Which examples landed well.</li>
+<li>Which role lanes were strongest.</li>
+<li>Questions or risks raised by participants.</li>
+<li>Candidate use cases captured.</li>
+<li>Any policy/tool gaps the sponsor should clarify.</li>
+<li>Recommended next step.</li>
+<li>Material changes needed before the next delivery.</li>
+</ul></main></body></html>

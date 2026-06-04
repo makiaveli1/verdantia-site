@@ -1,5 +1,6 @@
 import { AIPathfinder } from "@/components/AIPathfinder";
 import { ButtonLink } from "@/components/ButtonLink";
+import { EditorialImage } from "@/components/EditorialImage";
 import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
 import { pageMetadata } from "@/lib/metadata";
@@ -85,6 +86,15 @@ export default function PathfinderPage() {
               The Pathfinder is deliberately simple. It translates the current situation into a practical starting route, then gives you enough context to discuss scope, timing, and risk properly.
             </p>
           </div>
+          <figure className="generated-asset-figure pathfinder-map-image">
+            <EditorialImage
+              assetKey="pathfinderDecisionMap"
+              fill
+              priority
+              sizes="(max-width: 900px) 92vw, 34vw"
+            />
+            <figcaption>The recommendation route as decision cards, risk markers, and a final brief.</figcaption>
+          </figure>
           <div className="pathfinder-explainer-grid" role="list" aria-label="Ways to use the Pathfinder result">
             {resultUses.map((item) => (
               <article key={item.title} role="listitem">

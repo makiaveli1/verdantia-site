@@ -1,4 +1,5 @@
 import { ContactForm } from "@/components/ContactForm";
+import { EditorialImage } from "@/components/EditorialImage";
 import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
 import { contactEmail } from "@/lib/site";
@@ -39,7 +40,7 @@ const nextSteps = [
 
 export default function ContactPage() {
   return (
-    <main id="main" className="inner-page">
+    <main id="main" className="inner-page contact-page">
       <JsonLd
         data={graphSchema([
           webPageSchema({
@@ -75,6 +76,14 @@ export default function ContactPage() {
               This form helps you prepare a clear enquiry and send it directly by email. Share enough context for a useful first reply; a few specific details are better than a long generic message.
             </p>
             <a href={`mailto:${contactEmail}`}>{contactEmail}</a>
+            <figure className="generated-asset-figure contact-brief-image">
+              <EditorialImage
+                assetKey="contactBriefDesk"
+                fill
+                sizes="(max-width: 900px) 92vw, 28vw"
+              />
+              <figcaption>A useful enquiry starts as a clear project brief.</figcaption>
+            </figure>
             <ul aria-label="What to include">
               {enquiryGuidance.map((item) => (
                 <li key={item}>{item}</li>

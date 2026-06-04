@@ -254,6 +254,15 @@ export default function OffersPage() {
               Verdantia turns the session into tangible assets: guidance, maps, prompts, scripts, and review habits that make good AI use easier to repeat.
             </p>
           </div>
+          <figure className="generated-asset-figure offer-artefact-image">
+            <EditorialImage
+              assetKey="offersLeavebehindWorkbench"
+              fill
+              priority
+              sizes="(max-width: 900px) 92vw, 34vw"
+            />
+            <figcaption>Example leave-behind pack: checklist, prompt cards, workflow map, and next-step material.</figcaption>
+          </figure>
           <div className="offer-artefact-workbench" role="list" aria-label="Example Verdantia leave-behind materials">
             {artefacts.map((artefact, index) => (
               <article key={artefact} role="listitem" style={{ "--offer-delay": `${index * 65}ms` } as CSSProperties}>

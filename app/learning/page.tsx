@@ -1,4 +1,5 @@
 import { ButtonLink } from "@/components/ButtonLink";
+import { EditorialImage } from "@/components/EditorialImage";
 import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
 import { individualLearningTracks, toolGroups } from "@/lib/site";
@@ -80,6 +81,18 @@ export default function LearningPage() {
           Individual labs are for professionals who want to use AI better in their own work: tool choice, prompt habits, review judgement, and repeatable workflows. Team buyers should use the workshop route instead.
         </p>
       </PageHero>
+
+      <section className="section generated-asset-section learning-asset-section" aria-labelledby="learning-image-heading">
+        <figure className="shell generated-asset-figure">
+          <EditorialImage
+            assetKey="learningWorkflowLab"
+            fill
+            priority
+            sizes="(max-width: 900px) 92vw, 84vw"
+          />
+          <figcaption id="learning-image-heading">A personal workflow lab: notebook, research cards, outline sheets, and review route markers.</figcaption>
+        </figure>
+      </section>
 
       <section className="section learning-position-section" aria-labelledby="learning-position-heading">
         <div className="shell learning-position-grid">

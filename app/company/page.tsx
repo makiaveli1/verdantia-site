@@ -103,6 +103,14 @@ export default function CompanyPage() {
               The point is concrete delivery: better team skills, clearer examples, stronger review habits, and material people can return to after the room goes quiet.
             </p>
           </div>
+          <figure className="generated-asset-figure company-teaching-image">
+            <EditorialImage
+              assetKey="companyTeachingRoom"
+              fill
+              sizes="(max-width: 900px) 92vw, 34vw"
+            />
+            <figcaption>An empty teaching table keeps the emphasis on prepared work, not staged proof.</figcaption>
+          </figure>
         </div>
       </section>
 

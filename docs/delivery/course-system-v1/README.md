@@ -65,6 +65,22 @@ This course system builds on that rather than replacing it.
 | `practical-ai-at-work-course.md` | Flagship course blueprint for the half-day workshop |
 | `module-library.md` | Reusable modules that can be assembled into workshops or role labs |
 | `deck-skeleton-practical-ai-at-work.md` | Slide-by-slide deck skeleton for the flagship workshop |
+| `demo-example-bank.md` | Six synthetic role-lane demos with weak/working prompts, facilitator notes, and review points |
+| `role-lane-prompt-cards.md` | Reusable prompt cards for admin/ops, management, sales/marketing, L&D, nonprofit/community, and support |
+| `flawed-output-review-exercises.md` | Participant exercises for spotting invented facts, missing context, tone issues, and unsafe assumptions |
+| `safe-data-scenarios.md` | Data-boundary scenarios and facilitator guidance for safe/unsafe AI use decisions |
+| `facilitator-speaker-notes.md` | Speaker notes for delivering the Practical AI at Work deck skeleton |
+| `participant-quick-reference.md` | Participant-facing one-page style reference for prompt, review, data, and 7-day action habits |
+| `post-session-email-templates.md` | Sponsor, participant, debrief, pilot, and follow-up email templates |
+| `deck/practical-ai-at-work-deck.html` | First designed HTML deck artifact for browser delivery and later controlled export |
+| `deck/practical-ai-at-work-v0.2.pptx` | 16-slide image-backed PowerPoint deck generated from controlled slide images |
+| `deck/practical-ai-at-work-v0.2.pdf` | 16-page PDF delivery deck generated from controlled slide images |
+| `deck/slide-images/*.png` | 1920×1080 source slide images used to build the PPTX/PDF |
+| `deck/slide-contact-sheet.png` | Contact sheet for quick visual QA of all 16 slides |
+| `visual-assets/*.svg` | Editable SVG concept diagrams for the adoption spine, prompt frame, and review loop |
+| `visual-assets/generated/*.png` | Codex `image_gen` raster visuals for cover, role-lane practice, review, and data-boundary sections |
+| `printable/*.pdf` | Printable participant/facilitator PDFs generated from the markdown materials |
+| `generated-asset-manifest.md` | Manifest of generated artifacts, page counts, image dimensions, and quality notes |
 | `client-customisation-brief.md` | Intake template for tailoring without starting from scratch |
 | `materials-production-backlog.md` | What still needs to be created before polished client delivery |
 

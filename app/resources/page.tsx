@@ -1,4 +1,5 @@
 import { ButtonLink } from "@/components/ButtonLink";
+import { EditorialImage } from "@/components/EditorialImage";
 import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
 import { pageMetadata } from "@/lib/metadata";
@@ -110,6 +111,17 @@ export default function ResourcesPage() {
           Use this page to see what Verdantia work leaves behind: one-pagers, checklists, triage sheets, and workflow maps that make the training concrete.
         </p>
       </PageHero>
+
+      <section className="section generated-asset-section resources-asset-section" aria-labelledby="resources-image-heading">
+        <figure className="shell generated-asset-figure">
+          <EditorialImage
+            assetKey="resourcesTemplateShelf"
+            fill
+            sizes="(max-width: 900px) 92vw, 84vw"
+          />
+          <figcaption id="resources-image-heading">Representative one-pagers, checklists, workflow maps, and prompt cards as reusable materials.</figcaption>
+        </figure>
+      </section>
 
       <section className="section resources-grid-section scroll-rise" aria-labelledby="resources-grid-heading">
         <div className="shell section-heading section-heading-centered">

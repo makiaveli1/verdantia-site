@@ -3460,9 +3460,10 @@ p {
 
 .product-system-visual svg {
   position: absolute;
-  right: -5rem;
+  right: -2.5rem;
   bottom: 2.5rem;
-  width: 118%;
+  width: min(112%, calc(100% + 2.5rem));
+  max-width: none;
 }
 
 .product-system-visual path {
@@ -8174,8 +8175,8 @@ p {
 .clarity-section::before,
 .principles-section::before {
   position: absolute;
-  right: -8vw;
-  left: -8vw;
+  right: 0;
+  left: 0;
   z-index: 0;
   height: clamp(13rem, 24vw, 24rem);
   background: url("/assets/verdantia-route-ornament.svg") center / min(92rem, 130vw) auto no-repeat;
@@ -8286,8 +8287,6 @@ p {
   .deliverables-section::before,
   .clarity-section::before,
   .principles-section::before {
-    right: -42vw;
-    left: -42vw;
     opacity: 0.38;
   }
 
@@ -8617,7 +8616,7 @@ p {
   }
 }
 
-/* Hero art integration pass: generated field-guide atmosphere, bigger cinematic fold, safer mobile text wrapping. */
+/* Hero background image pass: generated method artwork lives behind the copy, with safer mobile text wrapping. */
 .premium-home-hero {
   min-height: max(46rem, calc(100svh - var(--header-height)));
   padding-block: clamp(2.4rem, 4.4vw, 5.2rem) clamp(1rem, 2.2vw, 1.75rem);
@@ -8631,10 +8630,10 @@ p {
   z-index: 0;
   overflow: hidden;
   border-radius: clamp(14px, 1.6vw, 24px);
-  opacity: 0.54;
+  opacity: 0.66;
   pointer-events: none;
-  -webkit-mask-image: linear-gradient(90deg, transparent 0%, black 24%, black 100%);
-  mask-image: linear-gradient(90deg, transparent 0%, black 24%, black 100%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, black 20%, black 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, black 20%, black 100%);
 }
 
 .hero-atmosphere::after {
@@ -8649,7 +8648,7 @@ p {
 
 .hero-atmosphere img {
   object-fit: cover;
-  object-position: 62% 46%;
+  object-position: 58% 46%;
   filter: saturate(0.94) contrast(0.98) sepia(0.03);
   transform: scale(1.035);
 }
@@ -10075,7 +10074,7 @@ p {
   }
 
   .team-offer-route-row {
-    grid-template-columns: minmax(6.2rem, 0.18fr) minmax(0, 1fr) minmax(10rem, 0.32fr);
+    grid-template-columns: minmax(6.2rem, 0.18fr) minmax(0, 1fr) minmax(8.5rem, 0.3fr);
   }
 
   .team-offer-route-outcome {
@@ -10136,6 +10135,16 @@ p {
 
   .team-offer-route-meta {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .team-offer-route-meta div {
+    min-width: 0;
+  }
+
+  .team-offer-route-stage strong,
+  .team-offer-route-stage em,
+  .team-offer-route-meta dd {
+    overflow-wrap: anywhere;
   }
 
   .team-offer-route-outcome {
@@ -10217,6 +10226,7 @@ p {
   font-family: var(--font-serif);
   font-size: clamp(1.3rem, 2.2vw, 1.8rem);
   line-height: 1.02;
+  overflow-wrap: anywhere;
 }
 
 .offer-process-panel-premium {
@@ -11528,17 +11538,7 @@ p {
   background-size: 58px 58px, auto;
 }
 
-.motion-ready .premium-home-hero .eyebrow,
-.motion-ready .premium-home-hero h1,
-.motion-ready .premium-home-hero .hero-lede,
-.motion-ready .premium-home-hero .hero-copy > p:not(.eyebrow):not(.hero-lede),
-.motion-ready .premium-home-hero .hero-actions,
-.motion-ready .premium-home-hero .hero-commercial-strip {
-  animation: none !important;
-  clip-path: none !important;
-  opacity: 1 !important;
-  transform: none !important;
-}
+/* Homepage hero entrance animation is defined in the final hero-love layer below. */
 
 @media (prefers-reduced-motion: reduce) {
   .canvas-routes .route-gold,
@@ -13502,43 +13502,43 @@ body:has(.home-page) {
   border-radius: 0 !important;
 }
 
-body:has(.inner-page) main a:not(.button),
-body:has(.inner-page) main article,
-body:has(.inner-page) main figure,
-body:has(.inner-page) main figcaption,
-body:has(.inner-page) .offer-route-board,
-body:has(.inner-page) .team-offer-route-board,
-body:has(.inner-page) .team-offer-route-board-header,
-body:has(.inner-page) .team-offer-route-row,
-body:has(.inner-page) .offer-artefact-workbench,
-body:has(.inner-page) .offer-process-panel,
-body:has(.inner-page) .offer-side-route-card,
-body:has(.inner-page) .offer-route-card,
-body:has(.inner-page) .offers-hero-board,
-body:has(.inner-page) [class*="card"],
-body:has(.inner-page) [class*="panel"],
-body:has(.inner-page) [class*="board"] {
+.inner-page a:not(.button),
+.inner-page article,
+.inner-page figure,
+.inner-page figcaption,
+.inner-page .offer-route-board,
+.inner-page .team-offer-route-board,
+.inner-page .team-offer-route-board-header,
+.inner-page .team-offer-route-row,
+.inner-page .offer-artefact-workbench,
+.inner-page .offer-process-panel,
+.inner-page .offer-side-route-card,
+.inner-page .offer-route-card,
+.inner-page .offers-hero-board,
+.inner-page [class*="card"],
+.inner-page [class*="panel"],
+.inner-page [class*="board"] {
   border-radius: var(--vd-radius-sm) !important;
   box-shadow: none !important;
 }
 
-body:has(.inner-page) main article,
-body:has(.inner-page) main a:not(.button),
-body:has(.inner-page) [class*="card"],
-body:has(.inner-page) [class*="panel"],
-body:has(.inner-page) [class*="board"] {
+.inner-page article,
+.inner-page a:not(.button),
+.inner-page [class*="card"],
+.inner-page [class*="panel"],
+.inner-page [class*="board"] {
   border-color: var(--vd-line) !important;
 }
 
-body:has(.inner-page) main em,
-body:has(.inner-page) main li,
-body:has(.inner-page) main svg {
+.inner-page em,
+.inner-page li,
+.inner-page svg {
   border-radius: var(--vd-radius-xs) !important;
 }
 
-body:has(.inner-page) .offer-route-board,
-body:has(.inner-page) .team-offer-route-board,
-body:has(.inner-page) .offer-artefact-workbench {
+.inner-page .offer-route-board,
+.inner-page .team-offer-route-board,
+.inner-page .offer-artefact-workbench {
   background:
     linear-gradient(90deg, rgba(18, 73, 54, 0.045) 1px, transparent 1px),
     linear-gradient(180deg, rgba(18, 73, 54, 0.04) 1px, transparent 1px),
@@ -13546,20 +13546,20 @@ body:has(.inner-page) .offer-artefact-workbench {
   background-size: 42px 42px, 42px 42px, auto !important;
 }
 
-body:has(.inner-page) .team-offer-route-row.is-featured {
+.inner-page .team-offer-route-row.is-featured {
   border-color: rgba(214, 179, 106, 0.72) !important;
   border-left: 4px solid var(--vd-accent) !important;
 }
 
-body:has(.inner-page) .team-offer-route-intro-grid > div,
-body:has(.inner-page) .team-offer-route-meta > div {
+.inner-page .team-offer-route-intro-grid > div,
+.inner-page .team-offer-route-meta > div {
   border-radius: var(--vd-radius-sm) !important;
   box-shadow: none !important;
 }
 
-body:has(.inner-page) .offers-hero-board img,
-body:has(.inner-page) .offers-hero-board picture,
-body:has(.inner-page) .offers-hero-board :is(img, picture) {
+.inner-page .offers-hero-board img,
+.inner-page .offers-hero-board picture,
+.inner-page .offers-hero-board :is(img, picture) {
   border-radius: var(--vd-radius-sm) !important;
 }
 
@@ -13834,7 +13834,7 @@ body:has(.inner-page) .offers-hero-board :is(img, picture) {
   transform: none !important;
 }
 
-body:has(.inner-page) .page-hero {
+.inner-page .page-hero {
   border-bottom: 1px solid var(--vd-line-strong);
   background:
     linear-gradient(90deg, rgba(18, 73, 54, 0.052) 1px, transparent 1px),
@@ -13843,27 +13843,27 @@ body:has(.inner-page) .page-hero {
   background-size: 72px 72px, 72px 72px, auto !important;
 }
 
-body:has(.inner-page) .page-hero::before,
-body:has(.inner-page) .page-hero::after {
+.inner-page .page-hero::before,
+.inner-page .page-hero::after {
   display: none !important;
 }
 
-body:has(.inner-page) .page-hero-inner {
+.inner-page .page-hero-inner {
   grid-template-columns: minmax(0, 0.78fr) minmax(19rem, 0.5fr) minmax(18rem, 0.52fr) !important;
   gap: 1px !important;
   border: 1px solid var(--vd-line-strong);
   background: var(--vd-line-strong);
 }
 
-body:has(.inner-page) .page-hero-heading,
-body:has(.inner-page) .page-hero-copy,
-body:has(.inner-page) .page-hero-visual {
+.inner-page .page-hero-heading,
+.inner-page .page-hero-copy,
+.inner-page .page-hero-visual {
   min-width: 0;
   background: var(--vd-panel-light) !important;
   padding: clamp(1.1rem, 3vw, 2rem) !important;
 }
 
-body:has(.inner-page) .page-hero h1 {
+.inner-page .page-hero h1 {
   max-width: 11ch !important;
   font-family: var(--font-sans) !important;
   font-weight: 900 !important;
@@ -13871,37 +13871,37 @@ body:has(.inner-page) .page-hero h1 {
   line-height: 0.94 !important;
 }
 
-body:has(.inner-page) .page-hero-meta {
+.inner-page .page-hero-meta {
   gap: 0 !important;
   border: 1px solid var(--vd-line) !important;
   background: var(--vd-line) !important;
 }
 
-body:has(.inner-page) .page-hero-meta li {
+.inner-page .page-hero-meta li {
   border: 0 !important;
   border-right: 1px solid var(--vd-line) !important;
   border-radius: 0 !important;
   background: var(--vd-panel-cream) !important;
 }
 
-body:has(.inner-page) .page-hero-meta li:last-child {
+.inner-page .page-hero-meta li:last-child {
   border-right: 0 !important;
 }
 
-body:has(.inner-page) .page-hero-visual {
+.inner-page .page-hero-visual {
   min-height: 24rem !important;
   border: 0 !important;
   border-radius: 0 !important;
   box-shadow: none !important;
 }
 
-body:has(.inner-page) .page-hero-visual span,
-body:has(.inner-page) .page-hero-visual svg {
+.inner-page .page-hero-visual span,
+.inner-page .page-hero-visual svg {
   display: none !important;
 }
 
-body:has(.inner-page) .page-hero-visual-image,
-body:has(.inner-page) .page-hero-visual img {
+.inner-page .page-hero-visual-image,
+.inner-page .page-hero-visual img {
   border-radius: 0 !important;
   filter: saturate(0.72) contrast(1.08) !important;
 }
@@ -14112,7 +14112,7 @@ body:has(.inner-page) .page-hero-visual img {
   .premium-offer-ladder-home .ladder-offer,
   .home-page .deliverables-layout,
   .home-page .deliverables-board,
-  body:has(.inner-page) .page-hero-inner,
+  .inner-page .page-hero-inner,
   .offers-journey-page .offers-hero-grid,
   .offers-journey-page .team-offer-route-row {
     grid-template-columns: 1fr !important;
@@ -14140,7 +14140,7 @@ body:has(.inner-page) .page-hero-visual img {
 
 @media (max-width: 760px) {
   .offers-journey-page .offers-hero-grid,
-  body:has(.inner-page) .page-hero-inner,
+  .inner-page .page-hero-inner,
   .contact-experience,
   .contact-next,
   .company-page-premium .premium-company-story,
@@ -14151,12 +14151,12 @@ body:has(.inner-page) .page-hero-visual img {
     width: min(100% - 1rem, var(--shell)) !important;
   }
 
-  body:has(.inner-page) .page-hero-visual {
+  .inner-page .page-hero-visual {
     min-height: 14rem !important;
   }
 
   .premium-offer-ladder-home .ladder-offer h3,
-  body:has(.inner-page) .page-hero h1,
+  .inner-page .page-hero h1,
   .offers-journey-page .offers-hero-copy h1 {
     max-width: 100% !important;
   }
@@ -14166,7 +14166,7 @@ body:has(.inner-page) .page-hero-visual img {
   .premium-offer-ladder-home *,
   .home-page .deliverables-board *,
   .offers-journey-page *,
-  body:has(.inner-page) .page-hero * {
+  .inner-page .page-hero * {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
     transform: none !important;
@@ -14174,26 +14174,26 @@ body:has(.inner-page) .page-hero-visual img {
 }
 
 /* Phase 5 readability fixes for flat inner heroes and light cards. */
-body:has(.inner-page) .page-hero-heading,
-body:has(.inner-page) .page-hero-copy {
+.inner-page .page-hero-heading,
+.inner-page .page-hero-copy {
   color: var(--text-heading) !important;
 }
 
-body:has(.inner-page) .page-hero h1 {
+.inner-page .page-hero h1 {
   color: var(--brand-evergreen) !important;
 }
 
-body:has(.inner-page) .page-hero-copy p {
+.inner-page .page-hero-copy p {
   color: var(--text-body) !important;
 }
 
-body:has(.inner-page) .page-hero-meta li {
+.inner-page .page-hero-meta li {
   color: var(--brand-evergreen) !important;
 }
 
-body:has(.inner-page) .page-hero .eyebrow,
-body:has(.inner-page) .page-hero-copy .section-kicker,
-body:has(.inner-page) .page-hero-meta {
+.inner-page .page-hero .eyebrow,
+.inner-page .page-hero-copy .section-kicker,
+.inner-page .page-hero-meta {
   color: var(--brand-gold-text) !important;
 }
 
@@ -14252,7 +14252,7 @@ body:has(.inner-page) .page-hero-meta {
   .posture-cards article,
   .posture-cards article *
 ),
-body:has(.contact-section) :is(.contact-aside, .contact-aside *, .contact-next article, .contact-next article *) {
+.contact-page :is(.contact-aside, .contact-aside *, .contact-next article, .contact-next article *) {
   color: var(--text-heading) !important;
 }
 
@@ -14261,7 +14261,7 @@ body:has(.contact-section) :is(.contact-aside, .contact-aside *, .contact-next a
   .founder-note-cards article p,
   .posture-cards article p
 ),
-body:has(.contact-section) :is(.contact-aside p, .contact-aside li, .contact-next article p) {
+.contact-page :is(.contact-aside p, .contact-aside li, .contact-next article p) {
   color: var(--text-body) !important;
 }
 
@@ -14273,7 +14273,7 @@ body:has(.contact-section) :is(.contact-aside p, .contact-aside li, .contact-nex
   .company-split-diagram article,
   .company-split-diagram svg
 ),
-body:has(.contact-section) :is(
+.contact-page :is(
   .contact-form,
   .contact-form-intro,
   .contact-form input,
@@ -14287,14 +14287,14 @@ body:has(.contact-section) :is(
 
 .company-page-premium .founder-note-cards article,
 .company-page-premium .posture-cards article,
-body:has(.contact-section) .next-step-list article {
+.contact-page .next-step-list article {
   border: 0 !important;
   border-left: 1px solid var(--vd-line) !important;
   padding: clamp(1.05rem, 2.2vw, 1.45rem) !important;
 }
 
 /* Final high-specificity hardening over earlier premium radius rules. */
-body:has(.offers-journey-page) :is(
+.offers-journey-page :is(
   .offers-hero-prompts a,
   .offers-hero-board,
   .offer-route-board,
@@ -14311,7 +14311,7 @@ body:has(.offers-journey-page) :is(
   .offer-route-card,
   .faq-card
 ),
-body:has(.offer-detail-page) :is(
+.offer-detail-page :is(
   .workshop-signal-panel,
   .workshop-flow-grid article,
   .offer-room-practice-grid article,
@@ -14322,7 +14322,7 @@ body:has(.offer-detail-page) :is(
   .offer-route-card,
   .faq-card
 ),
-body:has(.contact-section) :is(
+.contact-page :is(
   .contact-experience,
   .contact-next,
   .contact-aside,
@@ -14334,7 +14334,7 @@ body:has(.contact-section) :is(
   .next-step-list,
   .next-step-list article
 ),
-body:has(.company-page-premium) :is(
+.company-page-premium :is(
   .premium-company-story,
   .premium-founder-editorial,
   .founder-note-panel,
@@ -14351,7 +14351,7 @@ body:has(.company-page-premium) :is(
   box-shadow: none !important;
 }
 
-body:has(.offers-journey-page) :is(
+.offers-journey-page :is(
   .team-offer-route-board,
   .team-offer-route-row,
   .offer-route-board,
@@ -14361,7 +14361,7 @@ body:has(.offers-journey-page) :is(
   transform: none !important;
 }
 
-body:has(.offers-journey-page) main.offers-journey-page :is(
+.offers-journey-page :is(
   a:not(.button),
   .offer-side-route-cards,
   .team-offer-route-meta div,
@@ -14412,7 +14412,7 @@ body:has(.offers-journey-page) main.offers-journey-page :is(
     gap: 0.45rem !important;
   }
 
-  body:has(.inner-page) .page-hero-meta {
+  .inner-page .page-hero-meta {
     width: fit-content !important;
     max-width: 100% !important;
     display: flex !important;
@@ -14420,7 +14420,7 @@ body:has(.offers-journey-page) main.offers-journey-page :is(
     align-self: start !important;
   }
 
-  body:has(.inner-page) .page-hero-meta li {
+  .inner-page .page-hero-meta li {
     border-right: 0 !important;
     border-bottom: 0 !important;
   }
@@ -14451,7 +14451,7 @@ body:has(.offers-journey-page) main.offers-journey-page :is(
   line-height: 1.35 !important;
 }
 
-body:has(.inner-page) .page-hero h1,
+.inner-page .page-hero h1,
 .offers-journey-page .offers-hero-copy h1,
 .premium-hero-copy h1,
 .adoption-story-header h2 {
@@ -14459,7 +14459,7 @@ body:has(.inner-page) .page-hero h1,
   letter-spacing: -0.048em !important;
 }
 
-body:has(.inner-page) .page-hero-copy p,
+.inner-page .page-hero-copy p,
 .offers-journey-page .offers-hero-copy p,
 .capability-card p,
 .capability-card small,
@@ -14504,16 +14504,16 @@ body:has(.inner-page) .page-hero-copy p,
 
 @media (max-width: 760px) {
   .premium-hero-copy h1,
-  body:has(.inner-page) .page-hero h1,
+  .inner-page .page-hero h1,
   .offers-journey-page .offers-hero-copy h1 {
     font-size: clamp(2.72rem, 12.8vw, 4.2rem) !important;
     line-height: 1 !important;
     letter-spacing: -0.042em !important;
   }
 
-  body:has(.inner-page) .page-hero-heading,
-  body:has(.inner-page) .page-hero-copy,
-  body:has(.inner-page) .page-hero-visual,
+  .inner-page .page-hero-heading,
+  .inner-page .page-hero-copy,
+  .inner-page .page-hero-visual,
   .offers-journey-page .offers-hero-copy,
   .offers-journey-page .offers-hero-prompts,
   .offers-journey-page .offers-hero-board,
@@ -14568,7 +14568,7 @@ body:has(.inner-page) .page-hero-copy p,
   background-size: 72px 72px, 72px 72px, auto !important;
 }
 
-:root[data-theme="dark"] body:has(.inner-page) .page-hero,
+:root[data-theme="dark"] .inner-page .page-hero,
 :root[data-theme="dark"] .offers-journey-page .offers-hero {
   border-bottom-color: var(--vd-line-strong) !important;
   background:
@@ -14579,9 +14579,9 @@ body:has(.inner-page) .page-hero-copy p,
   background-size: 72px 72px, 72px 72px, auto, auto !important;
 }
 
-:root[data-theme="dark"] body:has(.inner-page) .page-hero-heading,
-:root[data-theme="dark"] body:has(.inner-page) .page-hero-copy,
-:root[data-theme="dark"] body:has(.inner-page) .page-hero-visual,
+:root[data-theme="dark"] .inner-page .page-hero-heading,
+:root[data-theme="dark"] .inner-page .page-hero-copy,
+:root[data-theme="dark"] .inner-page .page-hero-visual,
 :root[data-theme="dark"] .offers-journey-page .offers-hero-copy,
 :root[data-theme="dark"] .offers-journey-page .offers-hero-prompts,
 :root[data-theme="dark"] .offers-journey-page .offers-hero-board,
@@ -14605,9 +14605,9 @@ body:has(.inner-page) .page-hero-copy p,
   color: var(--text-body) !important;
 }
 
-:root[data-theme="dark"] body:has(.inner-page) .page-hero h1,
+:root[data-theme="dark"] .inner-page .page-hero h1,
 :root[data-theme="dark"] .offers-journey-page .offers-hero-copy h1,
-:root[data-theme="dark"] body:has(.inner-page) .page-hero-heading,
+:root[data-theme="dark"] .inner-page .page-hero-heading,
 :root[data-theme="dark"] .premium-proof-strip strong,
 :root[data-theme="dark"] .ladder-offer h3,
 :root[data-theme="dark"] .ladder-offer strong,
@@ -14620,7 +14620,7 @@ body:has(.inner-page) .page-hero-copy p,
   color: var(--text-heading) !important;
 }
 
-:root[data-theme="dark"] body:has(.inner-page) .page-hero-copy p,
+:root[data-theme="dark"] .inner-page .page-hero-copy p,
 :root[data-theme="dark"] .offers-journey-page .offers-hero-copy p,
 :root[data-theme="dark"] .premium-proof-strip p,
 :root[data-theme="dark"] .ladder-offer p,
@@ -14638,7 +14638,7 @@ body:has(.inner-page) .page-hero-copy p,
   color: var(--text-muted) !important;
 }
 
-:root[data-theme="dark"] body:has(.inner-page) .page-hero-meta li,
+:root[data-theme="dark"] .inner-page .page-hero-meta li,
 :root[data-theme="dark"] .offers-journey-page .offers-hero-prompts a,
 :root[data-theme="dark"] .ladder-offer-meta > div,
 :root[data-theme="dark"] .ladder-fit-note,
@@ -14710,3 +14710,778 @@ body:has(.inner-page) .page-hero-copy p,
   color: var(--brand-gold-on-dark) !important;
 }
 
+/* Homepage hero love pass: generated editorial image, readable copy, smoother motion. */
+.home-hero.premium-home-hero {
+  --hero-dark: #06130f;
+  --hero-copy-panel: rgba(4, 18, 14, 0.48);
+  --hero-copy-panel-soft: rgba(4, 18, 14, 0.25);
+  position: relative !important;
+  min-height: calc(100svh - var(--header-height));
+  overflow: hidden;
+  border-bottom-color: rgba(240, 215, 140, 0.24);
+  background: var(--hero-dark) !important;
+  padding-block: clamp(1.45rem, 3.1vw, 3.25rem) clamp(1rem, 2.1vw, 1.55rem);
+}
+
+.home-hero.premium-home-hero::before,
+.home-hero.premium-home-hero::after {
+  display: block !important;
+  position: absolute;
+  content: "";
+  pointer-events: none;
+}
+
+.home-hero.premium-home-hero::before {
+  inset: 0;
+  z-index: 1;
+  background:
+    radial-gradient(circle at 13% 22%, rgba(240, 215, 140, 0.1), transparent 24rem),
+    radial-gradient(circle at 68% 40%, rgba(184, 242, 204, 0.12), transparent 28rem),
+    linear-gradient(90deg, #06130f 0%, rgba(6, 19, 15, 0.95) 26%, rgba(6, 19, 15, 0.58) 51%, rgba(6, 19, 15, 0.08) 76%, rgba(6, 19, 15, 0.22) 100%),
+    linear-gradient(180deg, rgba(6, 19, 15, 0.08) 0%, rgba(6, 19, 15, 0.5) 100%);
+}
+
+.home-hero.premium-home-hero::after {
+  inset: auto 0 0;
+  z-index: 1;
+  height: clamp(7rem, 15vw, 13rem);
+  background: linear-gradient(180deg, transparent, #06130f 72%, #f8f0e4 100%);
+  opacity: 0.9;
+}
+
+.home-hero.premium-home-hero .hero-atmosphere {
+  inset: 0 !important;
+  z-index: 0;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: var(--hero-dark);
+  box-shadow: none !important;
+  filter: none;
+  mix-blend-mode: normal !important;
+  opacity: 1 !important;
+  transform: none;
+  -webkit-mask-image: none !important;
+  mask-image: none !important;
+}
+
+.home-hero.premium-home-hero .hero-atmosphere::after {
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(6, 19, 15, 0.18), transparent 56%),
+    radial-gradient(circle at 78% 18%, rgba(240, 215, 140, 0.14), transparent 24rem),
+    linear-gradient(180deg, rgba(6, 19, 15, 0.08), rgba(6, 19, 15, 0.42));
+}
+
+.home-hero.premium-home-hero .hero-atmosphere img {
+  object-position: center center !important;
+  filter: saturate(1.02) contrast(1.04) brightness(0.9) !important;
+  mix-blend-mode: normal !important;
+  transform: scale(1.015) !important;
+}
+
+.home-hero.premium-home-hero .premium-hero-grid {
+  z-index: 2;
+  grid-template-columns: minmax(0, 0.82fr) minmax(25rem, 0.9fr) !important;
+  gap: clamp(1.35rem, 2.7vw, 3rem) !important;
+  align-items: center;
+}
+
+.home-hero.premium-home-hero .premium-hero-copy {
+  width: min(100%, 34rem) !important;
+  padding: clamp(0.95rem, 1.55vw, 1.2rem) !important;
+  border: 1px solid rgba(255, 250, 241, 0.14) !important;
+  border-left-color: rgba(240, 215, 140, 0.48) !important;
+  border-radius: clamp(24px, 3vw, 34px) !important;
+  background:
+    linear-gradient(135deg, rgba(255, 250, 241, 0.055), transparent 44%),
+    linear-gradient(180deg, var(--hero-copy-panel), var(--hero-copy-panel-soft)) !important;
+  box-shadow: 0 28px 95px rgba(0, 0, 0, 0.28);
+  text-shadow: 0 16px 62px rgba(0, 0, 0, 0.42);
+  backdrop-filter: blur(4px);
+}
+
+.home-hero.premium-home-hero .premium-hero-copy .eyebrow {
+  color: #f7d887;
+  text-shadow: 0 1px 14px rgba(0, 0, 0, 0.55);
+}
+
+.home-hero.premium-home-hero .premium-hero-copy h1 {
+  max-width: 15.8ch !important;
+  color: #fffaf1;
+  font-size: clamp(2.75rem, 4.15vw, 4.2rem) !important;
+  line-height: 0.93 !important;
+  letter-spacing: -0.048em !important;
+  text-wrap: balance;
+  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.56), 0 0 1px rgba(255, 250, 241, 0.32);
+}
+
+.home-hero.premium-home-hero .premium-hero-copy .hero-lede {
+  max-width: 31rem !important;
+  color: rgba(255, 250, 241, 0.94);
+  font-size: clamp(1rem, 0.95vw, 1.08rem) !important;
+  line-height: 1.48 !important;
+  text-shadow: 0 1px 18px rgba(0, 0, 0, 0.56);
+}
+
+.home-hero.premium-home-hero .premium-hero-copy > p:not(.eyebrow):not(.hero-lede) {
+  max-width: 30rem !important;
+  color: rgba(255, 250, 241, 0.84);
+  font-size: clamp(0.88rem, 0.82vw, 0.96rem) !important;
+  line-height: 1.46 !important;
+  text-shadow: 0 1px 16px rgba(0, 0, 0, 0.5);
+}
+
+.home-hero.premium-home-hero .hero-actions {
+  margin-top: clamp(0.85rem, 1.3vw, 1.15rem) !important;
+}
+
+.home-hero.premium-home-hero .hero-commercial-strip {
+  margin-top: clamp(0.85rem, 1.35vw, 1.12rem) !important;
+  border-color: rgba(255, 250, 241, 0.2);
+  background: rgba(255, 250, 241, 0.91) !important;
+  box-shadow: 0 22px 58px rgba(0, 0, 0, 0.22);
+  backdrop-filter: blur(12px);
+}
+
+.home-hero.premium-home-hero .hero-commercial-strip dt {
+  color: #a06f14 !important;
+}
+
+.home-hero.premium-home-hero .hero-commercial-strip dd {
+  color: #0a2119 !important;
+}
+
+.home-hero.premium-home-hero .premium-hero-stage {
+  max-width: 39.5rem !important;
+  justify-self: end;
+  border-color: rgba(255, 250, 241, 0.16);
+  background: rgba(3, 14, 11, 0.64);
+  box-shadow: 0 28px 100px rgba(0, 0, 0, 0.32);
+}
+
+.home-hero.premium-home-hero .adoption-canvas {
+  min-height: clamp(13.2rem, 18vw, 16.5rem) !important;
+}
+
+.home-hero.premium-home-hero .studio-canvas-shell {
+  gap: clamp(0.68rem, 1.1vw, 0.95rem);
+  padding: clamp(0.78rem, 1.25vw, 1rem);
+}
+
+.home-hero.premium-home-hero .studio-canvas-shell .studio-method-card {
+  background: rgba(255, 250, 241, 0.93);
+  color: #102e24;
+}
+
+.home-hero.premium-home-hero .studio-canvas-shell .studio-method-card strong {
+  font-size: clamp(1.28rem, 2.25vw, 1.82rem);
+  line-height: 0.98;
+}
+
+.home-hero.premium-home-hero .studio-canvas-shell .studio-method-card p {
+  color: rgba(16, 46, 36, 0.78);
+  font-size: clamp(0.84rem, 0.82vw, 0.95rem);
+  line-height: 1.42;
+}
+
+.home-hero.premium-home-hero .studio-canvas-shell .studio-controls button {
+  min-height: 3rem !important;
+  padding: 0.58rem 0.64rem;
+}
+
+.home-hero.premium-home-hero .hero-field-guide {
+  width: min(17rem, 46%);
+  background: rgba(255, 250, 241, 0.92);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+  opacity: 0.94;
+}
+
+.home-hero.premium-home-hero .hero-field-guide span {
+  color: #0a2119;
+  font-size: 0.64rem;
+}
+
+.premium-proof-strip {
+  background: #fffaf1 !important;
+  color: #0a2119 !important;
+  border-color: rgba(14, 61, 47, 0.22) !important;
+}
+
+.premium-proof-strip article {
+  background: rgba(255, 250, 241, 0.98) !important;
+  color: #0a2119 !important;
+}
+
+.premium-proof-strip article span {
+  color: #2e9b72 !important;
+}
+
+.premium-proof-strip article p,
+.hero-proof-strip.premium-proof-strip p {
+  color: rgba(10, 33, 25, 0.76) !important;
+  font-size: clamp(0.86rem, 0.82vw, 0.95rem) !important;
+  line-height: 1.48 !important;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .motion-ready .premium-home-hero .hero-atmosphere {
+    animation: heroImageBloom 1450ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  .motion-ready .home-hero.premium-home-hero .eyebrow,
+  .motion-ready .home-hero.premium-home-hero h1,
+  .motion-ready .home-hero.premium-home-hero .hero-lede,
+  .motion-ready .home-hero.premium-home-hero .hero-copy > p:not(.eyebrow):not(.hero-lede),
+  .motion-ready .home-hero.premium-home-hero .hero-actions {
+    animation: heroTextLift 620ms cubic-bezier(0.16, 1, 0.3, 1) both !important;
+    clip-path: none !important;
+    transform-origin: 50% 100%;
+  }
+
+  .motion-ready .home-hero.premium-home-hero .hero-commercial-strip,
+  .motion-ready .home-hero.premium-home-hero .premium-hero-stage {
+    animation: heroCurtainLift 760ms cubic-bezier(0.16, 1, 0.3, 1) both !important;
+    backface-visibility: hidden;
+    transform-origin: 50% 100%;
+  }
+
+  .motion-ready .home-hero.premium-home-hero h1 { animation-delay: 70ms !important; }
+  .motion-ready .home-hero.premium-home-hero .hero-lede { animation-delay: 135ms !important; }
+  .motion-ready .home-hero.premium-home-hero .hero-copy > p:not(.eyebrow):not(.hero-lede) { animation-delay: 190ms !important; }
+  .motion-ready .home-hero.premium-home-hero .hero-actions { animation-delay: 240ms !important; }
+  .motion-ready .home-hero.premium-home-hero .hero-commercial-strip { animation-delay: 290ms !important; }
+  .motion-ready .home-hero.premium-home-hero .premium-hero-stage { animation-delay: 160ms !important; }
+}
+
+@keyframes heroTextLift {
+  0% {
+    opacity: 1;
+    filter: blur(1.5px);
+    transform: translate3d(0, 0.55rem, 0) scale(0.996);
+  }
+  100% {
+    opacity: 1;
+    filter: blur(0);
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes heroCurtainLift {
+  0% {
+    opacity: 0;
+    clip-path: inset(0 0 100% 0 round 18px);
+    filter: blur(8px);
+    transform: translate3d(0, 1.25rem, 0) scale(0.985);
+  }
+  56% {
+    opacity: 1;
+    filter: blur(0.6px);
+  }
+  100% {
+    opacity: 1;
+    clip-path: inset(0 0 0 0 round 0);
+    filter: blur(0);
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes heroImageBloom {
+  0% {
+    opacity: 0.68;
+    filter: saturate(0.86) contrast(1.08) brightness(0.66);
+    transform: scale(1.035);
+  }
+
+  100% {
+    opacity: 1;
+    filter: none;
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 1120px) {
+  .home-hero.premium-home-hero::before {
+    background:
+      radial-gradient(circle at 24% 16%, rgba(240, 215, 140, 0.1), transparent 18rem),
+      linear-gradient(180deg, rgba(6, 19, 15, 0.94) 0%, rgba(6, 19, 15, 0.74) 42%, rgba(6, 19, 15, 0.42) 76%, #06130f 100%);
+  }
+
+  .home-hero.premium-home-hero .premium-hero-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .home-hero.premium-home-hero .premium-hero-copy {
+    width: min(100%, 44rem) !important;
+  }
+
+  .home-hero.premium-home-hero .premium-hero-stage {
+    max-width: 100% !important;
+    justify-self: stretch;
+  }
+
+  .home-hero.premium-home-hero .hero-atmosphere img {
+    object-position: 58% center !important;
+  }
+}
+
+@media (max-width: 880px) {
+  .home-hero.premium-home-hero {
+    min-height: auto;
+  }
+
+  .home-hero.premium-home-hero::before {
+    background: linear-gradient(180deg, rgba(4, 18, 14, 0.9) 0%, rgba(4, 18, 14, 0.72) 46%, rgba(4, 18, 14, 0.5) 100%);
+  }
+
+  .home-hero.premium-home-hero .hero-atmosphere img {
+    object-position: 66% center !important;
+    opacity: 0.48;
+    filter: saturate(0.95) contrast(1.03) brightness(0.72) !important;
+  }
+
+  .motion-ready .home-hero.premium-home-hero .eyebrow,
+  .motion-ready .home-hero.premium-home-hero h1,
+  .motion-ready .home-hero.premium-home-hero .hero-lede,
+  .motion-ready .home-hero.premium-home-hero .hero-copy > p:not(.eyebrow):not(.hero-lede),
+  .motion-ready .home-hero.premium-home-hero .hero-actions,
+  .motion-ready .home-hero.premium-home-hero .hero-commercial-strip,
+  .motion-ready .home-hero.premium-home-hero .premium-hero-stage {
+    animation: none !important;
+    clip-path: none !important;
+    filter: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+@media (max-width: 760px) {
+  .home-hero.premium-home-hero .hero-atmosphere img {
+    object-position: 63% center !important;
+    transform: scale(1.08) !important;
+  }
+
+  .home-hero.premium-home-hero .premium-hero-copy {
+    box-sizing: border-box !important;
+    width: 100% !important;
+    max-width: calc(100vw - 2.25rem) !important;
+    overflow: hidden;
+    padding: 0.95rem 1.35rem 0.95rem 0.95rem !important;
+    background: rgba(6, 19, 15, 0.2) !important;
+  }
+
+  .home-hero.premium-home-hero .premium-hero-copy .eyebrow {
+    width: min(100%, 18rem) !important;
+    max-width: min(100%, 18rem) !important;
+    font-size: 0.72rem !important;
+    line-height: 1.28 !important;
+    letter-spacing: 0.08em !important;
+  }
+
+  .home-hero.premium-home-hero .premium-hero-copy h1 {
+    width: min(100%, 20rem) !important;
+    max-width: min(100%, 20rem) !important;
+    font-size: clamp(2.1rem, 9.05vw, 2.82rem) !important;
+    line-height: 0.96 !important;
+    letter-spacing: -0.045em !important;
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+
+  .home-hero.premium-home-hero .premium-hero-copy .hero-lede,
+  .home-hero.premium-home-hero .premium-hero-copy > p:not(.eyebrow):not(.hero-lede),
+  .home-hero.premium-home-hero .hero-actions,
+  .home-hero.premium-home-hero .hero-commercial-strip {
+    width: min(100%, 20rem) !important;
+    max-width: min(100%, 20rem) !important;
+  }
+
+  .home-hero.premium-home-hero .premium-hero-copy .hero-lede,
+  .home-hero.premium-home-hero .premium-hero-copy > p:not(.eyebrow):not(.hero-lede) {
+    font-size: 0.9rem !important;
+    line-height: 1.48 !important;
+  }
+
+  .home-hero.premium-home-hero .hero-actions {
+    gap: 0.72rem !important;
+  }
+
+  .home-hero.premium-home-hero .hero-actions a {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 520px) {
+  .home-hero.premium-home-hero .hero-commercial-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .home-hero.premium-home-hero .hero-field-guide {
+    width: 100%;
+  }
+}
+
+/* Dark-mode readability QA pass: keep problem cards dark instead of inheriting white text on ivory cards. */
+:root[data-theme="dark"] .intro-section {
+  background:
+    linear-gradient(180deg, rgba(6, 19, 15, 0.96), rgba(12, 23, 18, 0.98) 58%, rgba(6, 19, 15, 0.96)),
+    radial-gradient(circle at 14% 12%, rgba(240, 215, 140, 0.13), transparent 24rem) !important;
+}
+
+:root[data-theme="dark"] .intro-section .intro-copy {
+  border-left-color: rgba(240, 215, 140, 0.28) !important;
+}
+
+:root[data-theme="dark"] .intro-section .intro-copy > p {
+  color: rgba(255, 250, 241, 0.9) !important;
+}
+
+:root[data-theme="dark"] .intro-section .problem-card-grid article {
+  border-color: rgba(240, 215, 140, 0.24) !important;
+  border-left-color: var(--brand-gold-on-dark) !important;
+  background:
+    radial-gradient(circle at 92% 14%, rgba(240, 215, 140, 0.12), transparent 12rem),
+    linear-gradient(135deg, rgba(255, 250, 241, 0.075), rgba(255, 250, 241, 0.035)),
+    #102e24 !important;
+  color: var(--brand-ivory-2) !important;
+  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.24) !important;
+}
+
+:root[data-theme="dark"] .intro-section .problem-card-grid span {
+  border-bottom-color: rgba(240, 215, 140, 0.62) !important;
+  color: var(--brand-gold-on-dark) !important;
+}
+
+:root[data-theme="dark"] .intro-section .problem-card-grid h3 {
+  color: var(--brand-ivory-2) !important;
+}
+
+:root[data-theme="dark"] .intro-section .problem-card-grid p {
+  color: rgba(255, 250, 241, 0.88) !important;
+}
+
+.generated-asset-section {
+  padding-block: clamp(2.4rem, 5vw, 4.8rem);
+}
+
+.generated-asset-figure {
+  position: relative;
+  min-height: 18rem;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--brand-evergreen) 14%, var(--line-soft));
+  border-radius: calc(var(--brand-radius) + 10px);
+  aspect-ratio: 16 / 9;
+  background:
+    linear-gradient(135deg, rgba(255, 253, 248, 0.88), rgba(239, 230, 206, 0.42)),
+    var(--surface-page-raised);
+  box-shadow: 0 28px 90px rgba(14, 61, 47, 0.12);
+  isolation: isolate;
+}
+
+.generated-asset-figure-panorama {
+  aspect-ratio: 21 / 9;
+}
+
+.generated-asset-figure img {
+  object-fit: cover;
+  object-position: center;
+  filter: var(--artwork-filter);
+  transform: scale(1.006);
+}
+
+.generated-asset-figure::before {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    radial-gradient(circle at 12% 14%, rgba(255, 253, 248, 0.24), transparent 16rem),
+    linear-gradient(180deg, transparent 46%, rgba(14, 61, 47, 0.18));
+  content: "";
+  pointer-events: none;
+}
+
+.generated-asset-figure figcaption {
+  position: absolute;
+  right: 1rem;
+  bottom: 1rem;
+  left: 1rem;
+  z-index: 2;
+  width: fit-content;
+  max-width: min(34rem, calc(100% - 2rem));
+  border: 1px solid rgba(255, 253, 248, 0.44);
+  border-radius: 999px;
+  background: rgba(14, 61, 47, 0.78);
+  color: var(--brand-ivory-2);
+  font-size: 0.78rem;
+  font-weight: 850;
+  letter-spacing: 0.02em;
+  line-height: 1.35;
+  padding: 0.62rem 0.9rem;
+  backdrop-filter: blur(14px);
+}
+
+.offer-artefact-layout,
+.pathfinder-explainer,
+.premium-company-story {
+  align-items: start;
+}
+
+.offer-artefact-image,
+.pathfinder-map-image,
+.company-teaching-image,
+.contact-brief-image {
+  min-height: 16rem;
+  margin: 0;
+}
+
+.contact-brief-image {
+  min-height: 12rem;
+  border-radius: 22px;
+}
+
+@media (max-width: 900px) {
+  .generated-asset-figure,
+  .generated-asset-figure-panorama {
+    aspect-ratio: 4 / 3;
+    min-height: 16rem;
+  }
+
+  .generated-asset-figure figcaption {
+    border-radius: 18px;
+    font-size: 0.74rem;
+  }
+}
+
+
+/* Final QA polish pass: contact enquiry panel balance. */
+.contact-page .contact-experience,
+.contact-page .contact-next {
+  align-items: start !important;
+  background: transparent !important;
+}
+
+.contact-page .contact-experience > *,
+.contact-page .contact-next > * {
+  border: 1px solid var(--vd-line-strong) !important;
+}
+
+.contact-page .contact-form {
+  align-self: start !important;
+}
+
+@media (min-width: 901px) {
+  .contact-page .contact-aside {
+    gap: 0.85rem !important;
+  }
+
+  .contact-page .contact-aside h2 {
+    font-size: clamp(2rem, 3.45vw, 3.65rem) !important;
+    line-height: 0.98 !important;
+  }
+
+  .contact-page .contact-aside > p:not(.section-kicker) {
+    font-size: clamp(1rem, 1.24vw, 1.08rem) !important;
+    line-height: 1.55 !important;
+  }
+
+  .contact-page .contact-brief-image {
+    min-height: 10.5rem !important;
+    aspect-ratio: 16 / 7 !important;
+  }
+
+  .contact-page .contact-aside ul {
+    display: grid !important;
+    gap: 0 !important;
+  }
+
+  .contact-page .contact-aside li {
+    padding-block: 0.72rem !important;
+    font-size: clamp(0.98rem, 1.08vw, 1.04rem) !important;
+    line-height: 1.35 !important;
+  }
+}
+
+/* Final hero balance QA pass: keep the flat editorial system, but stop hero panels from feeling squeezed or half-visible. */
+.inner-page .page-hero {
+  padding-block: clamp(3.45rem, 6.2vw, 5.35rem) clamp(2.15rem, 4vw, 3.4rem) !important;
+}
+
+.inner-page .page-hero-inner {
+  align-items: stretch !important;
+  grid-template-columns: minmax(20rem, 0.78fr) minmax(18rem, 0.46fr) minmax(20rem, 0.5fr) !important;
+}
+
+.inner-page .page-hero-heading,
+.inner-page .page-hero-copy {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+}
+
+.inner-page .page-hero-copy {
+  gap: clamp(0.82rem, 1.55vw, 1.08rem) !important;
+}
+
+.inner-page .page-hero h1,
+.offer-detail-page .page-hero h1 {
+  font-size: clamp(3.05rem, 5.25vw, 5.35rem) !important;
+  max-width: 12.8ch !important;
+}
+
+.inner-page .page-hero-copy p {
+  font-size: clamp(0.98rem, 1.04vw, 1.08rem) !important;
+  line-height: 1.5 !important;
+}
+
+.inner-page .page-hero-visual {
+  min-height: clamp(16.5rem, 28vw, 24rem) !important;
+}
+
+.offers-journey-page .offers-hero {
+  padding-block: clamp(3.45rem, 6.2vw, 5.2rem) clamp(2.15rem, 4vw, 3.35rem) !important;
+}
+
+.offers-journey-page .offers-hero-grid {
+  align-items: stretch !important;
+  grid-template-columns: minmax(22rem, 0.78fr) minmax(17rem, 0.42fr) minmax(20rem, 0.52fr) !important;
+}
+
+.offers-journey-page .offers-hero-copy {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+}
+
+.offers-journey-page .offers-hero-copy h1 {
+  max-width: 12.4ch !important;
+  font-size: clamp(3.05rem, 5.25vw, 5.35rem) !important;
+}
+
+.offers-journey-page .offers-hero-copy > p:not(.eyebrow) {
+  font-size: clamp(0.98rem, 1.04vw, 1.08rem) !important;
+  line-height: 1.5 !important;
+}
+
+.offers-journey-page .offers-hero-prompts {
+  align-content: stretch !important;
+}
+
+.offers-journey-page .offers-hero-prompts a {
+  display: grid !important;
+  align-content: start !important;
+  min-height: 0 !important;
+}
+
+.offers-journey-page .offers-hero-board {
+  min-height: clamp(17rem, 30vw, 25rem) !important;
+}
+
+@media (max-width: 1180px) {
+  .inner-page .page-hero-inner,
+  .offers-journey-page .offers-hero-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .inner-page .page-hero-heading,
+  .inner-page .page-hero-copy,
+  .offers-journey-page .offers-hero-copy {
+    justify-content: start !important;
+  }
+
+  .offers-journey-page .offers-hero-copy,
+  .offers-journey-page .offers-hero-board,
+  .offers-journey-page .offers-hero-prompts {
+    grid-column: 1 / -1 !important;
+    width: auto !important;
+    max-width: none !important;
+  }
+
+  .offers-journey-page .offers-hero-copy {
+    order: 1 !important;
+  }
+
+  .offers-journey-page .offers-hero-board {
+    order: 2 !important;
+    min-height: clamp(14rem, 34vw, 22rem) !important;
+  }
+
+  .offers-journey-page .offers-hero-prompts {
+    order: 3 !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 760px) {
+  .inner-page .page-hero,
+  .offers-journey-page .offers-hero {
+    padding-block: 1.1rem 1.45rem !important;
+  }
+
+  .inner-page .page-hero-inner,
+  .offers-journey-page .offers-hero-grid {
+    width: min(100% - 1rem, var(--shell)) !important;
+  }
+
+  .inner-page .page-hero h1,
+  .offer-detail-page .page-hero h1,
+  .offers-journey-page .offers-hero-copy h1 {
+    font-size: clamp(2.24rem, 10.55vw, 3.12rem) !important;
+    line-height: 0.98 !important;
+    letter-spacing: -0.038em !important;
+  }
+
+  .inner-page .page-hero-copy p,
+  .offers-journey-page .offers-hero-copy > p:not(.eyebrow) {
+    font-size: 0.94rem !important;
+    line-height: 1.48 !important;
+  }
+
+  .inner-page .page-hero-heading,
+  .inner-page .page-hero-copy,
+  .inner-page .page-hero-visual,
+  .offers-journey-page .offers-hero-copy,
+  .offers-journey-page .offers-hero-prompts,
+  .offers-journey-page .offers-hero-board {
+    padding: clamp(0.9rem, 4.2vw, 1.22rem) !important;
+  }
+
+  .inner-page .page-hero-visual {
+    min-height: clamp(9.5rem, 34vw, 12.2rem) !important;
+  }
+
+  .offers-journey-page .offers-hero-board {
+    order: 2 !important;
+    min-height: clamp(9.5rem, 34vw, 12.4rem) !important;
+  }
+
+  .offers-journey-page .offers-hero-prompts {
+    order: 3 !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 1px !important;
+  }
+
+  .offers-journey-page .offers-hero-prompts a {
+    padding: 0.72rem !important;
+    gap: 0.22rem !important;
+  }
+
+  .offers-journey-page .offers-hero-prompts strong {
+    font-size: 0.9rem !important;
+    line-height: 1.12 !important;
+  }
+
+  .offers-journey-page .offers-hero-prompts em {
+    font-size: 0.76rem !important;
+    line-height: 1.18 !important;
+  }
+
+  .offers-journey-page .offers-hero-prompts p {
+    display: none !important;
+  }
+}
+
+@media (max-width: 430px) {
+  .offers-journey-page .offers-hero-prompts {
+    grid-template-columns: 1fr !important;
+  }
+}

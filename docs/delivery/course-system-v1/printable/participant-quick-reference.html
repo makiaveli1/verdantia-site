@@ -1,0 +1,184 @@
+<!doctype html><html><head><meta charset="utf-8"><title>participant-quick-reference.md</title><style>
+@page{size:A4;margin:16mm}body{font-family:Arial,Helvetica,sans-serif;color:#1b2420;line-height:1.45;background:#fffaf0}main{max-width:760px;margin:0 auto}h1,h2,h3{font-family:Georgia,serif;color:#173b32}h1{font-size:30px;border-bottom:3px solid #b68a3c;padding-bottom:8px}h2{font-size:22px;margin-top:28px}h3{font-size:17px;margin-top:20px}p,li{font-size:12.4px}li{margin:4px 0}ul,ol{padding-left:22px}code,pre{background:#f7f2e8;border:1px solid #d6c29a;border-radius:6px;padding:1px 4px}.stamp{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#65756d;margin-bottom:18px}.note{background:#f7f2e8;border-left:5px solid #b68a3c;padding:10px 12px;margin:16px 0}
+</style></head><body><main><div class="stamp">Verdantia · Practical AI at Work · Generated printable</div><h1>Participant quick reference — Practical AI at Work</h1>
+<p>[PARTICIPANT HANDOUT]</p>
+<p>Use this page when you are deciding whether to use AI for a task, writing a prompt, or checking an output before using it.</p>
+<h2>1. Start with the work, not the tool</h2>
+<p>Before asking “which AI tool should I use?”, ask:</p>
+<p>```text</p>
+<p>What work am I improving?</p>
+<p>What data is involved?</p>
+<p>What could go wrong if the output is poor?</p>
+<p>Who reviews the result before it is used?</p>
+<p>```</p>
+<p>Use the Verdantia adoption spine:</p>
+<p>```text</p>
+<p>Work → Tool → Data → Prompt → Review → Next action</p>
+<p>```</p>
+<p>If one step is unclear, pause before moving on.</p>
+<h2>2. Good first uses for AI</h2>
+<p>AI is often useful for:</p>
+<ul>
+<li>drafting a first version of text;</li>
+<li>rewriting unclear text in plain English;</li>
+<li>summarising non-sensitive notes or documents;</li>
+<li>brainstorming options;</li>
+<li>creating checklists or process steps;</li>
+<li>comparing approaches;</li>
+<li>preparing meeting agendas;</li>
+<li>spotting assumptions or questions to verify.</li>
+</ul>
+<p>AI is not a safe shortcut for high-stakes decisions, confidential data handling, legal/medical/financial judgement, HR decisions, safeguarding, compliance decisions, or anything that materially affects a person’s rights, access, or wellbeing.</p>
+<h2>3. Data boundary: what not to paste into unapproved tools</h2>
+<p>Do not put the following into public or unapproved AI tools:</p>
+<ul>
+<li>client or customer data;</li>
+<li>employee, HR, or personal data;</li>
+<li>financial records;</li>
+<li>legal, medical, safeguarding, or welfare material;</li>
+<li>passwords, API keys, tokens, or credentials;</li>
+<li>confidential documents, contracts, pricing, procurement, or strategy;</li>
+<li>unpublished intellectual property;</li>
+<li>anything your organisation has not approved for that tool.</li>
+</ul>
+<p>Safer practice:</p>
+<ul>
+<li>use synthetic examples;</li>
+<li>anonymise real examples properly;</li>
+<li>use approved public information;</li>
+<li>use organisation-approved AI tools for internal data;</li>
+<li>ask the policy owner if unsure.</li>
+</ul>
+<p>Quick test:</p>
+<p>&gt; If you would not comfortably put it into an external website, do not put it into an unapproved AI tool.</p>
+<h2>4. The workplace prompt frame</h2>
+<p>A useful prompt usually includes:</p>
+<ol>
+<li>**Role** — what perspective should the AI take?</li>
+<li>**Task** — what exactly should it do?</li>
+<li>**Context** — what background does it need?</li>
+<li>**Constraints** — what must it avoid or respect?</li>
+<li>**Output format** — what should the answer look like?</li>
+<li>**Review criteria** — what should be checked before use?</li>
+</ol>
+<h3>Reusable prompt template</h3>
+<p>```txt</p>
+<p>Act as [role or perspective].</p>
+<p>Task: [specific task].</p>
+<p>Context: [audience, situation, goal, relevant background].</p>
+<p>Constraints:</p>
+<ul>
+<li>Do not include confidential, personal, client, financial, legal, or sensitive information.</li>
+<li>Use only the information provided. If something is missing, say what is missing.</li>
+<li>Keep the tone [tone] and suitable for [audience].</li>
+</ul>
+<p>Output format:</p>
+<ul>
+<li>[bullets / table / email / checklist / decision brief / agenda / other]</li>
+</ul>
+<p>Before finalising, flag:</p>
+<ul>
+<li>assumptions</li>
+<li>risks</li>
+<li>facts or sources to verify</li>
+<li>anything a human owner should decide</li>
+</ul>
+<p>```</p>
+<h2>5. Weak prompt → stronger prompt</h2>
+<p>Weak:</p>
+<p>```txt</p>
+<p>Write an email about the new process.</p>
+<p>```</p>
+<p>Stronger:</p>
+<p>```txt</p>
+<p>Act as an operations manager writing to a mixed internal team.</p>
+<p>Task: draft a clear email explaining a new expense approval process.</p>
+<p>Context: the current problem is inconsistent submissions and missing receipts. The goal is to reduce back-and-forth and make the process easier to follow.</p>
+<p>Constraints:</p>
+<ul>
+<li>Keep it calm and practical.</li>
+<li>Do not blame staff.</li>
+<li>Use plain English.</li>
+<li>Include a short bullet list of what changes from Monday.</li>
+</ul>
+<p>Output format:</p>
+<ul>
+<li>subject line</li>
+<li>email body under 250 words</li>
+<li>3-item checklist employees can follow</li>
+</ul>
+<p>Before finalising, flag anything that should be confirmed with Finance.</p>
+<p>```</p>
+<h2>6. Ask for options when judgement matters</h2>
+<p>Instead of asking AI for one answer, ask it to show alternatives:</p>
+<p>```txt</p>
+<p>Give me three possible approaches to [task/problem].</p>
+<p>For each one, include:</p>
+<ul>
+<li>when it is useful</li>
+<li>risks</li>
+<li>effort level</li>
+<li>what to verify before choosing it</li>
+</ul>
+<p>Then recommend the safest first step.</p>
+<p>```</p>
+<p>This keeps AI in the role of support, not final decision-maker.</p>
+<h2>7. Review before using AI output</h2>
+<p>Before using, sharing, or acting on AI output, check:</p>
+<p>| Check | Ask |</p>
+<p>|---|---|</p>
+<p>| Accuracy | Are names, dates, facts, numbers, links, and claims correct? |</p>
+<p>| Context | Did I give enough background? Does it fit our actual situation? |</p>
+<p>| Assumptions | What did it assume or invent? |</p>
+<p>| Sources | Does this need a current source, internal document, or expert check? |</p>
+<p>| Privacy | Does it include sensitive, private, or confidential information? |</p>
+<p>| Tone | Is it right for the audience and relationship? |</p>
+<p>| Bias/fairness | Could it create unfair, exclusionary, or harmful treatment? |</p>
+<p>| Ownership | Who is responsible for the final decision or message? |</p>
+<p>Use this decision:</p>
+<ul>
+<li>Safe to use after light edit.</li>
+<li>Needs fact check.</li>
+<li>Needs manager or specialist review.</li>
+<li>Needs policy/data approval.</li>
+<li>Do not use.</li>
+</ul>
+<h2>8. Tool fit by task</h2>
+<p>| Task | Better tool type | Human review needed |</p>
+<p>|---|---|---|</p>
+<p>| Draft a non-sensitive internal update | Approved general AI assistant or Copilot | Tone, facts, policy |</p>
+<p>| Summarise meeting notes | Approved internal/Copilot-style tool | Decisions, owners, missing context |</p>
+<p>| Research an external topic | Search/source-aware tool plus manual checking | Source quality, currency, claims |</p>
+<p>| Rewrite a process note | Approved assistant | Accuracy, audience fit |</p>
+<p>| Analyse sensitive internal data | Approved internal tool only | Data rules, accountable owner |</p>
+<p>| Make a high-stakes people, legal, financial, medical, or compliance decision | Do not rely on AI as decision-maker | Specialist/human decision process |</p>
+<h2>9. Turn a task into a workflow habit</h2>
+<p>A useful AI workflow is specific:</p>
+<p>```text</p>
+<p>Use AI at this step,</p>
+<p>with this data boundary,</p>
+<p>using this prompt pattern,</p>
+<p>with this review point,</p>
+<p>owned by this person/team.</p>
+<p>```</p>
+<p>Example:</p>
+<p>&gt; Use AI to turn approved meeting notes into a draft action tracker, with no personal or confidential details added, reviewed by the meeting owner before sharing.</p>
+<h2>10. Your 7-day safe test</h2>
+<p>Choose one small, low-risk thing to test.</p>
+<p>```txt</p>
+<p>One safe task I will test:</p>
+<p>Data I will not use:</p>
+<p>How I will review the output before using it:</p>
+<p>Who owns the final decision or message:</p>
+<p>```</p>
+<p>A good first experiment is:</p>
+<ul>
+<li>low data sensitivity;</li>
+<li>useful but not high-stakes;</li>
+<li>easy to review;</li>
+<li>owned by a named person or team;</li>
+<li>easy to stop or change;</li>
+<li>clear about what success looks like.</li>
+</ul>
+<h2>11. One sentence to remember</h2>
+<p>&gt; AI can help with drafts, structure, and options — but people remain responsible for context, data boundaries, judgement, and final use.</p></main></body></html>

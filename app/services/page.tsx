@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ButtonLink } from "@/components/ButtonLink";
+import { EditorialImage } from "@/components/EditorialImage";
 import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
 import { offers } from "@/lib/site";
@@ -57,6 +58,18 @@ export default function ServicesPage() {
           Verdantia services are intentionally packaged as clear offers: short alignment briefings, hands-on workshops, adoption support, and creative AI video concept work. Use this page as the simple services doorway; use the offers page when you need the detail.
         </p>
       </PageHero>
+
+      <section className="section generated-asset-section services-asset-section" aria-labelledby="services-image-heading">
+        <figure className="shell generated-asset-figure">
+          <EditorialImage
+            assetKey="servicesWorkingTable"
+            fill
+            priority
+            sizes="(max-width: 900px) 92vw, 84vw"
+          />
+          <figcaption id="services-image-heading">Four service lanes: briefing, workshop, adoption support, and creative storyboard work.</figcaption>
+        </figure>
+      </section>
 
       <section className="section capability-index-section services-offers-section" aria-labelledby="services-offers-heading">
         <div className="shell section-heading">
