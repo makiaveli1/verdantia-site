@@ -76,6 +76,31 @@ const checklistItems = [
   "Which tasks are poor fits for AI because the stakes, data, or judgement risk is too high?",
 ] as const;
 
+const triageColumns = [
+  {
+    title: "Value",
+    copy: "Will better AI use save time, improve quality, reduce repeated effort, or help people make a clearer decision?",
+  },
+  {
+    title: "Risk",
+    copy: "Does the task involve sensitive data, external claims, legal or HR judgement, regulated work, or reputational exposure?",
+  },
+  {
+    title: "Review",
+    copy: "Who checks the output, what evidence is needed, and what must stay human-owned before anything is shared?",
+  },
+  {
+    title: "Next action",
+    copy: "Pause, practise, create guidance, map the workflow, or consider automation only after the task is clear.",
+  },
+] as const;
+
+const promptExample = {
+  weak: "Summarise these meeting notes and write actions.",
+  stronger:
+    "Summarise these meeting notes for a project lead. Separate decisions, open questions, risks, and actions. Keep each action under 18 words, assign an owner only if named, flag missing owners, and do not invent deadlines.",
+} as const;
+
 export default function ResourcesPage() {
   return (
     <main id="main" className="inner-page resources-page">
@@ -183,6 +208,49 @@ export default function ResourcesPage() {
               <li key={item}>{item}</li>
             ))}
           </ul>
+        </div>
+      </section>
+
+      <section className="section triage-preview-section scroll-rise" aria-labelledby="triage-preview-heading">
+        <div className="shell triage-preview-panel">
+          <div className="triage-preview-copy">
+            <p className="section-kicker">Use-case triage</p>
+            <h2 id="triage-preview-heading">Before a team automates, the task needs a sharper test.</h2>
+            <p>
+              The triage worksheet helps a team compare candidate AI use cases without pretending every repeated task deserves a build.
+            </p>
+          </div>
+          <div className="triage-preview-grid" role="list" aria-label="AI use-case triage worksheet preview">
+            {triageColumns.map((column, index) => (
+              <article key={column.title} role="listitem">
+                <span>{String(index + 1).padStart(2, "0")}</span>
+                <h3>{column.title}</h3>
+                <p>{column.copy}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section prompt-preview-section scroll-rise" aria-labelledby="prompt-preview-heading">
+        <div className="shell prompt-preview-panel">
+          <div>
+            <p className="section-kicker">Prompt improvement</p>
+            <h2 id="prompt-preview-heading">The point is not longer prompts. It is clearer work instructions.</h2>
+            <p>
+              Workshop examples show how to add audience, constraints, quality criteria, and review rules so people can reuse the pattern.
+            </p>
+          </div>
+          <div className="prompt-before-after" aria-label="Weak prompt and stronger prompt example">
+            <article>
+              <span>Weak prompt</span>
+              <p>{promptExample.weak}</p>
+            </article>
+            <article>
+              <span>Stronger prompt</span>
+              <p>{promptExample.stronger}</p>
+            </article>
+          </div>
         </div>
       </section>
 

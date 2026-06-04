@@ -125,6 +125,37 @@ export default async function OfferDetailPage({ params }: { params: Promise<{ sl
         </div>
       </section>
 
+      <section className="section fit-section offer-fast-fit-section scroll-rise" aria-labelledby="offer-fit-heading">
+        <div className="shell fit-grid offer-fast-fit-grid">
+          <article className="fit-card fit-card-positive">
+            <p className="section-kicker">Good fit if</p>
+            <h2 id="offer-fit-heading">This matches the decision you need to make now.</h2>
+            <ul>
+              {offer.detail.fit.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </article>
+          <article className="fit-card">
+            <p className="section-kicker">Not a fit if</p>
+            <h2>Another route would be cleaner.</h2>
+            <ul>
+              {offer.detail.notFit.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </article>
+          <article className="fit-card fit-card-next-step">
+            <p className="section-kicker">Best next step</p>
+            <h2>Send the context, then keep the route proportionate.</h2>
+            <p>{offer.nextStep}</p>
+            <ButtonLink href={offer.contactHref} variant="secondary">
+              {offer.ctaLabel.replace("View", "Request")}
+            </ButtonLink>
+          </article>
+        </div>
+      </section>
+
       <section className="section workshop-flow-section scroll-rise" aria-labelledby="offer-flow-heading">
         <div className="shell section-heading section-heading-centered">
           <p className="section-kicker">What happens</p>
@@ -205,29 +236,6 @@ export default async function OfferDetailPage({ params }: { params: Promise<{ sl
               <p>{item.copy}</p>
             </article>
           ))}
-        </div>
-      </section>
-
-      <section className="section fit-section scroll-rise" aria-labelledby="offer-fit-heading">
-        <div className="shell fit-grid">
-          <article className="fit-card fit-card-positive">
-            <p className="section-kicker">Good fit if</p>
-            <h2 id="offer-fit-heading">This matches the decision you need to make now.</h2>
-            <ul>
-              {offer.detail.fit.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
-          </article>
-          <article className="fit-card">
-            <p className="section-kicker">Not the right fit if</p>
-            <h2>Another route would be cleaner.</h2>
-            <ul>
-              {offer.detail.notFit.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
-          </article>
         </div>
       </section>
 

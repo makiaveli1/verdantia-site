@@ -102,6 +102,33 @@ const deliverables = [
   },
 ] as const;
 
+const homeArtifactPreviews = [
+  {
+    label: "Checklist preview",
+    title: "Responsible-use decision aid",
+    sample: "Do not paste customer, HR, finance, legal, or confidential source material into public AI tools unless the team has an approved route.",
+    footer: "Covers safe data, review ownership, source checks, and when not to use AI.",
+  },
+  {
+    label: "Prompt practice",
+    title: "Weak prompt → better prompt",
+    sample: "Instead of “summarise this”, define audience, source limits, desired format, checking criteria, and what the output must not invent.",
+    footer: "Used in workshop exercises so prompts become reusable work patterns.",
+  },
+  {
+    label: "Workflow map",
+    title: "Task, AI role, human review",
+    sample: "Map the task, input data, AI assistant role, human review point, risk level, owner, and the next action before automation is discussed.",
+    footer: "Useful after training when a promising use case needs structure.",
+  },
+  {
+    label: "Readiness snapshot",
+    title: "Where the team is now",
+    sample: "Capture current tools, repeated tasks, confidence gaps, risky habits, quick wins, and the lightest useful next step.",
+    footer: "Helps leaders avoid buying a bigger programme than they need.",
+  },
+] as const;
+
 const supportPath = [
   { title: "Brief", copy: "Create shared language and choose the lightest useful starting point." },
   { title: "Train", copy: "Practise with everyday AI tools against real tasks and responsible-use boundaries." },
@@ -202,6 +229,31 @@ export default function Home() {
           </article>
         ))}
       </div>
+
+      <section className="section home-artifact-section scroll-rise" aria-labelledby="home-artifacts-heading">
+        <div className="shell home-artifact-layout">
+          <div className="home-artifact-copy">
+            <p className="section-kicker">Sample artefacts</p>
+            <h2 id="home-artifacts-heading">See the kind of material the work leaves behind.</h2>
+            <p>
+              Verdantia sessions are designed around reusable working material, not one-off inspiration. These examples are representative previews, shaped to each client during delivery.
+            </p>
+            <ButtonLink href="/resources" variant="secondary">
+              Preview the resource library
+            </ButtonLink>
+          </div>
+          <div className="home-artifact-preview-grid" role="list" aria-label="Sample Verdantia workshop artefacts">
+            {homeArtifactPreviews.map((item, index) => (
+              <article key={item.title} role="listitem" style={{ "--artifact-preview-index": index } as CSSProperties}>
+                <span>{item.label}</span>
+                <h3>{item.title}</h3>
+                <p>{item.sample}</p>
+                <small>{item.footer}</small>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
 
       <section id="problem-section" className="section intro-section scroll-rise" aria-labelledby="intro-heading">
         <div className="shell intro-grid">
