@@ -16070,3 +16070,251 @@ body:has(.home-page) {
     justify-content: space-between;
   }
 }
+
+/* Layout/readability QA pass: route matrix + learning/resources/company/contact sections. */
+@media (min-width: 1181px) {
+  .offers-journey-page .team-offer-route-row {
+    grid-template-columns: minmax(8.6rem, 0.26fr) minmax(19rem, 1fr) minmax(8.8rem, 0.27fr) minmax(11.5rem, 0.36fr) !important;
+  }
+
+  .offers-journey-page .team-offer-route-stage strong {
+    max-width: 7.4rem !important;
+    font-size: clamp(1.32rem, 1.95vw, 1.9rem) !important;
+    line-height: 1 !important;
+    letter-spacing: -0.035em !important;
+  }
+
+  .offers-journey-page .team-offer-route-stage em {
+    font-size: 0.68rem !important;
+    letter-spacing: 0.09em !important;
+  }
+
+  .offers-journey-page .team-offer-route-main h3 {
+    font-size: clamp(1.65rem, 2.15vw, 2.22rem) !important;
+    line-height: 1.01 !important;
+    letter-spacing: -0.038em !important;
+    word-spacing: normal !important;
+  }
+
+  .offers-journey-page .team-offer-route-main p,
+  .offers-journey-page .team-offer-route-outcome p {
+    font-size: 0.94rem !important;
+    line-height: 1.48 !important;
+  }
+
+  .offers-journey-page .team-offer-route-meta div {
+    padding: 0.7rem !important;
+  }
+}
+
+@media (min-width: 901px) {
+  .learner-situations-panel {
+    grid-template-columns: minmax(18rem, 0.32fr) minmax(0, 1fr) !important;
+    gap: clamp(1.2rem, 3vw, 2.6rem) !important;
+    align-items: center !important;
+  }
+
+  .learner-situations-panel h2 {
+    max-width: 13.5ch !important;
+    font-size: clamp(3.1rem, 5vw, 5.15rem) !important;
+    line-height: 0.97 !important;
+  }
+
+  .learner-situation-grid {
+    align-items: start !important;
+    gap: clamp(0.8rem, 1.4vw, 1.05rem) !important;
+  }
+
+  .learner-situation-grid h3 {
+    max-width: none !important;
+    font-size: clamp(1.48rem, 1.9vw, 1.9rem) !important;
+    line-height: 1.05 !important;
+    letter-spacing: -0.032em !important;
+  }
+
+  .learner-situation-grid p {
+    font-size: clamp(0.96rem, 1vw, 1.02rem) !important;
+    line-height: 1.5 !important;
+  }
+
+  .one-pager-panel,
+  .checklist-preview-panel,
+  .triage-preview-panel,
+  .prompt-preview-panel {
+    grid-template-columns: minmax(20rem, 0.34fr) minmax(0, 1fr) !important;
+    gap: clamp(1.2rem, 3vw, 2.7rem) !important;
+    align-items: start !important;
+  }
+
+  .one-pager-head h2,
+  .checklist-preview-panel h2,
+  .triage-preview-copy h2,
+  .prompt-preview-panel h2 {
+    width: 100% !important;
+    max-width: 100% !important;
+    font-size: clamp(2.45rem, 3.6vw, 3.75rem) !important;
+    line-height: 1.02 !important;
+    overflow-wrap: normal !important;
+    hyphens: manual !important;
+    text-wrap: balance !important;
+  }
+
+  .one-pager-grid {
+    grid-template-columns: repeat(3, minmax(12.5rem, 1fr)) !important;
+  }
+
+  .triage-preview-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .resources-grid,
+  .one-pager-grid,
+  .triage-preview-grid,
+  .prompt-before-after {
+    gap: clamp(0.85rem, 1.3vw, 1.1rem) !important;
+  }
+
+  .resource-card,
+  .one-pager-grid article,
+  .triage-preview-grid article,
+  .prompt-before-after article {
+    padding: clamp(1rem, 1.55vw, 1.25rem) !important;
+  }
+
+  .resource-card h3,
+  .one-pager-grid h3,
+  .triage-preview-grid h3 {
+    max-width: none !important;
+    font-size: clamp(1.28rem, 1.75vw, 1.8rem) !important;
+    line-height: 1.06 !important;
+  }
+
+  .resource-card p,
+  .resource-card small,
+  .one-pager-grid p,
+  .triage-preview-grid p,
+  .prompt-before-after p,
+  .checklist-preview-list li {
+    font-size: clamp(0.96rem, 0.98vw, 1.02rem) !important;
+    line-height: 1.5 !important;
+  }
+
+  .company-page-premium .company-split-panel {
+    grid-template-columns: minmax(24rem, 0.42fr) minmax(0, 1fr) !important;
+    gap: clamp(0.9rem, 2vw, 1.35rem) !important;
+    align-items: stretch !important;
+    background: transparent !important;
+  }
+
+  .company-page-premium .company-split-panel > div:first-child,
+  .company-page-premium .company-split-diagram {
+    border: 1px solid var(--vd-line-strong) !important;
+    background: var(--vd-panel-light) !important;
+  }
+
+  .company-page-premium .company-split-panel h2 {
+    max-width: 17ch !important;
+    font-size: clamp(2.75rem, 3.65vw, 4.05rem) !important;
+    line-height: 1 !important;
+  }
+
+  .company-page-premium .company-split-diagram {
+    align-self: stretch !important;
+    gap: clamp(0.75rem, 1.3vw, 1rem) !important;
+    background: transparent !important;
+  }
+
+  .company-page-premium .company-split-diagram article {
+    min-height: clamp(13rem, 18vw, 16.5rem) !important;
+    justify-content: center !important;
+    gap: clamp(1rem, 1.8vw, 1.5rem) !important;
+    border: 1px solid var(--vd-line) !important;
+  }
+
+  .company-page-premium .company-split-diagram h3 {
+    max-width: 12.5ch !important;
+    font-size: clamp(1.55rem, 2.05vw, 2.18rem) !important;
+    line-height: 1.02 !important;
+  }
+
+  .company-page-premium .company-split-diagram p {
+    font-size: clamp(0.96rem, 1vw, 1.02rem) !important;
+    line-height: 1.5 !important;
+  }
+
+  .contact-page .contact-next {
+    grid-template-columns: minmax(24rem, 0.42fr) minmax(0, 1fr) !important;
+    gap: clamp(0.9rem, 2vw, 1.35rem) !important;
+    align-items: stretch !important;
+    background: transparent !important;
+  }
+
+  .contact-page .contact-next > div:first-child,
+  .contact-page .next-step-list {
+    border: 1px solid var(--vd-line-strong) !important;
+    background: var(--vd-panel-light) !important;
+  }
+
+  .contact-page .contact-next > div:first-child h2 {
+    max-width: 17ch !important;
+    font-size: clamp(2.75rem, 3.65vw, 4.05rem) !important;
+    line-height: 1 !important;
+  }
+
+  .contact-page .next-step-list {
+    gap: clamp(0.75rem, 1.3vw, 1rem) !important;
+    align-items: stretch !important;
+    background: transparent !important;
+  }
+
+  .contact-page .next-step-list article {
+    min-height: 0 !important;
+    border: 1px solid var(--vd-line) !important;
+    padding: clamp(1rem, 1.7vw, 1.3rem) !important;
+  }
+
+  .contact-page .next-step-list h3 {
+    max-width: none !important;
+    font-size: clamp(1.28rem, 1.75vw, 1.75rem) !important;
+    line-height: 1.05 !important;
+    overflow-wrap: normal !important;
+  }
+}
+
+@media (min-width: 901px) and (max-width: 1180px) {
+  .learner-situation-grid,
+  .one-pager-grid,
+  .triage-preview-grid,
+  .contact-page .next-step-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 760px) {
+  .learner-situations-panel h2,
+  .one-pager-head h2,
+  .checklist-preview-panel h2,
+  .triage-preview-copy h2,
+  .prompt-preview-panel h2,
+  .company-page-premium .company-split-panel h2,
+  .contact-page .contact-next > div:first-child h2 {
+    max-width: 100% !important;
+    font-size: clamp(2.25rem, 10vw, 3.25rem) !important;
+    line-height: 1 !important;
+  }
+
+  .learner-situation-grid h3,
+  .resource-card h3,
+  .one-pager-grid h3,
+  .triage-preview-grid h3,
+  .company-page-premium .company-split-diagram h3,
+  .contact-page .next-step-list h3 {
+    max-width: 100% !important;
+    line-height: 1.06 !important;
+  }
+
+  .company-page-premium .company-split-diagram article,
+  .contact-page .next-step-list article {
+    min-height: 0 !important;
+  }
+}
